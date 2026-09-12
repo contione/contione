@@ -22,6 +22,44 @@
   <img src="./assets/focus-terminal.svg" width="100%" alt="Current focus: Agentic AI, Distributed .NET, Workflow Engines, and Developer Tooling" />
 </p>
 
+## AIGC Lab
+
+<p>
+  A collection of generative tools, AI-built product interfaces, and creative coding experiments.
+  <a href="https://github.com/contione?tab=repositories&q=topic%3Acontione-aigc-lab">View the complete collection</a>.
+</p>
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/contione/nova-aigc-studio">NOVA AIGC Studio</a></h3>
+      <p>Image generation workspace and node-based infinite canvas for visual creators.</p>
+      <p><code>Generative AI</code> <code>React</code> <code>Infinite Canvas</code></p>
+      <a href="https://contione.github.io/nova-aigc-studio/">Live demo</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/contione/travel-store-ui">Travel Store UI</a></h3>
+      <p>Mobile-first workspace for travel teams, activities, payments, and departure check-in.</p>
+      <p><code>AI-built UI</code> <code>React</code> <code>Travel</code></p>
+      <a href="https://contione.github.io/travel-store-ui/">Live demo</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/contione/daily-sport-ios">Daily Sport iOS</a></h3>
+      <p>An iOS-inspired fitness tracker focused on daily activity and clear progress.</p>
+      <p><code>AI-built UI</code> <code>React</code> <code>Fitness</code></p>
+      <a href="https://contione.github.io/daily-sport-ios/">Live demo</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/contione/shanghai-3d-city">Shanghai 3D City</a></h3>
+      <p>An interactive Lujiazui skyline with day and night modes.</p>
+      <p><code>Creative Coding</code> <code>Three.js</code> <code>3D</code></p>
+      <a href="https://github.com/contione/shanghai-3d-city">View repository</a>
+    </td>
+  </tr>
+</table>
+
 ## Toolbox
 
 <p>
