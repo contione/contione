@@ -1,8 +1,8 @@
 <img src="./assets/shanghai.webp" width="100%" alt="Contione on the Shanghai waterfront with a tennis racket and a pelican on a bike" />
 
 <p align="center">
-  <strong>I build distributed .NET systems and AI tools in Shanghai.</strong><br>
-  工作之余，我给不同的模型出同一道题，看看它们怎么写动画。
+  <strong>Shanghai · Distributed .NET · AI tooling</strong><br>
+  我用同一道动画题，看看不同模型怎么写代码。
 </p>
 
 ## Model Lab · 鹈鹕骑行实验
@@ -16,14 +16,12 @@
 </p>
 
 <p align="center">
-  <strong>gpt-6.3-astra</strong> &nbsp;·&nbsp; <strong>Claude Opus 5.5</strong> &nbsp;·&nbsp; <strong>Gemini 4 Neon</strong><br>
-  <sub>2026.12.11 – 12.12　按实验记录从左到右排列，点击画面播放原版</sub>
+  <sub><strong>gpt-6.3-astra　·　Claude&nbsp;Opus&nbsp;5.5　·　Gemini&nbsp;4&nbsp;Neon</strong></sub><br>
+  <sub>2026.12.11 – 12.12　点击画面查看原版</sub>
 </p>
 
 <p align="center">
-  <a href="https://contione.github.io/pelican-cycle-lab/"><strong>全部骑行实验 ↗</strong></a> &nbsp; / &nbsp;
-  <a href="https://github.com/contione/pelican-cycle-lab">SVG 源码</a> &nbsp; / &nbsp;
-  <a href="https://contione.github.io/pelican-wukong-candy/">下一题 · 鹈鹕与悟空 ↗</a>
+  <a href="https://contione.github.io/pelican-cycle-lab/"><strong>全部实验</strong></a>　/　<a href="https://github.com/contione/pelican-cycle-lab">SVG 源码</a>　/　<a href="https://contione.github.io/pelican-wukong-candy/">鹈鹕与悟空</a>
 </p>
 
 ## Creative Coding · 创意作品
@@ -33,11 +31,13 @@
   <a href="https://contione.github.io/moyu-gif/"><img src="./assets/moyu.webp" width="49%" alt="摸鱼补给站 · 在改了在改了、喝口再卷、到点跑路"></a>
 </p>
 
-**[NOVA AIGC Studio](https://github.com/contione/nova-aigc-studio)**　用节点串起提示词、参考图和生成结果，在无限画布上探索不同构图。 [体验画布 ↗](https://contione.github.io/nova-aigc-studio/)
+**[NOVA AIGC Studio](https://github.com/contione/nova-aigc-studio)** · [体验画布 ↗](https://contione.github.io/nova-aigc-studio/)<br>
+在无限画布上用节点串起提示词、参考图和生成结果，试出不同的构图。
 
-**[摸鱼补给站](https://github.com/contione/moyu-gif)**　把打工猫和黑帽鸭做成循环动图，提供聊天大图和小尺寸 Emoji。 [挑一张表情 ↗](https://contione.github.io/moyu-gif/)
+**[摸鱼补给站](https://github.com/contione/moyu-gif)** · [挑一张表情 ↗](https://contione.github.io/moyu-gif/)<br>
+把打工猫和黑帽鸭做成循环动图，提供聊天大图和小尺寸 Emoji。
 
-[Shanghai 3D City](https://github.com/contione/shanghai-3d-city) · 陆家嘴昼夜漫游　 /　[Daily Sport](https://contione.github.io/daily-sport-ios/) · 运动记录　 /　[Travel Store](https://contione.github.io/travel-store-ui/) · 旅行门店
+更多作品　[陆家嘴昼夜漫游](https://github.com/contione/shanghai-3d-city) · [运动记录](https://contione.github.io/daily-sport-ios/) · [旅行门店](https://contione.github.io/travel-store-ui/)
 
 ## Engineering · 开源工具
 
