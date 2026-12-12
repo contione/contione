@@ -104,7 +104,7 @@
   </pattern>
   <clipPath id="panel-clip"><rect width="510" height="514" rx="16"/></clipPath>
 </defs>
-<style>
+<style><![CDATA[
   @media (prefers-reduced-motion: no-preference) {
     .stage { animation: shake 9.0s linear infinite; }
     .bus-flow { animation: flow 2.2s linear infinite; }
@@ -290,7 +290,7 @@
     93.5% { opacity: 1; transform: translateY(534px); }
     95%, 100% { opacity: 0; transform: translateY(534px); }
   }
-</style>
+]]></style>
 <g clip-path="url(#panel-clip)">
   <g class="stage">
     <rect width="510" height="514" fill="url(#bg-space)"/>
