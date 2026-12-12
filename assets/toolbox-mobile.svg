@@ -104,7 +104,7 @@
   </pattern>
   <clipPath id="panel-clip"><rect width="510" height="514" rx="16"/></clipPath>
 </defs>
-<style><![CDATA[
+<style>
   @media (prefers-reduced-motion: no-preference) {
     .stage { animation: shake 9.0s linear infinite; }
     .bus-flow { animation: flow 2.2s linear infinite; }
@@ -148,7 +148,7 @@
     21%, 100% { opacity: 0; transform: translateX(550px); }
   }
 
-  /* Escalating 3-beat camera shake: Claude (30%) -> GPT (32%) -> Gemini FINISHER (34%..40%) */
+  /* Escalating 3-beat camera shake */
   @keyframes shake {
     0%, 29.5%, 41%, 100% { transform: translate(0, 0); }
     30.2% { transform: translate(-5px, 4px); }
@@ -176,7 +176,7 @@
     28.5% { opacity: 1; transform: scale(0.82) rotate(110deg); }
   }
 
-  /* Glass cards dim & crack on impact, restore cleanly at 88%..95% */
+  /* Glass cards dim and crack on impact */
   @keyframes shell-hit {
     0%, 29.5%, 94%, 100% { opacity: 1; }
     33%, 84% { opacity: 0.14; }
@@ -196,7 +196,7 @@
     95%, 100% { opacity: 1; transform: translate(0px, 0px) rotate(0deg) scale(1); }
   }
 
-  /* Continuous Boss Orb: drop (26%..30%) -> SQUASH & BOUNCE (30%..35%) -> HOVER (35%..78%) -> HYPER-WARP UP (79%..85%) */
+  /* Continuous Boss Orb slam, bounce, hover, warp */
   @keyframes orb-slam {
     0%, 25.5% { opacity: 0; transform: translate(0px, -250px) scale(0.75, 1.25); }
     26.5% { opacity: 1; transform: translate(0px, -210px) scale(0.82, 1.2); }
@@ -290,7 +290,7 @@
     93.5% { opacity: 1; transform: translateY(534px); }
     95%, 100% { opacity: 0; transform: translateY(534px); }
   }
-]]></style>
+</style>
 <g clip-path="url(#panel-clip)">
   <g class="stage">
     <rect width="510" height="514" fill="url(#bg-space)"/>
