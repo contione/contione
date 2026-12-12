@@ -15,9 +15,9 @@
     <stop offset="100%" stop-color="#6366f1" stop-opacity="0"/>
   </radialGradient>
   <linearGradient id="outer-stroke" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.6"/>
+    <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.65"/>
     <stop offset="50%" stop-color="#1e3a5f" stop-opacity="0.7"/>
-    <stop offset="100%" stop-color="#818cf8" stop-opacity="0.6"/>
+    <stop offset="100%" stop-color="#818cf8" stop-opacity="0.65"/>
   </linearGradient>
   <linearGradient id="card-glass" x1="0" y1="0" x2="0" y2="1">
     <stop offset="0%" stop-color="#0d1b30" stop-opacity="0.82"/>
@@ -31,6 +31,16 @@
   <linearGradient id="socket-bg" x1="0" y1="0" x2="0" y2="1">
     <stop offset="0%" stop-color="#0e1c33"/>
     <stop offset="100%" stop-color="#060d19"/>
+  </linearGradient>
+  <linearGradient id="scan-x" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#22d3ee" stop-opacity="0"/>
+    <stop offset="75%" stop-color="#22d3ee" stop-opacity="0.08"/>
+    <stop offset="100%" stop-color="#67e8f9" stop-opacity="0.28"/>
+  </linearGradient>
+  <linearGradient id="reboot-y" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#22d3ee" stop-opacity="0"/>
+    <stop offset="80%" stop-color="#22d3ee" stop-opacity="0.16"/>
+    <stop offset="100%" stop-color="#67e8f9" stop-opacity="0.65"/>
   </linearGradient>
   <radialGradient id="boss-claude-bg" cx="35%" cy="30%" r="70%">
     <stop offset="0%" stop-color="#2a160e"/>
@@ -55,18 +65,33 @@
   </linearGradient>
   <linearGradient id="trail-claude" x1="0" y1="1" x2="0" y2="0">
     <stop offset="0%" stop-color="#fb923c" stop-opacity="0.95"/>
-    <stop offset="50%" stop-color="#f97316" stop-opacity="0.4"/>
+    <stop offset="55%" stop-color="#f97316" stop-opacity="0.35"/>
     <stop offset="100%" stop-color="#f97316" stop-opacity="0"/>
   </linearGradient>
   <linearGradient id="trail-gpt" x1="0" y1="1" x2="0" y2="0">
     <stop offset="0%" stop-color="#34d399" stop-opacity="0.95"/>
-    <stop offset="50%" stop-color="#10b981" stop-opacity="0.4"/>
+    <stop offset="55%" stop-color="#10b981" stop-opacity="0.35"/>
     <stop offset="100%" stop-color="#10b981" stop-opacity="0"/>
   </linearGradient>
   <linearGradient id="trail-gemini" x1="0" y1="1" x2="0" y2="0">
-    <stop offset="0%" stop-color="#a78bfa" stop-opacity="0.95"/>
-    <stop offset="50%" stop-color="#6366f1" stop-opacity="0.4"/>
-    <stop offset="100%" stop-color="#6366f1" stop-opacity="0"/>
+    <stop offset="0%" stop-color="#60a5fa" stop-opacity="0.95"/>
+    <stop offset="55%" stop-color="#818cf8" stop-opacity="0.35"/>
+    <stop offset="100%" stop-color="#818cf8" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="laser-claude" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#fb923c" stop-opacity="0"/>
+    <stop offset="65%" stop-color="#fb923c" stop-opacity="0.5"/>
+    <stop offset="100%" stop-color="#fed7aa" stop-opacity="0.95"/>
+  </linearGradient>
+  <linearGradient id="laser-gpt" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#34d399" stop-opacity="0"/>
+    <stop offset="65%" stop-color="#34d399" stop-opacity="0.5"/>
+    <stop offset="100%" stop-color="#a7f3d0" stop-opacity="0.95"/>
+  </linearGradient>
+  <linearGradient id="laser-gemini" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#60a5fa" stop-opacity="0"/>
+    <stop offset="65%" stop-color="#818cf8" stop-opacity="0.5"/>
+    <stop offset="100%" stop-color="#e0e7ff" stop-opacity="0.95"/>
   </linearGradient>
   <radialGradient id="crater-glow" cx="50%" cy="50%" r="50%">
     <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.28"/>
@@ -81,79 +106,190 @@
 </defs>
 <style>
   @media (prefers-reduced-motion: no-preference) {
-    .stage { animation: shake 12.0s linear infinite; }
-    .bus-flow { animation: flow 2.6s linear infinite; }
-    .bus-flow-rev { animation: flow-rev 3.0s linear infinite; }
-    .led { animation: led-blink 2.2s ease-in-out infinite; }
-    .target-reticle { animation: lockon 12.0s ease-out infinite; }
-    .card-shell { animation: shell-hit 12.0s ease-out infinite; }
-    .crack { animation: crack-flash 12.0s linear infinite; }
-    .chip-piece { transform-origin: 33px 33px; animation: chip-shatter 12.0s cubic-bezier(.16,.84,.3,1) var(--st, 0s) infinite; }
-    .meteor { animation: meteor-drop 12.0s cubic-bezier(.35,.02,.85,.45) var(--md, 0s) infinite; }
-    .shockwave { animation: shock 12.0s ease-out var(--md, 0s) infinite; }
-    .impact-flash { animation: flash 12.0s linear infinite; }
-    .shard { animation: shard-burst 12.0s cubic-bezier(.1,.8,.25,1) var(--sd, 0s) infinite; }
-    .dmg-pop { animation: dmg 12.0s ease-out var(--md, 0s) infinite; }
-    .boss-stage { animation: boss-victory 12.0s ease-in-out infinite; }
-    .boss-hover-1 { animation: hover-a 2.4s ease-in-out infinite; }
-    .boss-hover-2 { animation: hover-b 2.4s ease-in-out infinite; }
-    .boss-hover-3 { animation: hover-a 2.4s ease-in-out -0.8s infinite; }
-    .crater-bg { animation: crater 12.0s ease-in-out infinite; }
+    .stage { animation: shake 9.0s linear infinite; }
+    .bus-flow { animation: flow 2.2s linear infinite; }
+    .bus-flow-rev { animation: flow-rev 2.6s linear infinite; }
+    .led { animation: led-blink 1.8s ease-in-out infinite; }
+    .intro-scan { animation: intro-sweep 9.0s ease-in-out infinite; }
+    .orbital-laser { animation: laser-lock 9.0s ease-out var(--md, 0s) infinite; }
+    .target-reticle { animation: lockon 9.0s ease-out var(--md, 0s) infinite; }
+    .card-shell { animation: shell-hit 9.0s ease-out infinite; }
+    .crack { animation: crack-flash 9.0s linear infinite; }
+    .chip-piece { transform-origin: 33px 33px; animation: chip-shatter 9.0s cubic-bezier(.16,.84,.3,1) var(--zd, 0s) infinite; }
+    .boss-orb { animation: orb-slam 9.0s linear var(--md, 0s) infinite; }
+    .orb-tail { animation: tail-burn 9.0s linear var(--md, 0s) infinite; }
+    .orb-halo { animation: halo-show 9.0s ease-out var(--md, 0s) infinite; }
+    .orb-label { animation: label-show 9.0s ease-out var(--md, 0s) infinite; }
+    .spin-cw { animation: spin-cw 6s linear infinite; }
+    .spin-ccw { animation: spin-ccw 9s linear infinite; }
+    .shock-a { animation: shock-a 9.0s ease-out var(--md, 0s) infinite; }
+    .shock-b { animation: shock-b 9.0s ease-out var(--md, 0s) infinite; }
+    .impact-flash { animation: flash 9.0s linear infinite; }
+    .shard { animation: shard-burst 9.0s cubic-bezier(.1,.8,.25,1) var(--md, 0s) infinite; }
+    .dmg-pop { animation: dmg 9.0s ease-out var(--md, 0s) infinite; }
+    .energy-link { animation: link-show 9.0s ease-in-out infinite, flow 1.1s linear infinite; }
+    .combo-badge { animation: combo-pop 9.0s cubic-bezier(.18,.89,.32,1.28) infinite; }
+    .ember { animation: ember-rise 9.0s ease-out var(--ed, 0s) infinite; }
+    .crater-bg { animation: crater 9.0s ease-in-out infinite; }
+    .reboot-scan { animation: reboot-sweep 9.0s ease-in-out infinite; }
   }
+
   @keyframes flow { from { stroke-dashoffset: 64; } to { stroke-dashoffset: 0; } }
   @keyframes flow-rev { from { stroke-dashoffset: 0; } to { stroke-dashoffset: 64; } }
-  @keyframes led-blink { 0%, 100% { opacity: 0.95; } 50% { opacity: 0.35; } }
+  @keyframes led-blink { 0%, 100% { opacity: 0.95; } 50% { opacity: 0.3; } }
+  @keyframes spin-cw { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+  @keyframes spin-ccw { from { transform: rotate(360deg); } to { transform: rotate(0deg); } }
+
+  /* Beat 1 (0%..20%): fast cyan radar sweep across intact panel */
+  @keyframes intro-sweep {
+    0% { opacity: 0; transform: translateX(-140px); }
+    3% { opacity: 1; }
+    18% { opacity: 1; transform: translateX(1060px); }
+    21%, 100% { opacity: 0; transform: translateX(1060px); }
+  }
+
+  /* Escalating 3-beat camera shake: Claude (30%) -> GPT (32%) -> Gemini FINISHER (34%..40%) */
   @keyframes shake {
-    0%, 45.5%, 53%, 100% { transform: translate(0, 0); }
-    46.5% { transform: translate(-8px, 6px); }
-    47.5% { transform: translate(9px, -6px); }
-    48.5% { transform: translate(-7px, -5px); }
-    49.5% { transform: translate(6px, 5px); }
-    50.5% { transform: translate(-4px, 3px); }
-    51.5% { transform: translate(3px, -2px); }
+    0%, 29.5%, 41%, 100% { transform: translate(0, 0); }
+    30.2% { transform: translate(-5px, 4px); }
+    31.0% { transform: translate(4px, -3px); }
+    32.0% { transform: translate(-7px, 5px); }
+    32.8% { transform: translate(6px, -5px); }
+    33.8% { transform: translate(-10px, 7px); }
+    34.8% { transform: translate(11px, -7px); }
+    35.8% { transform: translate(-8px, -6px); }
+    36.8% { transform: translate(7px, 6px); }
+    38.0% { transform: translate(-4px, 3px); }
+    39.5% { transform: translate(3px, -2px); }
+  }
+
+  /* Beat 2 (20%..29%): orbital laser beams + spinning lock-on crosshairs */
+  @keyframes laser-lock {
+    0%, 19.5%, 30.5%, 100% { opacity: 0; transform: scaleX(0.2); }
+    22% { opacity: 0.95; transform: scaleX(1.3); }
+    27% { opacity: 0.85; transform: scaleX(0.8); }
+    29.5% { opacity: 1; transform: scaleX(1.8); }
   }
   @keyframes lockon {
-    0%, 34%, 47%, 100% { opacity: 0; transform: scale(1.6) rotate(0deg); }
-    37% { opacity: 0.95; transform: scale(1.0) rotate(45deg); }
-    45% { opacity: 0.95; transform: scale(0.9) rotate(90deg); }
+    0%, 19.5%, 30.5%, 100% { opacity: 0; transform: scale(1.75) rotate(0deg); }
+    22.5% { opacity: 0.95; transform: scale(1.0) rotate(50deg); }
+    28.5% { opacity: 1; transform: scale(0.82) rotate(110deg); }
   }
-  @keyframes shell-hit { 0%, 45.5%, 94%, 100% { opacity: 1; } 47%, 85% { opacity: 0.14; } }
-  @keyframes crack-flash { 0%, 45.5%, 55%, 100% { opacity: 0; } 46.5%, 51% { opacity: 0.95; } }
+
+  /* Glass cards dim & crack on impact, restore cleanly at 88%..95% */
+  @keyframes shell-hit {
+    0%, 29.5%, 94%, 100% { opacity: 1; }
+    33%, 84% { opacity: 0.14; }
+  }
+  @keyframes crack-flash {
+    0%, 29.5%, 42%, 100% { opacity: 0; }
+    31%, 37% { opacity: 0.95; }
+  }
+
+  /* Zone-synced 1-2-3 chip shatter + magnetic snap-back reassembly */
   @keyframes chip-shatter {
-    0%, 45.5% { opacity: 1; transform: translate(0px, 0px) rotate(0deg) scale(1); }
-    51% { opacity: 0.88; transform: translate(var(--tx), var(--ty)) rotate(var(--rot)) scale(0.62); }
-    56%, 84% { opacity: 0; transform: translate(var(--tx), var(--ty)) rotate(var(--rot)) scale(0.15); }
-    87% { opacity: 0; transform: translate(0px, -12px) rotate(0deg) scale(0.85); }
-    93%, 100% { opacity: 1; transform: translate(0px, 0px) rotate(0deg) scale(1); }
+    0%, 29.5% { opacity: 1; transform: translate(0px, 0px) rotate(0deg) scale(1); }
+    36% { opacity: 0.9; transform: translate(var(--tx), var(--ty)) rotate(var(--rot)) scale(0.6); }
+    42%, 84% { opacity: 0; transform: translate(var(--tx), var(--ty)) rotate(var(--rot)) scale(0.12); }
+    87% { opacity: 0; transform: translate(0px, -18px) rotate(0deg) scale(0.82); }
+    92% { opacity: 1; transform: translate(0px, 2px) rotate(0deg) scale(1.06); }
+    95%, 100% { opacity: 1; transform: translate(0px, 0px) rotate(0deg) scale(1); }
   }
-  @keyframes meteor-drop {
-    0%, 39.5% { opacity: 0; transform: translate(-110px, -240px) scale(0.75); }
-    40.5% { opacity: 1; transform: translate(-95px, -210px) scale(0.9); }
-    46% { opacity: 1; transform: translate(0px, 0px) scale(1.15); }
-    48%, 100% { opacity: 0; transform: translate(0px, 8px) scale(1.5); }
+
+  /* Continuous Boss Orb: drop (26%..30%) -> SQUASH & BOUNCE (30%..35%) -> HOVER (35%..78%) -> HYPER-WARP UP (79%..85%) */
+  @keyframes orb-slam {
+    0%, 25.5% { opacity: 0; transform: translate(0px, -250px) scale(0.75, 1.25); }
+    26.5% { opacity: 1; transform: translate(0px, -210px) scale(0.82, 1.2); }
+    29.8% { opacity: 1; transform: translate(0px, 4px) scale(1.28, 0.74); }
+    32.0% { opacity: 1; transform: translate(0px, -14px) scale(0.92, 1.09); }
+    34.5% { opacity: 1; transform: translate(0px, 0px) scale(1.02, 0.98); }
+    46% { opacity: 1; transform: translate(0px, -7px) scale(1, 1); }
+    58% { opacity: 1; transform: translate(0px, 2px) scale(1, 1); }
+    70% { opacity: 1; transform: translate(0px, -6px) scale(1, 1); }
+    78% { opacity: 1; transform: translate(0px, 5px) scale(1.08, 0.9); }
+    83.5% { opacity: 0.9; transform: translate(0px, -260px) scale(0.42, 2.2); }
+    85%, 100% { opacity: 0; transform: translate(0px, -300px) scale(0.3, 2.4); }
   }
-  @keyframes shock { 0%, 45.5% { opacity: 0; transform: scale(0.15); } 46.5% { opacity: 0.95; transform: scale(0.5); } 54%, 100% { opacity: 0; transform: scale(2.8); } }
-  @keyframes flash { 0%, 45.5%, 50%, 100% { opacity: 0; } 46.5% { opacity: 0.55; } 48% { opacity: 0.18; } }
+  @keyframes tail-burn {
+    0%, 25.5%, 31.2%, 100% { opacity: 0; }
+    26.5%, 29.8% { opacity: 1; }
+  }
+  @keyframes halo-show {
+    0%, 31%, 79%, 100% { opacity: 0; transform: scale(0.5); }
+    34.5%, 76% { opacity: 1; transform: scale(1); }
+  }
+  @keyframes label-show {
+    0%, 32%, 78.5%, 100% { opacity: 0; transform: translateY(8px); }
+    36%, 75% { opacity: 1; transform: translateY(0px); }
+  }
+
+  /* Double concentric impact shockwaves */
+  @keyframes shock-a {
+    0%, 29.5% { opacity: 0; transform: scale(0.15); }
+    30.5% { opacity: 1; transform: scale(0.55); }
+    39%, 100% { opacity: 0; transform: scale(3.0); }
+  }
+  @keyframes shock-b {
+    0%, 30.8% { opacity: 0; transform: scale(0.15); }
+    31.8% { opacity: 0.75; transform: scale(0.5); }
+    42%, 100% { opacity: 0; transform: scale(3.5); }
+  }
+
+  /* Triple-beat screen flash (peaks on 3rd finisher hit) */
+  @keyframes flash {
+    0%, 29.5%, 38%, 100% { opacity: 0; }
+    30.2% { opacity: 0.28; }
+    31.2% { opacity: 0.08; }
+    32.0% { opacity: 0.35; }
+    33.0% { opacity: 0.1; }
+    34.0% { opacity: 0.62; }
+    36.0% { opacity: 0.18; }
+  }
+
+  /* Glass/energy shards explosion */
   @keyframes shard-burst {
-    0%, 45.5% { opacity: 0; transform: translate(0px, 0px) rotate(0deg) scale(0.4); }
-    47% { opacity: 1; transform: translate(calc(var(--sx) * 0.45), calc(var(--sy) * 0.45)) rotate(calc(var(--sr) * 0.5)) scale(1.15); }
-    58%, 100% { opacity: 0; transform: translate(var(--sx), var(--sy)) rotate(var(--sr)) scale(0.2); }
+    0%, 29.5% { opacity: 0; transform: translate(0px, 0px) rotate(0deg) scale(0.4); }
+    31.5% { opacity: 1; transform: translate(calc(var(--sx) * 0.45), calc(var(--sy) * 0.45)) rotate(calc(var(--sr) * 0.5)) scale(1.2); }
+    44%, 100% { opacity: 0; transform: translate(var(--sx), var(--sy)) rotate(var(--sr)) scale(0.15); }
   }
+
+  /* 1-2-3 Arcade Hit Numbers */
   @keyframes dmg {
-    0%, 46% { opacity: 0; transform: translateY(10px) scale(0.5); }
-    48.5% { opacity: 1; transform: translateY(-22px) scale(1.2); }
-    54% { opacity: 1; transform: translateY(-40px) scale(1.0); }
-    60%, 100% { opacity: 0; transform: translateY(-58px) scale(0.9); }
+    0%, 29.5% { opacity: 0; transform: translateY(8px) scale(0.45); }
+    32% { opacity: 1; transform: translateY(-28px) scale(1.25); }
+    39% { opacity: 1; transform: translateY(-48px) scale(1.0); }
+    46%, 100% { opacity: 0; transform: translateY(-68px) scale(0.88); }
   }
-  @keyframes boss-victory {
-    0%, 49% { opacity: 0; transform: scale(0.6); }
-    53% { opacity: 1; transform: scale(1.04); }
-    56%, 81% { opacity: 1; transform: scale(1); }
-    86%, 100% { opacity: 0; transform: translateY(-30px) scale(0.8); }
+
+  /* Tri-core plasma links + COMBO x3 pill */
+  @keyframes link-show {
+    0%, 35%, 79%, 100% { opacity: 0; }
+    39%, 75% { opacity: 0.85; }
   }
-  @keyframes hover-a { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-7px); } }
-  @keyframes hover-b { 0%, 100% { transform: translateY(-6px); } 50% { transform: translateY(3px); } }
-  @keyframes crater { 0%, 46%, 86%, 100% { opacity: 0; } 50%, 81% { opacity: 1; } }
+  @keyframes combo-pop {
+    0%, 36%, 79%, 100% { opacity: 0; transform: translateY(14px) scale(0.7); }
+    40%, 75% { opacity: 1; transform: translateY(0px) scale(1); }
+  }
+
+  /* Rising embers in blasted crater */
+  @keyframes ember-rise {
+    0%, 34%, 80%, 100% { opacity: 0; transform: translateY(0px); }
+    42% { opacity: 0.85; }
+    74% { opacity: 0; transform: translateY(-130px); }
+  }
+
+  @keyframes crater {
+    0%, 30%, 82%, 100% { opacity: 0; }
+    36%, 76% { opacity: 1; }
+  }
+
+  /* Reboot scanline sweeping top-to-bottom as chips snap back (84%..94%) */
+  @keyframes reboot-sweep {
+    0%, 83.5% { opacity: 0; transform: translateY(-40px); }
+    85% { opacity: 1; }
+    93.5% { opacity: 1; transform: translateY(290px); }
+    95%, 100% { opacity: 0; transform: translateY(290px); }
+  }
 </style>
 <g clip-path="url(#panel-clip)">
   <g class="stage">
@@ -161,6 +297,7 @@
     <rect width="1020" height="270" fill="url(#glow-tl)"/>
     <rect width="1020" height="270" fill="url(#glow-br)"/>
     <rect width="1020" height="270" fill="url(#tech-grid)"/>
+    <ellipse class="crater-bg" cx="510" cy="135" rx="440" ry="115" fill="url(#crater-glow)" opacity="0"/>
 
     <!-- Circuit Bus Backbone -->
     <g class="card-shell">
@@ -180,16 +317,17 @@
       <polygon points="510,129 516,135 510,141 504,135" fill="#22d3ee" opacity="0.9"/>
     </g>
 
+    <!-- 4 Glass Panels + 20 Shatterable Tech Chips -->
 <g transform="translate(18 16)">
   <g class="card-shell">
     <rect width="480" height="110" rx="12" fill="url(#card-glass)" stroke="url(#card-stroke)" stroke-width="1"/>
     <line x1="18" y1="0.7" x2="128" y2="0.7" stroke="#22d3ee" stroke-width="1.5" stroke-opacity="0.8" stroke-linecap="round"/>
     <circle cx="17" cy="17" r="2.8" fill="#22d3ee" class="led"/>
     <text x="27" y="20.5" font-family="Consolas,Menlo,monospace" font-size="10.5" font-weight="700" letter-spacing="1.4" fill="#cbd5e1"><tspan fill="#22d3ee">01</tspan> · BACKEND</text>
-    <path class="crack" d="M240 55 l-44 -22 l-30 9 M240 55 l58 -16 l28 -12 M240 55 l-24 32 M240 55 l44 26 l24 -7" fill="none" stroke="#67e8f9" stroke-width="1.3" opacity="0"/>
+    <path class="crack" d="M240 55 l-46 -22 l-32 10 M240 55 l58 -16 l30 -12 M240 55 l-24 32 M240 55 l46 26 l24 -8" fill="none" stroke="#67e8f9" stroke-width="1.4" opacity="0"/>
   </g>
   <g transform="translate(23 31)">
-    <g class="chip-piece" style="--tx:-120px;--ty:2px;--rot:-60deg;--st:0.000s">
+    <g class="chip-piece" style="--tx:-136px;--ty:6px;--rot:-70deg;--zd:0.000s">
       <rect width="66" height="66" rx="15" fill="url(#socket-bg)" stroke="#1d3554" stroke-width="1"/>
       <path d="M13 1.2h40" stroke="#ffffff" stroke-opacity="0.18" stroke-width="1" stroke-linecap="round"/>
       <g transform="translate(9.0 9.0) scale(0.1875000)">
@@ -199,7 +337,7 @@
     </g>
   </g>
   <g transform="translate(115 31)">
-    <g class="chip-piece" style="--tx:-138px;--ty:-37px;--rot:87deg;--st:0.025s">
+    <g class="chip-piece" style="--tx:-156px;--ty:-31px;--rot:99deg;--zd:0.015s">
       <rect width="66" height="66" rx="15" fill="url(#socket-bg)" stroke="#1d3554" stroke-width="1"/>
       <path d="M13 1.2h40" stroke="#ffffff" stroke-opacity="0.18" stroke-width="1" stroke-linecap="round"/>
       <g transform="translate(9.0 9.0) scale(0.1875000)">
@@ -209,7 +347,7 @@
     </g>
   </g>
   <g transform="translate(207 31)">
-    <g class="chip-piece" style="--tx:-40px;--ty:-147px;--rot:-114deg;--st:0.050s">
+    <g class="chip-piece" style="--tx:-51px;--ty:-157px;--rot:-128deg;--zd:0.030s">
       <rect width="66" height="66" rx="15" fill="url(#socket-bg)" stroke="#1d3554" stroke-width="1"/>
       <path d="M13 1.2h40" stroke="#ffffff" stroke-opacity="0.18" stroke-width="1" stroke-linecap="round"/>
       <g transform="translate(9.0 9.0) scale(0.1875000)">
@@ -219,7 +357,7 @@
     </g>
   </g>
   <g transform="translate(299 31)">
-    <g class="chip-piece" style="--tx:180px;--ty:-88px;--rot:141deg;--st:0.075s">
+    <g class="chip-piece" style="--tx:202px;--ty:-78px;--rot:157deg;--zd:0.000s">
       <rect width="66" height="66" rx="15" fill="url(#socket-bg)" stroke="#1d3554" stroke-width="1"/>
       <path d="M13 1.2h40" stroke="#ffffff" stroke-opacity="0.18" stroke-width="1" stroke-linecap="round"/>
       <g transform="translate(9.0 9.0) scale(0.1875000)">
@@ -229,7 +367,7 @@
     </g>
   </g>
   <g transform="translate(391 31)">
-    <g class="chip-piece" style="--tx:-104px;--ty:-48px;--rot:-168deg;--st:0.100s">
+    <g class="chip-piece" style="--tx:-119px;--ty:-43px;--rot:-71deg;--zd:0.175s">
       <rect width="66" height="66" rx="15" fill="url(#socket-bg)" stroke="#1d3554" stroke-width="1"/>
       <path d="M13 1.2h40" stroke="#ffffff" stroke-opacity="0.18" stroke-width="1" stroke-linecap="round"/>
       <g transform="translate(9.0 9.0) scale(0.1875000)">
@@ -245,10 +383,10 @@
     <line x1="18" y1="0.7" x2="128" y2="0.7" stroke="#fb923c" stroke-width="1.5" stroke-opacity="0.8" stroke-linecap="round"/>
     <circle cx="17" cy="17" r="2.8" fill="#fb923c" class="led"/>
     <text x="27" y="20.5" font-family="Consolas,Menlo,monospace" font-size="10.5" font-weight="700" letter-spacing="1.4" fill="#cbd5e1"><tspan fill="#fb923c">02</tspan> · CLOUD</text>
-    <path class="crack" d="M240 55 l-44 -22 l-30 9 M240 55 l58 -16 l28 -12 M240 55 l-24 32 M240 55 l44 26 l24 -7" fill="none" stroke="#67e8f9" stroke-width="1.3" opacity="0"/>
+    <path class="crack" d="M240 55 l-46 -22 l-32 10 M240 55 l58 -16 l30 -12 M240 55 l-24 32 M240 55 l46 26 l24 -8" fill="none" stroke="#67e8f9" stroke-width="1.4" opacity="0"/>
   </g>
   <g transform="translate(23 31)">
-    <g class="chip-piece" style="--tx:128px;--ty:-68px;--rot:85deg;--st:0.000s">
+    <g class="chip-piece" style="--tx:145px;--ty:-60px;--rot:100deg;--zd:0.190s">
       <rect width="66" height="66" rx="15" fill="url(#socket-bg)" stroke="#1d3554" stroke-width="1"/>
       <path d="M13 1.2h40" stroke="#ffffff" stroke-opacity="0.18" stroke-width="1" stroke-linecap="round"/>
       <g transform="translate(9.0 9.0) scale(0.1875000)">
@@ -258,7 +396,7 @@
     </g>
   </g>
   <g transform="translate(115 31)">
-    <g class="chip-piece" style="--tx:-162px;--ty:-75px;--rot:-112deg;--st:0.025s">
+    <g class="chip-piece" style="--tx:-179px;--ty:-65px;--rot:-129deg;--zd:0.320s">
       <rect width="66" height="66" rx="15" fill="url(#socket-bg)" stroke="#1d3554" stroke-width="1"/>
       <path d="M13 1.2h40" stroke="#ffffff" stroke-opacity="0.18" stroke-width="1" stroke-linecap="round"/>
       <g transform="translate(9.0 9.0) scale(0.1875000)">
@@ -268,7 +406,7 @@
     </g>
   </g>
   <g transform="translate(207 31)">
-    <g class="chip-piece" style="--tx:48px;--ty:-186px;--rot:139deg;--st:0.050s">
+    <g class="chip-piece" style="--tx:60px;--ty:-191px;--rot:158deg;--zd:0.335s">
       <rect width="66" height="66" rx="15" fill="url(#socket-bg)" stroke="#1d3554" stroke-width="1"/>
       <path d="M13 1.2h40" stroke="#ffffff" stroke-opacity="0.18" stroke-width="1" stroke-linecap="round"/>
       <g transform="translate(9.0 9.0) scale(0.1875000)">
@@ -278,7 +416,7 @@
     </g>
   </g>
   <g transform="translate(299 31)">
-    <g class="chip-piece" style="--tx:126px;--ty:-31px;--rot:-166deg;--st:0.075s">
+    <g class="chip-piece" style="--tx:135px;--ty:-22px;--rot:-72deg;--zd:0.350s">
       <rect width="66" height="66" rx="15" fill="url(#socket-bg)" stroke="#1d3554" stroke-width="1"/>
       <path d="M13 1.2h40" stroke="#ffffff" stroke-opacity="0.18" stroke-width="1" stroke-linecap="round"/>
       <g transform="translate(9.0 9.0) scale(0.1875000)">
@@ -288,7 +426,7 @@
     </g>
   </g>
   <g transform="translate(391 31)">
-    <g class="chip-piece" style="--tx:168px;--ty:-11px;--rot:83deg;--st:0.100s">
+    <g class="chip-piece" style="--tx:174px;--ty:-3px;--rot:101deg;--zd:0.320s">
       <rect width="66" height="66" rx="15" fill="url(#socket-bg)" stroke="#1d3554" stroke-width="1"/>
       <path d="M13 1.2h40" stroke="#ffffff" stroke-opacity="0.18" stroke-width="1" stroke-linecap="round"/>
       <g transform="translate(9.0 9.0) scale(0.1875000)">
@@ -309,10 +447,10 @@
     <line x1="18" y1="0.7" x2="128" y2="0.7" stroke="#60a5fa" stroke-width="1.5" stroke-opacity="0.8" stroke-linecap="round"/>
     <circle cx="17" cy="17" r="2.8" fill="#60a5fa" class="led"/>
     <text x="27" y="20.5" font-family="Consolas,Menlo,monospace" font-size="10.5" font-weight="700" letter-spacing="1.4" fill="#cbd5e1"><tspan fill="#60a5fa">03</tspan> · WEB</text>
-    <path class="crack" d="M240 55 l-44 -22 l-30 9 M240 55 l58 -16 l28 -12 M240 55 l-24 32 M240 55 l44 26 l24 -7" fill="none" stroke="#67e8f9" stroke-width="1.3" opacity="0"/>
+    <path class="crack" d="M240 55 l-46 -22 l-32 10 M240 55 l58 -16 l30 -12 M240 55 l-24 32 M240 55 l46 26 l24 -8" fill="none" stroke="#67e8f9" stroke-width="1.4" opacity="0"/>
   </g>
   <g transform="translate(23 31)">
-    <g class="chip-piece" style="--tx:-192px;--ty:108px;--rot:-110deg;--st:0.000s">
+    <g class="chip-piece" style="--tx:-194px;--ty:119px;--rot:-130deg;--zd:0.015s">
       <rect width="66" height="66" rx="15" fill="url(#socket-bg)" stroke="#1d3554" stroke-width="1"/>
       <path d="M13 1.2h40" stroke="#ffffff" stroke-opacity="0.18" stroke-width="1" stroke-linecap="round"/>
       <g transform="translate(9.0 9.0) scale(0.1875000)">
@@ -322,7 +460,7 @@
     </g>
   </g>
   <g transform="translate(115 31)">
-    <g class="chip-piece" style="--tx:-193px;--ty:172px;--rot:137deg;--st:0.025s">
+    <g class="chip-piece" style="--tx:-189px;--ty:187px;--rot:159deg;--zd:0.030s">
       <rect width="66" height="66" rx="15" fill="url(#socket-bg)" stroke="#1d3554" stroke-width="1"/>
       <path d="M13 1.2h40" stroke="#ffffff" stroke-opacity="0.18" stroke-width="1" stroke-linecap="round"/>
       <g transform="translate(9.0 9.0) scale(0.1875000)">
@@ -332,7 +470,7 @@
     </g>
   </g>
   <g transform="translate(207 31)">
-    <g class="chip-piece" style="--tx:-25px;--ty:186px;--rot:-164deg;--st:0.050s">
+    <g class="chip-piece" style="--tx:-22px;--ty:188px;--rot:-73deg;--zd:0.000s">
       <rect width="66" height="66" rx="15" fill="url(#socket-bg)" stroke="#1d3554" stroke-width="1"/>
       <path d="M13 1.2h40" stroke="#ffffff" stroke-opacity="0.18" stroke-width="1" stroke-linecap="round"/>
       <g transform="translate(9.0 9.0) scale(0.1875000)">
@@ -342,7 +480,7 @@
     </g>
   </g>
   <g transform="translate(299 31)">
-    <g class="chip-piece" style="--tx:135px;--ty:159px;--rot:81deg;--st:0.075s">
+    <g class="chip-piece" style="--tx:128px;--ty:169px;--rot:102deg;--zd:0.015s">
       <rect width="66" height="66" rx="15" fill="url(#socket-bg)" stroke="#1d3554" stroke-width="1"/>
       <path d="M13 1.2h40" stroke="#ffffff" stroke-opacity="0.18" stroke-width="1" stroke-linecap="round"/>
       <g transform="translate(9.0 9.0) scale(0.1875000)">
@@ -367,7 +505,7 @@
     </g>
   </g>
   <g transform="translate(391 31)">
-    <g class="chip-piece" style="--tx:-146px;--ty:193px;--rot:-108deg;--st:0.100s">
+    <g class="chip-piece" style="--tx:-137px;--ty:203px;--rot:-131deg;--zd:0.190s">
       <rect width="66" height="66" rx="15" fill="url(#socket-bg)" stroke="#1d3554" stroke-width="1"/>
       <path d="M13 1.2h40" stroke="#ffffff" stroke-opacity="0.18" stroke-width="1" stroke-linecap="round"/>
       <g transform="translate(9.0 9.0) scale(0.1875000)">
@@ -383,10 +521,10 @@
     <line x1="18" y1="0.7" x2="128" y2="0.7" stroke="#34d399" stroke-width="1.5" stroke-opacity="0.8" stroke-linecap="round"/>
     <circle cx="17" cy="17" r="2.8" fill="#34d399" class="led"/>
     <text x="27" y="20.5" font-family="Consolas,Menlo,monospace" font-size="10.5" font-weight="700" letter-spacing="1.4" fill="#cbd5e1"><tspan fill="#34d399">04</tspan> · OPS</text>
-    <path class="crack" d="M240 55 l-44 -22 l-30 9 M240 55 l58 -16 l28 -12 M240 55 l-24 32 M240 55 l44 26 l24 -7" fill="none" stroke="#67e8f9" stroke-width="1.3" opacity="0"/>
+    <path class="crack" d="M240 55 l-46 -22 l-32 10 M240 55 l58 -16 l30 -12 M240 55 l-24 32 M240 55 l46 26 l24 -8" fill="none" stroke="#67e8f9" stroke-width="1.4" opacity="0"/>
   </g>
   <g transform="translate(23 31)">
-    <g class="chip-piece" style="--tx:89px;--ty:131px;--rot:135deg;--st:0.000s">
+    <g class="chip-piece" style="--tx:156px;--ty:227px;--rot:160deg;--zd:0.160s">
       <rect width="66" height="66" rx="15" fill="url(#socket-bg)" stroke="#1d3554" stroke-width="1"/>
       <path d="M13 1.2h40" stroke="#ffffff" stroke-opacity="0.18" stroke-width="1" stroke-linecap="round"/>
       <g transform="translate(9.0 9.0) scale(0.1875000)">
@@ -396,7 +534,7 @@
     </g>
   </g>
   <g transform="translate(115 31)">
-    <g class="chip-piece" style="--tx:-119px;--ty:145px;--rot:-162deg;--st:0.025s">
+    <g class="chip-piece" style="--tx:-109px;--ty:150px;--rot:-74deg;--zd:0.335s">
       <rect width="66" height="66" rx="15" fill="url(#socket-bg)" stroke="#1d3554" stroke-width="1"/>
       <path d="M13 1.2h40" stroke="#ffffff" stroke-opacity="0.18" stroke-width="1" stroke-linecap="round"/>
       <g transform="translate(9.0 9.0) scale(0.1875000)">
@@ -406,7 +544,7 @@
     </g>
   </g>
   <g transform="translate(207 31)">
-    <g class="chip-piece" style="--tx:31px;--ty:225px;--rot:79deg;--st:0.050s">
+    <g class="chip-piece" style="--tx:27px;--ty:223px;--rot:103deg;--zd:0.350s">
       <rect width="66" height="66" rx="15" fill="url(#socket-bg)" stroke="#1d3554" stroke-width="1"/>
       <path d="M13 1.2h40" stroke="#ffffff" stroke-opacity="0.18" stroke-width="1" stroke-linecap="round"/>
       <g transform="translate(9.0 9.0) scale(0.1875000)">
@@ -432,7 +570,7 @@
     </g>
   </g>
   <g transform="translate(299 31)">
-    <g class="chip-piece" style="--tx:183px;--ty:164px;--rot:-106deg;--st:0.075s">
+    <g class="chip-piece" style="--tx:171px;--ty:173px;--rot:-132deg;--zd:0.320s">
       <rect width="66" height="66" rx="15" fill="url(#socket-bg)" stroke="#1d3554" stroke-width="1"/>
       <path d="M13 1.2h40" stroke="#ffffff" stroke-opacity="0.18" stroke-width="1" stroke-linecap="round"/>
       <g transform="translate(9.0 9.0) scale(0.1875000)">
@@ -460,7 +598,7 @@
     </g>
   </g>
   <g transform="translate(391 31)">
-    <g class="chip-piece" style="--tx:130px;--ty:85px;--rot:133deg;--st:0.100s">
+    <g class="chip-piece" style="--tx:230px;--ty:134px;--rot:161deg;--zd:0.335s">
       <rect width="66" height="66" rx="15" fill="url(#socket-bg)" stroke="#1d3554" stroke-width="1"/>
       <path d="M13 1.2h40" stroke="#ffffff" stroke-opacity="0.18" stroke-width="1" stroke-linecap="round"/>
       <g transform="translate(9.0 9.0) scale(0.1875000)">
@@ -479,119 +617,167 @@
   </g>
 </g>
 
-    <ellipse class="crater-bg" cx="510" cy="135" rx="420" ry="110" fill="url(#crater-glow)" opacity="0"/>
-
-    <!-- Target Lock-on Reticles -->
-    <g transform="translate(270 135)"><g class="target-reticle" opacity="0"><circle r="32" fill="none" stroke="#fb923c" stroke-width="1.6" stroke-dasharray="8 6"/><path d="M-40 0H-22 M22 0H40 M0 -40V-22 M0 22V40" stroke="#fb923c" stroke-width="1.6"/></g></g>
-    <g transform="translate(510 135)"><g class="target-reticle" opacity="0"><circle r="32" fill="none" stroke="#34d399" stroke-width="1.6" stroke-dasharray="8 6"/><path d="M-40 0H-22 M22 0H40 M0 -40V-22 M0 22V40" stroke="#34d399" stroke-width="1.6"/></g></g>
-    <g transform="translate(750 135)"><g class="target-reticle" opacity="0"><circle r="32" fill="none" stroke="#a78bfa" stroke-width="1.6" stroke-dasharray="8 6"/><path d="M-40 0H-22 M22 0H40 M0 -40V-22 M0 22V40" stroke="#a78bfa" stroke-width="1.6"/></g></g>
-
-    <!-- 3 Falling AI Meteors -->
-    <g transform="translate(270 135)"><g class="meteor" style="--md:0s" opacity="0"><g transform="rotate(-23)"><polygon points="-22,0 22,0 0,-210" fill="url(#trail-claude)"/><polygon points="-10,0 10,0 0,-130" fill="#fff7ed" opacity="0.55"/></g><g transform="scale(0.88)">
-  <circle r="40" fill="url(#boss-claude-bg)" stroke="#d97757" stroke-width="2"/>
-  <circle r="46" fill="none" stroke="#fdba74" stroke-width="1" stroke-dasharray="6 5" opacity="0.6"/>
-  <g transform="translate(-24 -24) scale(2)">
-    <path d="M4.709 15.955l4.72-2.647.08-.23-.08-.128H9.2l-.79-.048-2.698-.073-2.339-.097-2.266-.122-.571-.121L0 11.784l.055-.352.48-.321.686.06 1.52.103 2.278.158 1.652.097 2.449.255h.389l.055-.157-.134-.098-.103-.097-2.358-1.596-2.552-1.688-1.336-.972-.724-.491-.364-.462-.158-1.008.656-.722.881.06.225.061.893.686 1.908 1.476 2.491 1.833.365.304.145-.103.019-.073-.164-.274-1.355-2.446-1.446-2.49-.644-1.032-.17-.619a2.97 2.97 0 01-.104-.729L6.283.134 6.696 0l.996.134.42.364.62 1.414 1.002 2.229 1.555 3.03.456.898.243.832.091.255h.158V9.01l.128-1.706.237-2.095.23-2.695.08-.76.376-.91.747-.492.584.28.48.685-.067.444-.286 1.851-.559 2.903-.364 1.942h.212l.243-.242.985-1.306 1.652-2.064.73-.82.85-.904.547-.431h1.033l.76 1.129-.34 1.166-1.064 1.347-.881 1.142-1.264 1.7-.79 1.36.073.11.188-.02 2.856-.606 1.543-.28 1.841-.315.833.388.091.395-.328.807-1.969.486-2.309.462-3.439.813-.042.03.049.061 1.549.146.662.036h1.622l3.02.225.79.522.474.638-.079.485-1.215.62-1.64-.389-3.829-.91-1.312-.329h-.182v.11l1.093 1.068 2.006 1.81 2.509 2.33.127.578-.322.455-.34-.049-2.205-1.657-.851-.747-1.926-1.62h-.128v.17l.444.649 2.345 3.521.122 1.08-.17.353-.608.213-.668-.122-1.374-1.925-1.415-2.167-1.143-1.943-.14.08-.674 7.254-.316.37-.729.28-.607-.461-.322-.747.322-1.476.389-1.924.315-1.53.286-1.9.17-.632-.012-.042-.14.018-1.434 1.967-2.18 2.945-1.726 1.845-.414.164-.717-.37.067-.662.401-.589 2.388-3.036 1.44-1.882.93-1.086-.006-.158h-.055L4.132 18.56l-1.13.146-.487-.456.061-.746.231-.243 1.908-1.312-.006.006z" fill="#D97757" fill-rule="nonzero"/>
-  </g>
-</g></g></g>
-    <g transform="translate(510 135)"><g class="meteor" style="--md:0.07s" opacity="0"><g transform="rotate(-23)"><polygon points="-22,0 22,0 0,-210" fill="url(#trail-gpt)"/><polygon points="-10,0 10,0 0,-130" fill="#ecfdf5" opacity="0.55"/></g><g transform="scale(0.88)">
-  <circle r="40" fill="url(#boss-gpt-bg)" stroke="#10a37f" stroke-width="2"/>
-  <circle r="46" fill="none" stroke="#6ee7b7" stroke-width="1" stroke-dasharray="6 5" opacity="0.6"/>
-  <g transform="translate(-23 -23) scale(1.92)">
-    <path d="M9.205 8.658v-2.26c0-.19.072-.333.238-.428l4.543-2.616c.619-.357 1.356-.523 2.117-.523 2.854 0 4.662 2.212 4.662 4.566 0 .167 0 .357-.024.547l-4.71-2.759a.797.797 0 00-.856 0l-5.97 3.473zm10.609 8.8V12.06c0-.333-.143-.57-.429-.737l-5.97-3.473 1.95-1.118a.433.433 0 01.476 0l4.543 2.617c1.309.76 2.189 2.378 2.189 3.948 0 1.808-1.07 3.473-2.76 4.163zM7.802 12.703l-1.95-1.142c-.167-.095-.239-.238-.239-.428V5.899c0-2.545 1.95-4.472 4.591-4.472 1 0 1.927.333 2.712.928L8.23 5.067c-.285.166-.428.404-.428.737v6.898zM12 15.128l-2.795-1.57v-3.33L12 8.658l2.795 1.57v3.33L12 15.128zm1.796 7.23c-1 0-1.927-.332-2.712-.927l4.686-2.712c.285-.166.428-.404.428-.737v-6.898l1.974 1.142c.167.095.238.238.238.428v5.233c0 2.545-1.974 4.472-4.614 4.472zm-5.637-5.303l-4.544-2.617c-1.308-.761-2.188-2.378-2.188-3.948A4.482 4.482 0 014.21 6.327v5.423c0 .333.143.571.428.738l5.947 3.449-1.95 1.118a.432.432 0 01-.476 0zm-.262 3.9c-2.688 0-4.662-2.021-4.662-4.519 0-.19.024-.38.047-.57l4.686 2.71c.286.167.571.167.856 0l5.97-3.448v2.26c0 .19-.07.333-.237.428l-4.543 2.616c-.619.357-1.356.523-2.117.523zm5.899 2.83a5.947 5.947 0 005.827-4.756C22.287 18.339 24 15.84 24 13.296c0-1.665-.713-3.282-1.998-4.448.119-.5.19-.999.19-1.498 0-3.401-2.759-5.947-5.946-5.947-.642 0-1.26.095-1.88.31A5.962 5.962 0 0010.205 0a5.947 5.947 0 00-5.827 4.757C1.713 5.447 0 7.945 0 10.49c0 1.666.713 3.283 1.998 4.448-.119.5-.19 1-.19 1.499 0 3.401 2.759 5.946 5.946 5.946.642 0 1.26-.095 1.88-.309a5.96 5.96 0 004.162 1.713z" fill="#ffffff" fill-rule="evenodd"/>
-  </g>
-</g></g></g>
-    <g transform="translate(750 135)"><g class="meteor" style="--md:0.14s" opacity="0"><g transform="rotate(-23)"><polygon points="-22,0 22,0 0,-210" fill="url(#trail-gemini)"/><polygon points="-10,0 10,0 0,-130" fill="#eef2ff" opacity="0.55"/></g><g transform="scale(0.88)">
-  <circle r="40" fill="url(#boss-gemini-bg)" stroke="#60a5fa" stroke-width="2"/>
-  <circle r="46" fill="none" stroke="#c4b5fd" stroke-width="1" stroke-dasharray="6 5" opacity="0.6"/>
-  <g transform="translate(-25 -25) scale(2.08)">
-    <path d="M20.616 10.835a14.147 14.147 0 01-4.45-3.001 14.111 14.111 0 01-3.678-6.452.503.503 0 00-.975 0 14.134 14.134 0 01-3.679 6.452 14.155 14.155 0 01-4.45 3.001c-.65.28-1.318.505-2.002.678a.502.502 0 000 .975c.684.172 1.35.397 2.002.677a14.147 14.147 0 014.45 3.001 14.112 14.112 0 013.679 6.453.502.502 0 00.975 0c.172-.685.397-1.351.677-2.003a14.145 14.145 0 013.001-4.45 14.113 14.113 0 016.453-3.678.503.503 0 000-.975 13.245 13.245 0 01-2.003-.678z" fill="#3186FF"/>
-    <path d="M20.616 10.835a14.147 14.147 0 01-4.45-3.001 14.111 14.111 0 01-3.678-6.452.503.503 0 00-.975 0 14.134 14.134 0 01-3.679 6.452 14.155 14.155 0 01-4.45 3.001c-.65.28-1.318.505-2.002.678a.502.502 0 000 .975c.684.172 1.35.397 2.002.677a14.147 14.147 0 014.45 3.001 14.112 14.112 0 013.679 6.453.502.502 0 00.975 0c.172-.685.397-1.351.677-2.003a14.145 14.145 0 013.001-4.45 14.113 14.113 0 016.453-3.678.503.503 0 000-.975 13.245 13.245 0 01-2.003-.678z" fill="url(#gem-g0)"/>
-    <path d="M20.616 10.835a14.147 14.147 0 01-4.45-3.001 14.111 14.111 0 01-3.678-6.452.503.503 0 00-.975 0 14.134 14.134 0 01-3.679 6.452 14.155 14.155 0 01-4.45 3.001c-.65.28-1.318.505-2.002.678a.502.502 0 000 .975c.684.172 1.35.397 2.002.677a14.147 14.147 0 014.45 3.001 14.112 14.112 0 013.679 6.453.502.502 0 00.975 0c.172-.685.397-1.351.677-2.003a14.145 14.145 0 013.001-4.45 14.113 14.113 0 016.453-3.678.503.503 0 000-.975 13.245 13.245 0 01-2.003-.678z" fill="url(#gem-g1)"/>
-    <path d="M20.616 10.835a14.147 14.147 0 01-4.45-3.001 14.111 14.111 0 01-3.678-6.452.503.503 0 00-.975 0 14.134 14.134 0 01-3.679 6.452 14.155 14.155 0 01-4.45 3.001c-.65.28-1.318.505-2.002.678a.502.502 0 000 .975c.684.172 1.35.397 2.002.677a14.147 14.147 0 014.45 3.001 14.112 14.112 0 013.679 6.453.502.502 0 00.975 0c.172-.685.397-1.351.677-2.003a14.145 14.145 0 013.001-4.45 14.113 14.113 0 016.453-3.678.503.503 0 000-.975 13.245 13.245 0 01-2.003-.678z" fill="url(#gem-g2)"/>
-  </g>
-</g></g></g>
-
-    <!-- Shockwave Rings -->
-    <g transform="translate(270 135)"><circle class="shockwave" style="--md:0s" r="42" fill="none" stroke="#fb923c" stroke-width="3.5" opacity="0"/></g>
-    <g transform="translate(510 135)"><circle class="shockwave" style="--md:0.07s" r="42" fill="none" stroke="#34d399" stroke-width="3.5" opacity="0"/></g>
-    <g transform="translate(750 135)"><circle class="shockwave" style="--md:0.14s" r="42" fill="none" stroke="#a78bfa" stroke-width="3.5" opacity="0"/></g>
-
-    <!-- 36 Exploding Shards -->
-  <g transform="translate(270 135)"><polygon class="shard" style="--sx:70px;--sy:18px;--sr:-130deg;--sd:0.00s" points="0,-4 4,2.4 -2.8,4" fill="#fb923c" opacity="0"/></g>
-  <g transform="translate(270 135)"><polygon class="shard" style="--sx:93px;--sy:72px;--sr:171deg;--sd:0.00s" points="0,-6 4.800000000000001,0 0,6 -4.800000000000001,0" fill="#fb923c" opacity="0"/></g>
-  <g transform="translate(270 135)"><polygon class="shard" style="--sx:72px;--sy:143px;--sr:-212deg;--sd:0.00s" points="0,-8 8,4.8 -5.6,8" fill="#fb923c" opacity="0"/></g>
-  <g transform="translate(270 135)"><polygon class="shard" style="--sx:0px;--sy:199px;--sr:253deg;--sd:0.00s" points="0,-10 8.0,0 0,10 -8.0,0" fill="#fb923c" opacity="0"/></g>
-  <g transform="translate(270 135)"><polygon class="shard" style="--sx:-49px;--sy:103px;--sr:-294deg;--sd:0.00s" points="0,-4 4,2.4 -2.8,4" fill="#fb923c" opacity="0"/></g>
-  <g transform="translate(270 135)"><polygon class="shard" style="--sx:-117px;--sy:85px;--sr:335deg;--sd:0.00s" points="0,-6 4.800000000000001,0 0,6 -4.800000000000001,0" fill="#fb923c" opacity="0"/></g>
-  <g transform="translate(270 135)"><polygon class="shard" style="--sx:-172px;--sy:18px;--sr:-166deg;--sd:0.00s" points="0,-8 8,4.8 -5.6,8" fill="#fb923c" opacity="0"/></g>
-  <g transform="translate(270 135)"><polygon class="shard" style="--sx:-77px;--sy:-26px;--sr:207deg;--sd:0.00s" points="0,-10 8.0,0 0,10 -8.0,0" fill="#fb923c" opacity="0"/></g>
-  <g transform="translate(270 135)"><polygon class="shard" style="--sx:-63px;--sy:-91px;--sr:-248deg;--sd:0.00s" points="0,-4 4,2.4 -2.8,4" fill="#fb923c" opacity="0"/></g>
-  <g transform="translate(270 135)"><polygon class="shard" style="--sx:0px;--sy:-145px;--sr:289deg;--sd:0.00s" points="0,-6 4.800000000000001,0 0,6 -4.800000000000001,0" fill="#fb923c" opacity="0"/></g>
-  <g transform="translate(270 135)"><polygon class="shard" style="--sx:40px;--sy:-51px;--sr:-330deg;--sd:0.00s" points="0,-8 8,4.8 -5.6,8" fill="#fb923c" opacity="0"/></g>
-  <g transform="translate(270 135)"><polygon class="shard" style="--sx:101px;--sy:-41px;--sr:161deg;--sd:0.00s" points="0,-10 8.0,0 0,10 -8.0,0" fill="#fb923c" opacity="0"/></g>
-  <g transform="translate(510 135)"><polygon class="shard" style="--sx:80px;--sy:57px;--sr:-130deg;--sd:0.07s" points="0,-4 4,2.4 -2.8,4" fill="#34d399" opacity="0"/></g>
-  <g transform="translate(510 135)"><polygon class="shard" style="--sx:71px;--sy:122px;--sr:171deg;--sd:0.07s" points="0,-6 4.800000000000001,0 0,6 -4.800000000000001,0" fill="#34d399" opacity="0"/></g>
-  <g transform="translate(510 135)"><polygon class="shard" style="--sx:12px;--sy:181px;--sr:-212deg;--sd:0.07s" points="0,-8 8,4.8 -5.6,8" fill="#34d399" opacity="0"/></g>
-  <g transform="translate(510 135)"><polygon class="shard" style="--sx:-35px;--sy:90px;--sr:253deg;--sd:0.07s" points="0,-10 8.0,0 0,10 -8.0,0" fill="#34d399" opacity="0"/></g>
-  <g transform="translate(510 135)"><polygon class="shard" style="--sx:-97px;--sy:84px;--sr:-294deg;--sd:0.07s" points="0,-4 4,2.4 -2.8,4" fill="#34d399" opacity="0"/></g>
-  <g transform="translate(510 135)"><polygon class="shard" style="--sx:-154px;--sy:29px;--sr:335deg;--sd:0.07s" points="0,-6 4.800000000000001,0 0,6 -4.800000000000001,0" fill="#34d399" opacity="0"/></g>
-  <g transform="translate(510 135)"><polygon class="shard" style="--sx:-64px;--sy:-13px;--sr:-166deg;--sd:0.07s" points="0,-8 8,4.8 -5.6,8" fill="#34d399" opacity="0"/></g>
-  <g transform="translate(510 135)"><polygon class="shard" style="--sx:-61px;--sy:-71px;--sr:207deg;--sd:0.07s" points="0,-10 8.0,0 0,10 -8.0,0" fill="#34d399" opacity="0"/></g>
-  <g transform="translate(510 135)"><polygon class="shard" style="--sx:-11px;--sy:-127px;--sr:-248deg;--sd:0.07s" points="0,-4 4,2.4 -2.8,4" fill="#34d399" opacity="0"/></g>
-  <g transform="translate(510 135)"><polygon class="shard" style="--sx:79px;--sy:-146px;--sr:289deg;--sd:0.07s" points="0,-6 4.800000000000001,0 0,6 -4.800000000000001,0" fill="#34d399" opacity="0"/></g>
-  <g transform="translate(510 135)"><polygon class="shard" style="--sx:82px;--sy:-38px;--sr:-330deg;--sd:0.07s" points="0,-8 8,4.8 -5.6,8" fill="#34d399" opacity="0"/></g>
-  <g transform="translate(510 135)"><polygon class="shard" style="--sx:136px;--sy:8px;--sr:161deg;--sd:0.07s" points="0,-10 8.0,0 0,10 -8.0,0" fill="#34d399" opacity="0"/></g>
-  <g transform="translate(750 135)"><polygon class="shard" style="--sx:67px;--sy:103px;--sr:-130deg;--sd:0.14s" points="0,-4 4,2.4 -2.8,4" fill="#a78bfa" opacity="0"/></g>
-  <g transform="translate(750 135)"><polygon class="shard" style="--sx:21px;--sy:161px;--sr:171deg;--sd:0.14s" points="0,-6 4.800000000000001,0 0,6 -4.800000000000001,0" fill="#a78bfa" opacity="0"/></g>
-  <g transform="translate(750 135)"><polygon class="shard" style="--sx:-67px;--sy:187px;--sr:-212deg;--sd:0.14s" points="0,-8 8,4.8 -5.6,8" fill="#a78bfa" opacity="0"/></g>
-  <g transform="translate(750 135)"><polygon class="shard" style="--sx:-78px;--sy:80px;--sr:253deg;--sd:0.14s" points="0,-10 8.0,0 0,10 -8.0,0" fill="#a78bfa" opacity="0"/></g>
-  <g transform="translate(750 135)"><polygon class="shard" style="--sx:-135px;--sy:38px;--sr:-294deg;--sd:0.14s" points="0,-4 4,2.4 -2.8,4" fill="#a78bfa" opacity="0"/></g>
-  <g transform="translate(750 135)"><polygon class="shard" style="--sx:-161px;--sy:-46px;--sr:335deg;--sd:0.14s" points="0,-6 4.800000000000001,0 0,6 -4.800000000000001,0" fill="#a78bfa" opacity="0"/></g>
-  <g transform="translate(750 135)"><polygon class="shard" style="--sx:-56px;--sy:-52px;--sr:-166deg;--sd:0.14s" points="0,-8 8,4.8 -5.6,8" fill="#a78bfa" opacity="0"/></g>
-  <g transform="translate(750 135)"><polygon class="shard" style="--sx:-19px;--sy:-108px;--sr:207deg;--sd:0.14s" points="0,-10 8.0,0 0,10 -8.0,0" fill="#a78bfa" opacity="0"/></g>
-  <g transform="translate(750 135)"><polygon class="shard" style="--sx:60px;--sy:-135px;--sr:-248deg;--sd:0.14s" points="0,-4 4,2.4 -2.8,4" fill="#a78bfa" opacity="0"/></g>
-  <g transform="translate(750 135)"><polygon class="shard" style="--sx:63px;--sy:-32px;--sr:289deg;--sd:0.14s" points="0,-6 4.800000000000001,0 0,6 -4.800000000000001,0" fill="#a78bfa" opacity="0"/></g>
-  <g transform="translate(750 135)"><polygon class="shard" style="--sx:117px;--sy:1px;--sr:-330deg;--sd:0.14s" points="0,-8 8,4.8 -5.6,8" fill="#a78bfa" opacity="0"/></g>
-  <g transform="translate(750 135)"><polygon class="shard" style="--sx:144px;--sy:75px;--sr:161deg;--sd:0.14s" points="0,-10 8.0,0 0,10 -8.0,0" fill="#a78bfa" opacity="0"/></g>
-
-    <!-- Crisp Arcade Hit Popups -->
-    <g transform="translate(270 120)"><text class="dmg-pop" style="--md:0s" text-anchor="middle" font-family="Consolas,Impact,sans-serif" font-size="24" font-weight="900" fill="#fdba74" stroke="#7c2d12" stroke-width="0.8" opacity="0">9999!</text></g>
-    <g transform="translate(510 115)"><text class="dmg-pop" style="--md:0.07s" text-anchor="middle" font-family="Consolas,Impact,sans-serif" font-size="26" font-weight="900" fill="#6ee7b7" stroke="#064e3b" stroke-width="0.8" opacity="0">CRIT!</text></g>
-    <g transform="translate(750 120)"><text class="dmg-pop" style="--md:0.14s" text-anchor="middle" font-family="Consolas,Impact,sans-serif" font-size="24" font-weight="900" fill="#ddd6fe" stroke="#312e81" stroke-width="0.8" opacity="0">K.O.!</text></g>
-
-    <!-- AI Boss Victory Formation (clean, minimal, iconic!) -->
-    <g class="boss-stage" style="transform-origin:510px 135px" opacity="0">
-      <line x1="335" y1="126" x2="455" y2="126" stroke="#22d3ee" stroke-width="1.5" stroke-dasharray="5 5" opacity="0.6"/>
-      <line x1="565" y1="126" x2="685" y2="126" stroke="#a78bfa" stroke-width="1.5" stroke-dasharray="5 5" opacity="0.6"/>
-      <g transform="translate(290 126)"><g class="boss-hover-1">
-  <circle r="40" fill="url(#boss-claude-bg)" stroke="#d97757" stroke-width="2"/>
-  <circle r="46" fill="none" stroke="#fdba74" stroke-width="1" stroke-dasharray="6 5" opacity="0.6"/>
-  <g transform="translate(-24 -24) scale(2)">
-    <path d="M4.709 15.955l4.72-2.647.08-.23-.08-.128H9.2l-.79-.048-2.698-.073-2.339-.097-2.266-.122-.571-.121L0 11.784l.055-.352.48-.321.686.06 1.52.103 2.278.158 1.652.097 2.449.255h.389l.055-.157-.134-.098-.103-.097-2.358-1.596-2.552-1.688-1.336-.972-.724-.491-.364-.462-.158-1.008.656-.722.881.06.225.061.893.686 1.908 1.476 2.491 1.833.365.304.145-.103.019-.073-.164-.274-1.355-2.446-1.446-2.49-.644-1.032-.17-.619a2.97 2.97 0 01-.104-.729L6.283.134 6.696 0l.996.134.42.364.62 1.414 1.002 2.229 1.555 3.03.456.898.243.832.091.255h.158V9.01l.128-1.706.237-2.095.23-2.695.08-.76.376-.91.747-.492.584.28.48.685-.067.444-.286 1.851-.559 2.903-.364 1.942h.212l.243-.242.985-1.306 1.652-2.064.73-.82.85-.904.547-.431h1.033l.76 1.129-.34 1.166-1.064 1.347-.881 1.142-1.264 1.7-.79 1.36.073.11.188-.02 2.856-.606 1.543-.28 1.841-.315.833.388.091.395-.328.807-1.969.486-2.309.462-3.439.813-.042.03.049.061 1.549.146.662.036h1.622l3.02.225.79.522.474.638-.079.485-1.215.62-1.64-.389-3.829-.91-1.312-.329h-.182v.11l1.093 1.068 2.006 1.81 2.509 2.33.127.578-.322.455-.34-.049-2.205-1.657-.851-.747-1.926-1.62h-.128v.17l.444.649 2.345 3.521.122 1.08-.17.353-.608.213-.668-.122-1.374-1.925-1.415-2.167-1.143-1.943-.14.08-.674 7.254-.316.37-.729.28-.607-.461-.322-.747.322-1.476.389-1.924.315-1.53.286-1.9.17-.632-.012-.042-.14.018-1.434 1.967-2.18 2.945-1.726 1.845-.414.164-.717-.37.067-.662.401-.589 2.388-3.036 1.44-1.882.93-1.086-.006-.158h-.055L4.132 18.56l-1.13.146-.487-.456.061-.746.231-.243 1.908-1.312-.006.006z" fill="#D97757" fill-rule="nonzero"/>
-  </g>
-<text y="66" text-anchor="middle" font-family="Consolas,Segoe UI,sans-serif" font-size="14" font-weight="800" letter-spacing="2.5" fill="#fed7aa">CLAUDE</text></g></g>
-      <g transform="translate(510 126)"><g class="boss-hover-2">
-  <circle r="40" fill="url(#boss-gpt-bg)" stroke="#10a37f" stroke-width="2"/>
-  <circle r="46" fill="none" stroke="#6ee7b7" stroke-width="1" stroke-dasharray="6 5" opacity="0.6"/>
-  <g transform="translate(-23 -23) scale(1.92)">
-    <path d="M9.205 8.658v-2.26c0-.19.072-.333.238-.428l4.543-2.616c.619-.357 1.356-.523 2.117-.523 2.854 0 4.662 2.212 4.662 4.566 0 .167 0 .357-.024.547l-4.71-2.759a.797.797 0 00-.856 0l-5.97 3.473zm10.609 8.8V12.06c0-.333-.143-.57-.429-.737l-5.97-3.473 1.95-1.118a.433.433 0 01.476 0l4.543 2.617c1.309.76 2.189 2.378 2.189 3.948 0 1.808-1.07 3.473-2.76 4.163zM7.802 12.703l-1.95-1.142c-.167-.095-.239-.238-.239-.428V5.899c0-2.545 1.95-4.472 4.591-4.472 1 0 1.927.333 2.712.928L8.23 5.067c-.285.166-.428.404-.428.737v6.898zM12 15.128l-2.795-1.57v-3.33L12 8.658l2.795 1.57v3.33L12 15.128zm1.796 7.23c-1 0-1.927-.332-2.712-.927l4.686-2.712c.285-.166.428-.404.428-.737v-6.898l1.974 1.142c.167.095.238.238.238.428v5.233c0 2.545-1.974 4.472-4.614 4.472zm-5.637-5.303l-4.544-2.617c-1.308-.761-2.188-2.378-2.188-3.948A4.482 4.482 0 014.21 6.327v5.423c0 .333.143.571.428.738l5.947 3.449-1.95 1.118a.432.432 0 01-.476 0zm-.262 3.9c-2.688 0-4.662-2.021-4.662-4.519 0-.19.024-.38.047-.57l4.686 2.71c.286.167.571.167.856 0l5.97-3.448v2.26c0 .19-.07.333-.237.428l-4.543 2.616c-.619.357-1.356.523-2.117.523zm5.899 2.83a5.947 5.947 0 005.827-4.756C22.287 18.339 24 15.84 24 13.296c0-1.665-.713-3.282-1.998-4.448.119-.5.19-.999.19-1.498 0-3.401-2.759-5.947-5.946-5.947-.642 0-1.26.095-1.88.31A5.962 5.962 0 0010.205 0a5.947 5.947 0 00-5.827 4.757C1.713 5.447 0 7.945 0 10.49c0 1.666.713 3.283 1.998 4.448-.119.5-.19 1-.19 1.499 0 3.401 2.759 5.946 5.946 5.946.642 0 1.26-.095 1.88-.309a5.96 5.96 0 004.162 1.713z" fill="#ffffff" fill-rule="evenodd"/>
-  </g>
-<text y="66" text-anchor="middle" font-family="Consolas,Segoe UI,sans-serif" font-size="14" font-weight="800" letter-spacing="2.5" fill="#a7f3d0">GPT</text></g></g>
-      <g transform="translate(730 126)"><g class="boss-hover-3">
-  <circle r="40" fill="url(#boss-gemini-bg)" stroke="#60a5fa" stroke-width="2"/>
-  <circle r="46" fill="none" stroke="#c4b5fd" stroke-width="1" stroke-dasharray="6 5" opacity="0.6"/>
-  <g transform="translate(-25 -25) scale(2.08)">
-    <path d="M20.616 10.835a14.147 14.147 0 01-4.45-3.001 14.111 14.111 0 01-3.678-6.452.503.503 0 00-.975 0 14.134 14.134 0 01-3.679 6.452 14.155 14.155 0 01-4.45 3.001c-.65.28-1.318.505-2.002.678a.502.502 0 000 .975c.684.172 1.35.397 2.002.677a14.147 14.147 0 014.45 3.001 14.112 14.112 0 013.679 6.453.502.502 0 00.975 0c.172-.685.397-1.351.677-2.003a14.145 14.145 0 013.001-4.45 14.113 14.113 0 016.453-3.678.503.503 0 000-.975 13.245 13.245 0 01-2.003-.678z" fill="#3186FF"/>
-    <path d="M20.616 10.835a14.147 14.147 0 01-4.45-3.001 14.111 14.111 0 01-3.678-6.452.503.503 0 00-.975 0 14.134 14.134 0 01-3.679 6.452 14.155 14.155 0 01-4.45 3.001c-.65.28-1.318.505-2.002.678a.502.502 0 000 .975c.684.172 1.35.397 2.002.677a14.147 14.147 0 014.45 3.001 14.112 14.112 0 013.679 6.453.502.502 0 00.975 0c.172-.685.397-1.351.677-2.003a14.145 14.145 0 013.001-4.45 14.113 14.113 0 016.453-3.678.503.503 0 000-.975 13.245 13.245 0 01-2.003-.678z" fill="url(#gem-g0)"/>
-    <path d="M20.616 10.835a14.147 14.147 0 01-4.45-3.001 14.111 14.111 0 01-3.678-6.452.503.503 0 00-.975 0 14.134 14.134 0 01-3.679 6.452 14.155 14.155 0 01-4.45 3.001c-.65.28-1.318.505-2.002.678a.502.502 0 000 .975c.684.172 1.35.397 2.002.677a14.147 14.147 0 014.45 3.001 14.112 14.112 0 013.679 6.453.502.502 0 00.975 0c.172-.685.397-1.351.677-2.003a14.145 14.145 0 013.001-4.45 14.113 14.113 0 016.453-3.678.503.503 0 000-.975 13.245 13.245 0 01-2.003-.678z" fill="url(#gem-g1)"/>
-    <path d="M20.616 10.835a14.147 14.147 0 01-4.45-3.001 14.111 14.111 0 01-3.678-6.452.503.503 0 00-.975 0 14.134 14.134 0 01-3.679 6.452 14.155 14.155 0 01-4.45 3.001c-.65.28-1.318.505-2.002.678a.502.502 0 000 .975c.684.172 1.35.397 2.002.677a14.147 14.147 0 014.45 3.001 14.112 14.112 0 013.679 6.453.502.502 0 00.975 0c.172-.685.397-1.351.677-2.003a14.145 14.145 0 013.001-4.45 14.113 14.113 0 016.453-3.678.503.503 0 000-.975 13.245 13.245 0 01-2.003-.678z" fill="url(#gem-g2)"/>
-  </g>
-<text y="66" text-anchor="middle" font-family="Consolas,Segoe UI,sans-serif" font-size="14" font-weight="800" letter-spacing="2.5" fill="#ddd6fe">GEMINI</text></g></g>
+    <!-- Beat 1: Fast Intro Radar Sweep -->
+    <g class="intro-scan" opacity="0" pointer-events="none">
+      <rect x="0" y="0" width="130" height="270" fill="url(#scan-x)"/>
+      <line x1="129" y1="0" x2="129" y2="270" stroke="#67e8f9" stroke-width="1.4" stroke-opacity="0.65"/>
     </g>
 
-    <rect class="impact-flash" width="1020" height="270" fill="#e0f2fe" opacity="0" pointer-events="none"/>
+    <!-- Beat 2: Orbital Targeting Laser Beams + Lock-on Crosshairs -->
+    <g transform="translate(270 0)"><rect class="orbital-laser" style="--md:0.00s;transform-origin:0 0" x="-10" y="0" width="20" height="126" fill="url(#laser-claude)" opacity="0"/></g>
+    <g transform="translate(510 0)"><rect class="orbital-laser" style="--md:0.16s;transform-origin:0 0" x="-10" y="0" width="20" height="126" fill="url(#laser-gpt)" opacity="0"/></g>
+    <g transform="translate(750 0)"><rect class="orbital-laser" style="--md:0.32s;transform-origin:0 0" x="-10" y="0" width="20" height="126" fill="url(#laser-gemini)" opacity="0"/></g>
 
+    <g transform="translate(270 126)"><g class="target-reticle" style="--md:0.00s" opacity="0"><circle r="32" fill="none" stroke="#fb923c" stroke-width="1.8" stroke-dasharray="8 6"/><path d="M-42 0H-22 M22 0H42 M0 -42V-22 M0 22V42" stroke="#fb923c" stroke-width="1.8"/></g></g>
+    <g transform="translate(510 126)"><g class="target-reticle" style="--md:0.16s" opacity="0"><circle r="32" fill="none" stroke="#34d399" stroke-width="1.8" stroke-dasharray="8 6"/><path d="M-42 0H-22 M22 0H42 M0 -42V-22 M0 22V42" stroke="#34d399" stroke-width="1.8"/></g></g>
+    <g transform="translate(750 126)"><g class="target-reticle" style="--md:0.32s" opacity="0"><circle r="32" fill="none" stroke="#818cf8" stroke-width="1.8" stroke-dasharray="8 6"/><path d="M-42 0H-22 M22 0H42 M0 -42V-22 M0 22V42" stroke="#818cf8" stroke-width="1.8"/></g></g>
+
+    <!-- Rising Crater Embers -->
+  <circle class="ember" style="--ed:0.00s" cx="90" cy="250" r="1.4" fill="#fb923c" opacity="0"/>
+  <circle class="ember" style="--ed:0.18s" cx="139" cy="213" r="2.1" fill="#34d399" opacity="0"/>
+  <circle class="ember" style="--ed:0.36s" cx="188" cy="236" r="2.8" fill="#a78bfa" opacity="0"/>
+  <circle class="ember" style="--ed:0.54s" cx="238" cy="199" r="1.4" fill="#38bdf8" opacity="0"/>
+  <circle class="ember" style="--ed:0.72s" cx="287" cy="222" r="2.1" fill="#fb923c" opacity="0"/>
+  <circle class="ember" style="--ed:0.90s" cx="337" cy="245" r="2.8" fill="#34d399" opacity="0"/>
+  <circle class="ember" style="--ed:0.00s" cx="386" cy="208" r="1.4" fill="#a78bfa" opacity="0"/>
+  <circle class="ember" style="--ed:0.18s" cx="435" cy="231" r="2.1" fill="#38bdf8" opacity="0"/>
+  <circle class="ember" style="--ed:0.36s" cx="485" cy="194" r="2.8" fill="#fb923c" opacity="0"/>
+  <circle class="ember" style="--ed:0.54s" cx="534" cy="217" r="1.4" fill="#34d399" opacity="0"/>
+  <circle class="ember" style="--ed:0.72s" cx="584" cy="240" r="2.1" fill="#a78bfa" opacity="0"/>
+  <circle class="ember" style="--ed:0.90s" cx="633" cy="203" r="2.8" fill="#38bdf8" opacity="0"/>
+  <circle class="ember" style="--ed:0.00s" cx="682" cy="226" r="1.4" fill="#fb923c" opacity="0"/>
+  <circle class="ember" style="--ed:0.18s" cx="732" cy="249" r="2.1" fill="#34d399" opacity="0"/>
+  <circle class="ember" style="--ed:0.36s" cx="781" cy="212" r="2.8" fill="#a78bfa" opacity="0"/>
+  <circle class="ember" style="--ed:0.54s" cx="831" cy="235" r="1.4" fill="#38bdf8" opacity="0"/>
+  <circle class="ember" style="--ed:0.72s" cx="880" cy="198" r="2.1" fill="#fb923c" opacity="0"/>
+  <circle class="ember" style="--ed:0.90s" cx="930" cy="221" r="2.8" fill="#34d399" opacity="0"/>
+
+    <!-- Tri-Core Plasma Energy Beams connecting Claude <-> GPT <-> Gemini -->
+    <g fill="none" stroke-linecap="round">
+      <line class="energy-link" x1="322" y1="126" x2="458" y2="126" stroke="#fb923c" stroke-width="2.2" stroke-dasharray="14 18" opacity="0"/>
+      <line class="energy-link" x1="322" y1="126" x2="458" y2="126" stroke="#22d3ee" stroke-width="1" stroke-dasharray="6 26" opacity="0"/>
+      <line class="energy-link" x1="562" y1="126" x2="698" y2="126" stroke="#34d399" stroke-width="2.2" stroke-dasharray="14 18" opacity="0"/>
+      <line class="energy-link" x1="562" y1="126" x2="698" y2="126" stroke="#818cf8" stroke-width="1" stroke-dasharray="6 26" opacity="0"/>
+    </g>
+
+    <!-- Double Concentric Impact Shockwaves -->
+    <g transform="translate(270 126)"><circle class="shock-a" style="--md:0.00s" r="42" fill="none" stroke="#fb923c" stroke-width="3.6" opacity="0"/><circle class="shock-b" style="--md:0.00s" r="42" fill="none" stroke="#fed7aa" stroke-width="1.6" opacity="0"/></g>
+    <g transform="translate(510 126)"><circle class="shock-a" style="--md:0.16s" r="42" fill="none" stroke="#34d399" stroke-width="3.6" opacity="0"/><circle class="shock-b" style="--md:0.16s" r="42" fill="none" stroke="#a7f3d0" stroke-width="1.6" opacity="0"/></g>
+    <g transform="translate(750 126)"><circle class="shock-a" style="--md:0.32s" r="42" fill="none" stroke="#818cf8" stroke-width="3.6" opacity="0"/><circle class="shock-b" style="--md:0.32s" r="42" fill="none" stroke="#e0e7ff" stroke-width="1.6" opacity="0"/></g>
+
+    <!-- 36 Exploding Glass/Energy Shards -->
+  <g transform="translate(270 126)"><polygon class="shard" style="--sx:80px;--sy:16px;--sr:-140deg;--md:0.00s" points="0,-4 4,2.4 -2.8,4" fill="#fb923c" opacity="0"/></g>
+  <g transform="translate(270 126)"><polygon class="shard" style="--sx:101px;--sy:74px;--sr:183deg;--md:0.00s" points="0,-6 4.800000000000001,0 0,6 -4.800000000000001,0" fill="#fb923c" opacity="0"/></g>
+  <g transform="translate(270 126)"><polygon class="shard" style="--sx:77px;--sy:149px;--sr:-226deg;--md:0.00s" points="0,-8 8,4.8 -5.6,8" fill="#fb923c" opacity="0"/></g>
+  <g transform="translate(270 126)"><polygon class="shard" style="--sx:0px;--sy:207px;--sr:269deg;--md:0.00s" points="0,-10 8.0,0 0,10 -8.0,0" fill="#fb923c" opacity="0"/></g>
+  <g transform="translate(270 126)"><polygon class="shard" style="--sx:-49px;--sy:101px;--sr:-312deg;--md:0.00s" points="0,-4 4,2.4 -2.8,4" fill="#fb923c" opacity="0"/></g>
+  <g transform="translate(270 126)"><polygon class="shard" style="--sx:-117px;--sy:83px;--sr:145deg;--md:0.00s" points="0,-6 4.800000000000001,0 0,6 -4.800000000000001,0" fill="#fb923c" opacity="0"/></g>
+  <g transform="translate(270 126)"><polygon class="shard" style="--sx:-172px;--sy:16px;--sr:-188deg;--md:0.00s" points="0,-8 8,4.8 -5.6,8" fill="#fb923c" opacity="0"/></g>
+  <g transform="translate(270 126)"><polygon class="shard" style="--sx:-181px;--sy:-88px;--sr:231deg;--md:0.00s" points="0,-10 8.0,0 0,10 -8.0,0" fill="#fb923c" opacity="0"/></g>
+  <g transform="translate(270 126)"><polygon class="shard" style="--sx:-58px;--sy:-84px;--sr:-274deg;--md:0.00s" points="0,-4 4,2.4 -2.8,4" fill="#fb923c" opacity="0"/></g>
+  <g transform="translate(270 126)"><polygon class="shard" style="--sx:0px;--sy:-137px;--sr:317deg;--md:0.00s" points="0,-6 4.800000000000001,0 0,6 -4.800000000000001,0" fill="#fb923c" opacity="0"/></g>
+  <g transform="translate(270 126)"><polygon class="shard" style="--sx:95px;--sy:-149px;--sr:-150deg;--md:0.00s" points="0,-8 8,4.8 -5.6,8" fill="#fb923c" opacity="0"/></g>
+  <g transform="translate(270 126)"><polygon class="shard" style="--sx:84px;--sy:-33px;--sr:193deg;--md:0.00s" points="0,-10 8.0,0 0,10 -8.0,0" fill="#fb923c" opacity="0"/></g>
+  <g transform="translate(510 126)"><polygon class="shard" style="--sx:87px;--sy:63px;--sr:-140deg;--md:0.16s" points="0,-4 4,2.4 -2.8,4" fill="#34d399" opacity="0"/></g>
+  <g transform="translate(510 126)"><polygon class="shard" style="--sx:71px;--sy:132px;--sr:183deg;--md:0.16s" points="0,-6 4.800000000000001,0 0,6 -4.800000000000001,0" fill="#34d399" opacity="0"/></g>
+  <g transform="translate(510 126)"><polygon class="shard" style="--sx:4px;--sy:189px;--sr:-226deg;--md:0.16s" points="0,-8 8,4.8 -5.6,8" fill="#34d399" opacity="0"/></g>
+  <g transform="translate(510 126)"><polygon class="shard" style="--sx:-38px;--sy:86px;--sr:269deg;--md:0.16s" points="0,-10 8.0,0 0,10 -8.0,0" fill="#34d399" opacity="0"/></g>
+  <g transform="translate(510 126)"><polygon class="shard" style="--sx:-100px;--sy:77px;--sr:-312deg;--md:0.16s" points="0,-4 4,2.4 -2.8,4" fill="#34d399" opacity="0"/></g>
+  <g transform="translate(510 126)"><polygon class="shard" style="--sx:-154px;--sy:20px;--sr:145deg;--md:0.16s" points="0,-6 4.800000000000001,0 0,6 -4.800000000000001,0" fill="#34d399" opacity="0"/></g>
+  <g transform="translate(510 126)"><polygon class="shard" style="--sx:-168px;--sy:-76px;--sr:-188deg;--md:0.16s" points="0,-8 8,4.8 -5.6,8" fill="#34d399" opacity="0"/></g>
+  <g transform="translate(510 126)"><polygon class="shard" style="--sx:-51px;--sy:-68px;--sr:231deg;--md:0.16s" points="0,-10 8.0,0 0,10 -8.0,0" fill="#34d399" opacity="0"/></g>
+  <g transform="translate(510 126)"><polygon class="shard" style="--sx:-3px;--sy:-119px;--sr:-274deg;--md:0.16s" points="0,-4 4,2.4 -2.8,4" fill="#34d399" opacity="0"/></g>
+  <g transform="translate(510 126)"><polygon class="shard" style="--sx:82px;--sy:-135px;--sr:317deg;--md:0.16s" points="0,-6 4.800000000000001,0 0,6 -4.800000000000001,0" fill="#34d399" opacity="0"/></g>
+  <g transform="translate(510 126)"><polygon class="shard" style="--sx:178px;--sy:-93px;--sr:-150deg;--md:0.16s" points="0,-8 8,4.8 -5.6,8" fill="#34d399" opacity="0"/></g>
+  <g transform="translate(510 126)"><polygon class="shard" style="--sx:116px;--sy:13px;--sr:193deg;--md:0.16s" points="0,-10 8.0,0 0,10 -8.0,0" fill="#34d399" opacity="0"/></g>
+  <g transform="translate(750 126)"><polygon class="shard" style="--sx:64px;--sy:115px;--sr:-140deg;--md:0.32s" points="0,-4 4,2.4 -2.8,4" fill="#818cf8" opacity="0"/></g>
+  <g transform="translate(750 126)"><polygon class="shard" style="--sx:7px;--sy:171px;--sr:183deg;--md:0.32s" points="0,-6 4.800000000000001,0 0,6 -4.800000000000001,0" fill="#818cf8" opacity="0"/></g>
+  <g transform="translate(750 126)"><polygon class="shard" style="--sx:-88px;--sy:187px;--sr:-226deg;--md:0.32s" points="0,-8 8,4.8 -5.6,8" fill="#818cf8" opacity="0"/></g>
+  <g transform="translate(750 126)"><polygon class="shard" style="--sx:-83px;--sy:69px;--sr:269deg;--md:0.32s" points="0,-10 8.0,0 0,10 -8.0,0" fill="#818cf8" opacity="0"/></g>
+  <g transform="translate(750 126)"><polygon class="shard" style="--sx:-136px;--sy:22px;--sr:-312deg;--md:0.32s" points="0,-4 4,2.4 -2.8,4" fill="#818cf8" opacity="0"/></g>
+  <g transform="translate(750 126)"><polygon class="shard" style="--sx:-154px;--sy:-63px;--sr:145deg;--md:0.32s" points="0,-6 4.800000000000001,0 0,6 -4.800000000000001,0" fill="#818cf8" opacity="0"/></g>
+  <g transform="translate(750 126)"><polygon class="shard" style="--sx:-43px;--sy:-51px;--sr:-188deg;--md:0.32s" points="0,-8 8,4.8 -5.6,8" fill="#818cf8" opacity="0"/></g>
+  <g transform="translate(750 126)"><polygon class="shard" style="--sx:-6px;--sy:-101px;--sr:231deg;--md:0.32s" points="0,-10 8.0,0 0,10 -8.0,0" fill="#818cf8" opacity="0"/></g>
+  <g transform="translate(750 126)"><polygon class="shard" style="--sx:71px;--sy:-121px;--sr:-274deg;--md:0.32s" points="0,-4 4,2.4 -2.8,4" fill="#818cf8" opacity="0"/></g>
+  <g transform="translate(750 126)"><polygon class="shard" style="--sx:161px;--sy:-87px;--sr:317deg;--md:0.32s" points="0,-6 4.800000000000001,0 0,6 -4.800000000000001,0" fill="#818cf8" opacity="0"/></g>
+  <g transform="translate(750 126)"><polygon class="shard" style="--sx:98px;--sy:11px;--sr:-150deg;--md:0.32s" points="0,-8 8,4.8 -5.6,8" fill="#818cf8" opacity="0"/></g>
+  <g transform="translate(750 126)"><polygon class="shard" style="--sx:120px;--sy:78px;--sr:193deg;--md:0.32s" points="0,-10 8.0,0 0,10 -8.0,0" fill="#818cf8" opacity="0"/></g>
+
+    <!-- Beat 3 & 4: Continuous 1-2-3 AI Boss Orbs (Drop -> Squash/Bounce -> Hover -> Hyper-Warp!) -->
+    <g transform="translate(270 126)">
+      <g class="boss-orb" style="--md:0.00s" opacity="0">
+        <!-- Falling plasma comet tail (only visible during drop) -->
+        <g class="orb-tail" style="--md:0.00s">
+          <polygon points="-24,0 24,0 0,-220" fill="url(#trail-claude)"/>
+          <polygon points="-10,0 10,0 0,-135" fill="#ffffff" opacity="0.6"/>
+        </g>
+        <!-- Dual counter-rotating holographic halos (appear on landing) -->
+        <g class="orb-halo" style="--md:0.00s">
+          <circle r="48" fill="none" stroke="#fdba74" stroke-width="1.2" stroke-dasharray="10 6" class="spin-cw"/>
+          <circle r="54" fill="none" stroke="#d97757" stroke-width="0.9" stroke-dasharray="3 9" opacity="0.7" class="spin-ccw"/>
+        </g>
+        <!-- Core medallion + official brand logo -->
+        <circle r="40" fill="url(#boss-claude-bg)" stroke="#d97757" stroke-width="2.2"/>
+        <g transform="translate(-24 -24) scale(2)"><path d="M4.709 15.955l4.72-2.647.08-.23-.08-.128H9.2l-.79-.048-2.698-.073-2.339-.097-2.266-.122-.571-.121L0 11.784l.055-.352.48-.321.686.06 1.52.103 2.278.158 1.652.097 2.449.255h.389l.055-.157-.134-.098-.103-.097-2.358-1.596-2.552-1.688-1.336-.972-.724-.491-.364-.462-.158-1.008.656-.722.881.06.225.061.893.686 1.908 1.476 2.491 1.833.365.304.145-.103.019-.073-.164-.274-1.355-2.446-1.446-2.49-.644-1.032-.17-.619a2.97 2.97 0 01-.104-.729L6.283.134 6.696 0l.996.134.42.364.62 1.414 1.002 2.229 1.555 3.03.456.898.243.832.091.255h.158V9.01l.128-1.706.237-2.095.23-2.695.08-.76.376-.91.747-.492.584.28.48.685-.067.444-.286 1.851-.559 2.903-.364 1.942h.212l.243-.242.985-1.306 1.652-2.064.73-.82.85-.904.547-.431h1.033l.76 1.129-.34 1.166-1.064 1.347-.881 1.142-1.264 1.7-.79 1.36.073.11.188-.02 2.856-.606 1.543-.28 1.841-.315.833.388.091.395-.328.807-1.969.486-2.309.462-3.439.813-.042.03.049.061 1.549.146.662.036h1.622l3.02.225.79.522.474.638-.079.485-1.215.62-1.64-.389-3.829-.91-1.312-.329h-.182v.11l1.093 1.068 2.006 1.81 2.509 2.33.127.578-.322.455-.34-.049-2.205-1.657-.851-.747-1.926-1.62h-.128v.17l.444.649 2.345 3.521.122 1.08-.17.353-.608.213-.668-.122-1.374-1.925-1.415-2.167-1.143-1.943-.14.08-.674 7.254-.316.37-.729.28-.607-.461-.322-.747.322-1.476.389-1.924.315-1.53.286-1.9.17-.632-.012-.042-.14.018-1.434 1.967-2.18 2.945-1.726 1.845-.414.164-.717-.37.067-.662.401-.589 2.388-3.036 1.44-1.882.93-1.086-.006-.158h-.055L4.132 18.56l-1.13.146-.487-.456.061-.746.231-.243 1.908-1.312-.006.006z" fill="#D97757" fill-rule="nonzero"/></g>
+        <!-- Label appears right after impact bounce -->
+        <text class="orb-label" style="--md:0.00s" y="66" text-anchor="middle" font-family="Consolas,Segoe UI,sans-serif" font-size="13.5" font-weight="800" letter-spacing="2.4" fill="#fed7aa">CLAUDE</text>
+      </g></g>
+    <g transform="translate(510 126)">
+      <g class="boss-orb" style="--md:0.16s" opacity="0">
+        <!-- Falling plasma comet tail (only visible during drop) -->
+        <g class="orb-tail" style="--md:0.16s">
+          <polygon points="-24,0 24,0 0,-220" fill="url(#trail-gpt)"/>
+          <polygon points="-10,0 10,0 0,-135" fill="#ffffff" opacity="0.6"/>
+        </g>
+        <!-- Dual counter-rotating holographic halos (appear on landing) -->
+        <g class="orb-halo" style="--md:0.16s">
+          <circle r="48" fill="none" stroke="#6ee7b7" stroke-width="1.2" stroke-dasharray="10 6" class="spin-cw"/>
+          <circle r="54" fill="none" stroke="#10a37f" stroke-width="0.9" stroke-dasharray="3 9" opacity="0.7" class="spin-ccw"/>
+        </g>
+        <!-- Core medallion + official brand logo -->
+        <circle r="40" fill="url(#boss-gpt-bg)" stroke="#10a37f" stroke-width="2.2"/>
+        <g transform="translate(-23 -23) scale(1.92)"><path d="M9.205 8.658v-2.26c0-.19.072-.333.238-.428l4.543-2.616c.619-.357 1.356-.523 2.117-.523 2.854 0 4.662 2.212 4.662 4.566 0 .167 0 .357-.024.547l-4.71-2.759a.797.797 0 00-.856 0l-5.97 3.473zm10.609 8.8V12.06c0-.333-.143-.57-.429-.737l-5.97-3.473 1.95-1.118a.433.433 0 01.476 0l4.543 2.617c1.309.76 2.189 2.378 2.189 3.948 0 1.808-1.07 3.473-2.76 4.163zM7.802 12.703l-1.95-1.142c-.167-.095-.239-.238-.239-.428V5.899c0-2.545 1.95-4.472 4.591-4.472 1 0 1.927.333 2.712.928L8.23 5.067c-.285.166-.428.404-.428.737v6.898zM12 15.128l-2.795-1.57v-3.33L12 8.658l2.795 1.57v3.33L12 15.128zm1.796 7.23c-1 0-1.927-.332-2.712-.927l4.686-2.712c.285-.166.428-.404.428-.737v-6.898l1.974 1.142c.167.095.238.238.238.428v5.233c0 2.545-1.974 4.472-4.614 4.472zm-5.637-5.303l-4.544-2.617c-1.308-.761-2.188-2.378-2.188-3.948A4.482 4.482 0 014.21 6.327v5.423c0 .333.143.571.428.738l5.947 3.449-1.95 1.118a.432.432 0 01-.476 0zm-.262 3.9c-2.688 0-4.662-2.021-4.662-4.519 0-.19.024-.38.047-.57l4.686 2.71c.286.167.571.167.856 0l5.97-3.448v2.26c0 .19-.07.333-.237.428l-4.543 2.616c-.619.357-1.356.523-2.117.523zm5.899 2.83a5.947 5.947 0 005.827-4.756C22.287 18.339 24 15.84 24 13.296c0-1.665-.713-3.282-1.998-4.448.119-.5.19-.999.19-1.498 0-3.401-2.759-5.947-5.946-5.947-.642 0-1.26.095-1.88.31A5.962 5.962 0 0010.205 0a5.947 5.947 0 00-5.827 4.757C1.713 5.447 0 7.945 0 10.49c0 1.666.713 3.283 1.998 4.448-.119.5-.19 1-.19 1.499 0 3.401 2.759 5.946 5.946 5.946.642 0 1.26-.095 1.88-.309a5.96 5.96 0 004.162 1.713z" fill="#ffffff" fill-rule="evenodd"/></g>
+        <!-- Label appears right after impact bounce -->
+        <text class="orb-label" style="--md:0.16s" y="66" text-anchor="middle" font-family="Consolas,Segoe UI,sans-serif" font-size="13.5" font-weight="800" letter-spacing="2.4" fill="#a7f3d0">GPT</text>
+      </g></g>
+    <g transform="translate(750 126)">
+      <g class="boss-orb" style="--md:0.32s" opacity="0">
+        <!-- Falling plasma comet tail (only visible during drop) -->
+        <g class="orb-tail" style="--md:0.32s">
+          <polygon points="-24,0 24,0 0,-220" fill="url(#trail-gemini)"/>
+          <polygon points="-10,0 10,0 0,-135" fill="#ffffff" opacity="0.6"/>
+        </g>
+        <!-- Dual counter-rotating holographic halos (appear on landing) -->
+        <g class="orb-halo" style="--md:0.32s">
+          <circle r="48" fill="none" stroke="#c4b5fd" stroke-width="1.2" stroke-dasharray="10 6" class="spin-cw"/>
+          <circle r="54" fill="none" stroke="#60a5fa" stroke-width="0.9" stroke-dasharray="3 9" opacity="0.7" class="spin-ccw"/>
+        </g>
+        <!-- Core medallion + official brand logo -->
+        <circle r="40" fill="url(#boss-gemini-bg)" stroke="#60a5fa" stroke-width="2.2"/>
+        <g transform="translate(-25 -25) scale(2.08)"><path d="M20.616 10.835a14.147 14.147 0 01-4.45-3.001 14.111 14.111 0 01-3.678-6.452.503.503 0 00-.975 0 14.134 14.134 0 01-3.679 6.452 14.155 14.155 0 01-4.45 3.001c-.65.28-1.318.505-2.002.678a.502.502 0 000 .975c.684.172 1.35.397 2.002.677a14.147 14.147 0 014.45 3.001 14.112 14.112 0 013.679 6.453.502.502 0 00.975 0c.172-.685.397-1.351.677-2.003a14.145 14.145 0 013.001-4.45 14.113 14.113 0 016.453-3.678.503.503 0 000-.975 13.245 13.245 0 01-2.003-.678z" fill="#3186FF"/><path d="M20.616 10.835a14.147 14.147 0 01-4.45-3.001 14.111 14.111 0 01-3.678-6.452.503.503 0 00-.975 0 14.134 14.134 0 01-3.679 6.452 14.155 14.155 0 01-4.45 3.001c-.65.28-1.318.505-2.002.678a.502.502 0 000 .975c.684.172 1.35.397 2.002.677a14.147 14.147 0 014.45 3.001 14.112 14.112 0 013.679 6.453.502.502 0 00.975 0c.172-.685.397-1.351.677-2.003a14.145 14.145 0 013.001-4.45 14.113 14.113 0 016.453-3.678.503.503 0 000-.975 13.245 13.245 0 01-2.003-.678z" fill="url(#gem-g0)"/><path d="M20.616 10.835a14.147 14.147 0 01-4.45-3.001 14.111 14.111 0 01-3.678-6.452.503.503 0 00-.975 0 14.134 14.134 0 01-3.679 6.452 14.155 14.155 0 01-4.45 3.001c-.65.28-1.318.505-2.002.678a.502.502 0 000 .975c.684.172 1.35.397 2.002.677a14.147 14.147 0 014.45 3.001 14.112 14.112 0 013.679 6.453.502.502 0 00.975 0c.172-.685.397-1.351.677-2.003a14.145 14.145 0 013.001-4.45 14.113 14.113 0 016.453-3.678.503.503 0 000-.975 13.245 13.245 0 01-2.003-.678z" fill="url(#gem-g1)"/><path d="M20.616 10.835a14.147 14.147 0 01-4.45-3.001 14.111 14.111 0 01-3.678-6.452.503.503 0 00-.975 0 14.134 14.134 0 01-3.679 6.452 14.155 14.155 0 01-4.45 3.001c-.65.28-1.318.505-2.002.678a.502.502 0 000 .975c.684.172 1.35.397 2.002.677a14.147 14.147 0 014.45 3.001 14.112 14.112 0 013.679 6.453.502.502 0 00.975 0c.172-.685.397-1.351.677-2.003a14.145 14.145 0 013.001-4.45 14.113 14.113 0 016.453-3.678.503.503 0 000-.975 13.245 13.245 0 01-2.003-.678z" fill="url(#gem-g2)"/></g>
+        <!-- Label appears right after impact bounce -->
+        <text class="orb-label" style="--md:0.32s" y="66" text-anchor="middle" font-family="Consolas,Segoe UI,sans-serif" font-size="13.5" font-weight="800" letter-spacing="2.4" fill="#ddd6fe">GEMINI</text>
+      </g></g>
+
+    <!-- 1-2-3 Arcade Combo Hit Popups -->
+    <g transform="translate(270 112)"><text class="dmg-pop" style="--md:0.00s" text-anchor="middle" font-family="Consolas,Impact,sans-serif" font-size="22" font-weight="900" fill="#fdba74" stroke="#7c2d12" stroke-width="0.8" opacity="0">1 HIT · 3333</text></g>
+    <g transform="translate(510 108)"><text class="dmg-pop" style="--md:0.16s" text-anchor="middle" font-family="Consolas,Impact,sans-serif" font-size="24" font-weight="900" fill="#6ee7b7" stroke="#064e3b" stroke-width="0.8" opacity="0">2 HIT · 6666</text></g>
+    <g transform="translate(750 104)"><text class="dmg-pop" style="--md:0.32s" text-anchor="middle" font-family="Consolas,Impact,sans-serif" font-size="26" font-weight="900" fill="#e0e7ff" stroke="#312e81" stroke-width="0.9" opacity="0">3 HIT · K.O.!</text></g>
+
+    <!-- Minimal Arcade COMBO x3 Badge -->
+    <g class="combo-badge" style="transform-origin:510px 232px" opacity="0">
+      <rect x="432" y="218" width="156" height="26" rx="13" fill="#071326" fill-opacity="0.92" stroke="#22d3ee" stroke-width="1.2" stroke-opacity="0.75"/>
+      <text x="510" y="235" text-anchor="middle" font-family="Consolas,Menlo,monospace" font-size="11.5" font-weight="800" letter-spacing="2" fill="#22d3ee">COMBO ×3</text>
+    </g>
+
+    <!-- Beat 5: Reboot Scanline on Reassembly -->
+    <g class="reboot-scan" opacity="0" pointer-events="none">
+      <rect x="0" y="0" width="1020" height="32" fill="url(#reboot-y)"/>
+      <line x1="0" y1="31" x2="1020" y2="31" stroke="#67e8f9" stroke-width="1.8"/>
+    </g>
+
+    <!-- Impact Flash Overlay -->
+    <rect class="impact-flash" width="1020" height="270" fill="#e0f2fe" opacity="0" pointer-events="none"/>
   </g>
   <rect x="0.75" y="0.75" width="1018.5" height="268.5" rx="15.5" fill="none" stroke="url(#outer-stroke)" stroke-width="1.5"/>
   <g fill="none" stroke="#22d3ee" stroke-width="1.4" stroke-linecap="square" opacity="0.65"><path d="M7 18V7H18"/><path d="M1002 7H1013V18"/><path d="M7 252V263H18"/><path d="M1002 263H1013V252"/></g>
