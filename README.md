@@ -1,91 +1,60 @@
-<p align="center">
-  <img src="./assets/profile-banner.png" width="100%" alt="Contione - AI Engineering, Distributed Systems, and .NET" />
-</p>
+<img src="./assets/shanghai.webp" width="100%" alt="Contione on the Shanghai waterfront with a tennis racket and a pelican on a bike" />
 
 <p align="center">
-  <a href="https://www.contione.cn"><img src="https://img.shields.io/badge/Website-contione.cn-19d3c5?style=flat-square&labelColor=111820" alt="Website" /></a>
-  <img src="https://img.shields.io/badge/Based_in-Shanghai-f2745f?style=flat-square&labelColor=111820" alt="Based in Shanghai" />
-  <img src="https://img.shields.io/badge/Focus-Agentic_AI-35d07f?style=flat-square&labelColor=111820" alt="Focus: Agentic AI" />
-  <img src="https://img.shields.io/badge/Stack-.NET_%7C_C%23-58a6ff?style=flat-square&labelColor=111820" alt="Stack: .NET and C#" />
+  <strong>I build distributed .NET systems and AI tools in Shanghai.</strong><br>
+  工作之余，我给不同的模型出同一道题，看看它们怎么写动画。
 </p>
 
-<h3 align="center">Building reliable systems where AI, data, and software architecture meet.</h3>
+## Model Lab · 鹈鹕骑行实验
+
+**用 SVG 画一只骑自行车的鹈鹕。** 看一圈脚踏，再看车轮、围巾和远处的风景怎样跟着动。
 
 <p align="center">
-  Focused on AI agents, distributed .NET systems, workflow engines, and developer tooling.<br />
-  Turning complex infrastructure into small, explicit, and replaceable building blocks.
+  <a href="https://contione.github.io/pelican-cycle-lab/versions/2026-12-12-1641-gpt-6.3-astra.html"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/citrus-still.webp"><img width="32%" alt="gpt-6.3-astra · 柑橘海岸" src="./assets/citrus.webp"></picture></a>
+  <a href="https://contione.github.io/pelican-cycle-lab/versions/2026-12-11-2327-claude-opus-5.5.html"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/wheat-still.webp"><img width="32%" alt="Claude Opus 5.5 · 麦浪夕照" src="./assets/wheat.webp"></picture></a>
+  <a href="https://contione.github.io/pelican-cycle-lab/versions/2026-12-11-gemini-4-neon.html"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/neon-still.webp"><img width="32%" alt="Gemini 4 Neon · 霓虹海湾" src="./assets/neon.webp"></picture></a>
 </p>
-
-## Current focus
 
 <p align="center">
-  <img src="./assets/focus-terminal.svg" width="100%" alt="Current focus: Agentic AI, Distributed .NET, Workflow Engines, and Developer Tooling" />
+  <strong>gpt-6.3-astra</strong> &nbsp;·&nbsp; <strong>Claude Opus 5.5</strong> &nbsp;·&nbsp; <strong>Gemini 4 Neon</strong><br>
+  <sub>2026.12.11 – 12.12　按实验记录从左到右排列，点击画面播放原版</sub>
 </p>
-
-## AIGC Lab
-
-<p>
-  A collection of generative tools, AI-built product interfaces, and creative coding experiments.
-  <a href="https://github.com/contione?tab=repositories&q=topic%3Acontione-aigc-lab">View the complete collection</a>.
-</p>
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/contione/nova-aigc-studio">NOVA AIGC Studio</a></h3>
-      <p>Image generation workspace and node-based infinite canvas for visual creators.</p>
-      <p><code>Generative AI</code> <code>React</code> <code>Infinite Canvas</code></p>
-      <a href="https://contione.github.io/nova-aigc-studio/">Live demo</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/contione/travel-store-ui">Travel Store UI</a></h3>
-      <p>Mobile-first workspace for travel teams, activities, payments, and departure check-in.</p>
-      <p><code>AI-built UI</code> <code>React</code> <code>Travel</code></p>
-      <a href="https://contione.github.io/travel-store-ui/">Live demo</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/contione/daily-sport-ios">Daily Sport iOS</a></h3>
-      <p>An iOS-inspired fitness tracker focused on daily activity and clear progress.</p>
-      <p><code>AI-built UI</code> <code>React</code> <code>Fitness</code></p>
-      <a href="https://contione.github.io/daily-sport-ios/">Live demo</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/contione/shanghai-3d-city">Shanghai 3D City</a></h3>
-      <p>An interactive Lujiazui skyline with day and night modes.</p>
-      <p><code>Creative Coding</code> <code>Three.js</code> <code>3D</code></p>
-      <a href="https://github.com/contione/shanghai-3d-city">View repository</a>
-    </td>
-  </tr>
-</table>
-
-## Toolbox
-
-<p>
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,py,aws,azure,kubernetes,docker,terraform,postgres,redis,elasticsearch,react,ts,nodejs,vite,nginx,linux,git,githubactions,powershell&amp;theme=dark&amp;perline=20" width="100%" alt="C#, .NET, Python, AWS, Azure, Kubernetes, Docker, Terraform, PostgreSQL, Redis, Elasticsearch, React, TypeScript, Node.js, Vite, Nginx, Linux, Git, GitHub Actions, and PowerShell" />
-</p>
-
-<p>
-  <a href="https://aws.amazon.com/eks/"><img src="https://img.shields.io/badge/Amazon_EKS-FF9900?style=flat-square&amp;logo=amazoneks&amp;logoColor=white" alt="Amazon EKS" /></a>
-  <a href="https://azure.microsoft.com/products/kubernetes-service"><img src="https://img.shields.io/badge/Azure_AKS-0078D4?style=flat-square&amp;logo=microsoftazure&amp;logoColor=white" alt="Azure Kubernetes Service" /></a>
-  <a href="https://github.com/contione?tab=repositories"><img src="https://img.shields.io/badge/DevOps-2088FF?style=flat-square&amp;logo=azuredevops&amp;logoColor=white" alt="DevOps" /></a>
-  <a href="https://github.com/anthropics/claude-code"><img src="https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Claude Code" /></a>
-  <a href="https://github.com/openai/codex"><img src="https://img.shields.io/badge/OpenAI_Codex-10A37F?style=flat-square&logo=openai&logoColor=white" alt="OpenAI Codex" /></a>
-  <a href="https://github.com/badlogic/pi-mono"><img src="https://img.shields.io/badge/Pi_Coding_Agent-F2C94C?style=flat-square&logo=gnometerminal&logoColor=111820" alt="Pi Coding Agent" /></a>
-  <a href="https://github.com/mpfaffenberger/code_puppy"><img src="https://img.shields.io/badge/Code_Puppy-Agentic_Coding-19D3C5?style=flat-square&logo=python&logoColor=111820" alt="Code Puppy" /></a>
-</p>
-
-```csharp
-public sealed record EngineeringStyle(
-    bool ClearBoundaries = true,
-    bool ObservableBehavior = true,
-    bool ReplaceableInfrastructure = true,
-    bool ProductionBeforeDemo = true);
-```
 
 <p align="center">
-  <a href="https://github.com/contione?tab=repositories">Explore repositories</a>
-  &nbsp;&middot;&nbsp;
-  <a href="https://www.contione.cn">Read notes</a>
+  <a href="https://contione.github.io/pelican-cycle-lab/"><strong>全部骑行实验 ↗</strong></a> &nbsp; / &nbsp;
+  <a href="https://github.com/contione/pelican-cycle-lab">SVG 源码</a> &nbsp; / &nbsp;
+  <a href="https://contione.github.io/pelican-wukong-candy/">下一题 · 鹈鹕与悟空 ↗</a>
+</p>
+
+## Creative Coding · 创意作品
+
+<p align="center">
+  <a href="https://contione.github.io/nova-aigc-studio/"><img src="./assets/nova.webp" width="49%" alt="NOVA AIGC Studio · 霓虹跑车、云海之城与深海鲸鱼"></a>
+  <a href="https://contione.github.io/moyu-gif/"><img src="./assets/moyu.webp" width="49%" alt="摸鱼补给站 · 在改了在改了、喝口再卷、到点跑路"></a>
+</p>
+
+**[NOVA AIGC Studio](https://github.com/contione/nova-aigc-studio)**　用节点串起提示词、参考图和生成结果，在无限画布上探索不同构图。 [体验画布 ↗](https://contione.github.io/nova-aigc-studio/)
+
+**[摸鱼补给站](https://github.com/contione/moyu-gif)**　把打工猫和黑帽鸭做成循环动图，提供聊天大图和小尺寸 Emoji。 [挑一张表情 ↗](https://contione.github.io/moyu-gif/)
+
+[Shanghai 3D City](https://github.com/contione/shanghai-3d-city) · 陆家嘴昼夜漫游　 /　[Daily Sport](https://contione.github.io/daily-sport-ios/) · 运动记录　 /　[Travel Store](https://contione.github.io/travel-store-ui/) · 旅行门店
+
+## Engineering · 开源工具
+
+- **[Contione.DDB](https://github.com/contione/Contione.DDB)**　用 C# 组合 DynamoDB 查询，处理条件写入和分页游标校验。
+- **[Contione.Logging](https://github.com/contione/Contione.Logging)**　为 ASP.NET Core 请求记录结构化日志，支持热更新敏感字段遮罩规则。
+- **[tempo-cli](https://github.com/contione/tempo-cli)**　在终端启动计时器、登记 Jira 工时，查看当月进度。
+
+<details>
+<summary>Toolbox · 常用技术栈</summary>
+
+- **Backend**　C# · .NET · Python · Orleans · PostgreSQL · Redis · DynamoDB
+- **Cloud**　AWS · Azure · Kubernetes · Docker · Terraform · GitHub Actions
+- **Creative**　React · TypeScript · Three.js · SVG · Vite
+- **Agents**　Claude Code · Codex · Pi · Code Puppy
+
+</details>
+
+<p align="center">
+  <a href="https://github.com/contione?tab=repositories"><strong>Explore all repositories ↗</strong></a>
 </p>
