@@ -1,4 +1,4 @@
-<img src="./assets/shanghai-original.webp" width="100%" alt="Contione with a tennis racket on the Shanghai waterfront at dusk">
+<img src="./assets/shanghai-optimized.webp" width="100%" alt="Contione with a tennis racket on the Shanghai waterfront at dusk">
 
 <h3 align="center">Software Engineer in Shanghai · C# &amp; .NET</h3>
 
@@ -76,4 +76,7 @@ One SVG challenge, three takes on a pelican riding a bike. Watch the pedals, the
 
 ---
 
-<p align="center"><a href="https://github.com/contione?tab=repositories"><strong>Explore all repositories</strong></a></p>
+<p align="center">
+  <a href="https://github.com/contione?tab=repositories">Explore all repositories</a> ·
+  <a href="https://github.com/contione/contione/issues">Contact via GitHub Issues</a>
+</p>
