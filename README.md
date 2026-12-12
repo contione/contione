@@ -10,6 +10,8 @@
 ## Toolbox
 
 <picture>
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 760px)" srcset="./assets/toolbox-mobile-still.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/toolbox-still.svg">
   <source media="(max-width: 760px)" srcset="./assets/toolbox-mobile.svg">
   <img width="100%" src="./assets/toolbox.svg" alt="C#, .NET, Python, PostgreSQL, Redis, AWS, Azure, Kubernetes, Docker, Terraform, TypeScript, React, Node.js, Vite, NGINX, Linux, Git, GitHub Actions, PowerShell and Elasticsearch">
 </picture>
