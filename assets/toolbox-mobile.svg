@@ -61,126 +61,153 @@
 </defs>
 <style>
   @media (prefers-reduced-motion: no-preference) {
-    .card-shell { animation: shell-dim 10.5s ease-in-out infinite; }
-    .chip-food { transform-origin: 33px 33px; animation: 10.5s ease-in-out infinite; }
-    .gulp { animation: 10.5s ease-out infinite; }
-    .cell-claude { animation: path-claude 10.5s linear infinite; }
-    .cell-gpt { animation: path-gpt 10.5s linear infinite; }
-    .cell-gemini { animation: path-gemini 10.5s linear infinite; }
-    .jelly { animation: wobble 1.6s ease-in-out infinite; }
-    .spin-cw { animation: spin-cw 8s linear infinite; }
-    .cell-label { animation: label-vis 10.5s ease-in-out infinite; }
-    .pellet { animation: pellet-bob 2.8s ease-in-out var(--pd, 0s) infinite; }
-    .mass-badge { animation: badge-vis 10.5s ease-in-out infinite; }
+    .stage { animation: brawl-shake 12.0s linear infinite; }
+    .card-shell { animation: shell-dim 12.0s ease-in-out infinite; }
+    .chip-food { transform-origin: 33px 33px; animation: 12.0s ease-in-out infinite; }
+    .gulp { animation: 12.0s ease-out infinite; }
+    .cell-claude { animation: path-claude 12.0s linear infinite; }
+    .cell-gpt { animation: path-gpt 12.0s linear infinite; }
+    .cell-gemini { animation: path-gemini 12.0s linear infinite; }
+    .jelly { animation: wobble 1.4s ease-in-out infinite; }
+    .spin-cw { animation: spin-cw 7s linear infinite; }
+    .cell-label { animation: label-vis 12.0s ease-in-out infinite; }
+    .pellet { animation: pellet-bob 2.6s ease-in-out var(--pd, 0s) infinite; }
+    .ring-c1 { animation: ring-c1 12.0s ease-out infinite; }
+    .ring-ko1 { animation: ring-ko1 12.0s ease-out infinite; }
+    .spark-c1 { animation: spark-c1 12.0s cubic-bezier(.1,.8,.25,1) infinite; }
+    .spark-ko { animation: spark-ko 12.0s cubic-bezier(.1,.8,.25,1) infinite; }
+    .pop-c1 { animation: pop-c1 12.0s ease-out infinite; }
+    .pop-ko { animation: pop-ko 12.0s ease-out infinite; }
+    .ko-flash { animation: ko-flash 12.0s linear infinite; }
   }
   @keyframes spin-cw { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
   @keyframes wobble { 0%, 100% { transform: scale(1.03, 0.97); } 50% { transform: scale(0.97, 1.03); } }
   @keyframes pellet-bob { 0%, 100% { opacity: 0.25; transform: scale(0.85); } 50% { opacity: 0.7; transform: scale(1.2); } }
-  @keyframes shell-dim { 0%, 48%, 92%, 100% { opacity: 1; } 58%, 82% { opacity: 0.2; } }
-  @keyframes label-vis { 0%, 54%, 84%, 100% { opacity: 0; } 60%, 80% { opacity: 1; } }
-  @keyframes badge-vis { 0%, 56%, 84%, 100% { opacity: 0; transform: translateY(10px) scale(0.85); } 61%, 80% { opacity: 1; transform: translateY(0px) scale(1); } }
-
+  @keyframes shell-dim { 0%, 44%, 89%, 100% { opacity: 1; } 52%, 80% { opacity: 0.16; } }
+  @keyframes label-vis { 0%, 48%, 79%, 100% { opacity: 0; } 52%, 77% { opacity: 1; } }
+  @keyframes brawl-shake {
+    0%, 56.5%, 61%, 77.5%, 84%, 100% { transform: translate(0, 0); }
+    57.5% { transform: translate(-6px, 5px); }
+    58.5% { transform: translate(7px, -5px); }
+    78.5% { transform: translate(-10px, 7px); }
+    79.5% { transform: translate(10px, -7px); }
+    81.0% { transform: translate(-6px, 4px); }
+  }
   @keyframes path-claude {
-    0%, 12% { opacity:0; transform: translate(-40px, 80px) scale(0.32); }
-    14% { opacity:1; transform: translate(0px, 80px) scale(0.35); }
-    18% { opacity:1; transform: translate(71px, 80px) scale(0.46); }
-    23% { opacity:1; transform: translate(163px, 80px) scale(0.58); }
-    28% { opacity:1; transform: translate(255px, 80px) scale(0.70); }
-    33% { opacity:1; transform: translate(347px, 80px) scale(0.82); }
-    38% { opacity:1; transform: translate(439px, 80px) scale(0.94); }
-    45% { opacity:1; transform: translate(163px, 204px) scale(1.05); }
-    50% { opacity:1; transform: translate(71px, 204px) scale(1.15); }
-    59% { opacity:1; transform: translate(255px, 118px) scale(1.22); }
-    80% { opacity:1; transform: translate(255px, 118px) scale(1.26); }
-    84% { opacity:1; transform: translate(255px, 118px) scale(1.36); }
-    89% { opacity:0; transform: translate(255px, 40px) scale(0.15); }
+    0%, 9% { opacity:0; transform: translate(-40px, 80px) scale(0.32); }
+    11% { opacity:1; transform: translate(0px, 80px) scale(0.35); }
+    15% { opacity:1; transform: translate(71px, 80px) scale(0.46); }
+    19.5% { opacity:1; transform: translate(163px, 80px) scale(0.58); }
+    24% { opacity:1; transform: translate(255px, 80px) scale(0.70); }
+    28.5% { opacity:1; transform: translate(347px, 80px) scale(0.82); }
+    33% { opacity:1; transform: translate(439px, 80px) scale(0.94); }
+    40% { opacity:1; transform: translate(163px, 204px) scale(1.05); }
+    45% { opacity:1; transform: translate(71px, 204px) scale(1.15); }
+    52% { opacity:1; transform: translate(255px, 125px) scale(1.20); }
+    57.5% { opacity:1; transform: translate(255px, 205px) scale(1.32, 0.92); }
+    64% { opacity:1; transform: translate(195px, 120px) scale(1.20); }
+    73% { opacity:1; transform: translate(255px, 85px) scale(1.28); }
+    78% { opacity:1; transform: translate(255px, 240px) scale(1.42, 0.84); }
+    81% { opacity:0; transform: translate(255px, 257px) scale(0.1); }
     100% { opacity:0; transform: translate(-40px, 80px) scale(0.32); }
   }
   @keyframes path-gpt {
-    0%, 12% { opacity:0; transform: translate(550px, 204px) scale(0.32); }
-    14% { opacity:1; transform: translate(510px, 204px) scale(0.35); }
-    20% { opacity:1; transform: translate(255px, 204px) scale(0.50); }
-    26% { opacity:1; transform: translate(347px, 204px) scale(0.65); }
-    32% { opacity:1; transform: translate(439px, 204px) scale(0.80); }
-    39% { opacity:1; transform: translate(255px, 328px) scale(0.95); }
-    45% { opacity:1; transform: translate(163px, 328px) scale(1.08); }
-    51% { opacity:1; transform: translate(71px, 328px) scale(1.18); }
-    60% { opacity:1; transform: translate(255px, 248px) scale(1.28); }
-    80% { opacity:1; transform: translate(255px, 248px) scale(1.32); }
-    84% { opacity:1; transform: translate(255px, 248px) scale(1.42); }
-    89% { opacity:0; transform: translate(255px, 248px) scale(0.15); }
+    0%, 9% { opacity:0; transform: translate(550px, 204px) scale(0.32); }
+    11% { opacity:1; transform: translate(510px, 204px) scale(0.35); }
+    17% { opacity:1; transform: translate(255px, 204px) scale(0.50); }
+    22.5% { opacity:1; transform: translate(347px, 204px) scale(0.65); }
+    28% { opacity:1; transform: translate(439px, 204px) scale(0.80); }
+    35% { opacity:1; transform: translate(255px, 328px) scale(0.95); }
+    40.5% { opacity:1; transform: translate(163px, 328px) scale(1.08); }
+    46% { opacity:1; transform: translate(71px, 328px) scale(1.18); }
+    52% { opacity:1; transform: translate(255px, 257px) scale(1.26); }
+    57.5% { opacity:1; transform: translate(255px, 257px) scale(1.42, 0.86); }
+    64% { opacity:1; transform: translate(335px, 257px) scale(1.26); }
+    73% { opacity:1; transform: translate(150px, 257px) scale(1.30); }
+    78% { opacity:1; transform: translate(255px, 257px) scale(1.48, 0.82); }
+    81% { opacity:0; transform: translate(255px, 257px) scale(0.1); }
     100% { opacity:0; transform: translate(550px, 204px) scale(0.32); }
   }
   @keyframes path-gemini {
-    0%, 12% { opacity:0; transform: translate(550px, 452px) scale(0.32); }
-    14% { opacity:1; transform: translate(510px, 452px) scale(0.35); }
-    18% { opacity:1; transform: translate(439px, 452px) scale(0.46); }
-    23% { opacity:1; transform: translate(347px, 452px) scale(0.58); }
-    28% { opacity:1; transform: translate(255px, 452px) scale(0.70); }
-    33% { opacity:1; transform: translate(163px, 452px) scale(0.82); }
-    38% { opacity:1; transform: translate(71px, 452px) scale(0.94); }
-    45% { opacity:1; transform: translate(347px, 328px) scale(1.05); }
-    50% { opacity:1; transform: translate(439px, 328px) scale(1.15); }
-    59% { opacity:1; transform: translate(255px, 378px) scale(1.22); }
-    80% { opacity:1; transform: translate(255px, 378px) scale(1.26); }
-    84% { opacity:1; transform: translate(255px, 378px) scale(1.36); }
-    89% { opacity:0; transform: translate(255px, 460px) scale(0.15); }
+    0%, 9% { opacity:0; transform: translate(550px, 452px) scale(0.32); }
+    11% { opacity:1; transform: translate(510px, 452px) scale(0.35); }
+    15% { opacity:1; transform: translate(439px, 452px) scale(0.46); }
+    19.5% { opacity:1; transform: translate(347px, 452px) scale(0.58); }
+    24% { opacity:1; transform: translate(255px, 452px) scale(0.70); }
+    28.5% { opacity:1; transform: translate(163px, 452px) scale(0.82); }
+    33% { opacity:1; transform: translate(71px, 452px) scale(0.94); }
+    40% { opacity:1; transform: translate(347px, 328px) scale(1.05); }
+    45% { opacity:1; transform: translate(439px, 328px) scale(1.15); }
+    52% { opacity:1; transform: translate(255px, 389px) scale(1.20); }
+    57.5% { opacity:1; transform: translate(255px, 309px) scale(1.32, 0.92); }
+    64% { opacity:1; transform: translate(315px, 395px) scale(1.20); }
+    73% { opacity:1; transform: translate(255px, 430px) scale(1.28); }
+    78% { opacity:1; transform: translate(255px, 274px) scale(1.42, 0.84); }
+    81% { opacity:0; transform: translate(255px, 257px) scale(0.1); }
     100% { opacity:0; transform: translate(550px, 452px) scale(0.32); }
   }
+  @keyframes ring-c1 { 0%, 57% { opacity:0; transform:scale(0.2); } 58% { opacity:0.95; transform:scale(0.7); } 64%, 100% { opacity:0; transform:scale(2.6); } }
+  @keyframes ring-ko1 { 0%, 77.5% { opacity:0; transform:scale(0.2); } 78.8% { opacity:1; transform:scale(0.8); } 86%, 100% { opacity:0; transform:scale(3.8); } }
+  @keyframes spark-c1 { 0%, 57% { opacity:0; transform:translate(0,0) rotate(0deg) scale(0.4); } 58.5% { opacity:1; transform:translate(calc(var(--sx)*0.5),calc(var(--sy)*0.5)) rotate(var(--sr)) scale(1.15); } 64%, 100% { opacity:0; transform:translate(var(--sx),var(--sy)) rotate(var(--sr)) scale(0.2); } }
+  @keyframes spark-ko { 0%, 77.5% { opacity:0; transform:translate(0,0) rotate(0deg) scale(0.5); } 79.5% { opacity:1; transform:translate(calc(var(--sx)*0.55),calc(var(--sy)*0.55)) rotate(var(--sr)) scale(1.3); } 87%, 100% { opacity:0; transform:translate(calc(var(--sx)*1.3),calc(var(--sy)*1.3)) rotate(var(--sr)) scale(0.15); } }
+  @keyframes pop-c1 { 0%, 57% { opacity:0; transform:translateY(8px) scale(0.5); } 59% { opacity:1; transform:translateY(-22px) scale(1.2); } 64% { opacity:0; transform:translateY(-44px) scale(0.95); } 100% { opacity:0; } }
+  @keyframes pop-ko { 0%, 77.8% { opacity:0; transform:translateY(10px) scale(0.5); } 80% { opacity:1; transform:translateY(-14px) scale(1.25); } 86% { opacity:1; transform:translateY(-24px) scale(1.05); } 90%, 100% { opacity:0; transform:translateY(-38px) scale(0.9); } }
+  @keyframes ko-flash { 0%, 77.5%, 82.5%, 100% { opacity:0; } 78.5% { opacity:0.65; } 80.5% { opacity:0.2; } }
 
-  @keyframes eat-0 { 0%, 15.8% { opacity:1; transform:scale(1); } 18.0% { opacity:1; transform:scale(1.14); } 20.4%, 85.5% { opacity:0; transform:scale(0); } 91.5% { opacity:1; transform:scale(1.1); } 95%, 100% { opacity:1; transform:scale(1); } }
-  @keyframes gulp-0 { 0%, 15.8% { opacity:0; transform:scale(0.35); } 18.0% { opacity:0.95; transform:scale(0.85); } 23.6%, 100% { opacity:0; transform:scale(1.95); } }
-  @keyframes eat-1 { 0%, 20.8% { opacity:1; transform:scale(1); } 23.0% { opacity:1; transform:scale(1.14); } 25.4%, 85.5% { opacity:0; transform:scale(0); } 91.5% { opacity:1; transform:scale(1.1); } 95%, 100% { opacity:1; transform:scale(1); } }
-  @keyframes gulp-1 { 0%, 20.8% { opacity:0; transform:scale(0.35); } 23.0% { opacity:0.95; transform:scale(0.85); } 28.6%, 100% { opacity:0; transform:scale(1.95); } }
-  @keyframes eat-2 { 0%, 25.8% { opacity:1; transform:scale(1); } 28.0% { opacity:1; transform:scale(1.14); } 30.4%, 85.5% { opacity:0; transform:scale(0); } 91.5% { opacity:1; transform:scale(1.1); } 95%, 100% { opacity:1; transform:scale(1); } }
-  @keyframes gulp-2 { 0%, 25.8% { opacity:0; transform:scale(0.35); } 28.0% { opacity:0.95; transform:scale(0.85); } 33.6%, 100% { opacity:0; transform:scale(1.95); } }
-  @keyframes eat-3 { 0%, 30.8% { opacity:1; transform:scale(1); } 33.0% { opacity:1; transform:scale(1.14); } 35.4%, 85.5% { opacity:0; transform:scale(0); } 91.5% { opacity:1; transform:scale(1.1); } 95%, 100% { opacity:1; transform:scale(1); } }
-  @keyframes gulp-3 { 0%, 30.8% { opacity:0; transform:scale(0.35); } 33.0% { opacity:0.95; transform:scale(0.85); } 38.6%, 100% { opacity:0; transform:scale(1.95); } }
-  @keyframes eat-4 { 0%, 35.8% { opacity:1; transform:scale(1); } 38.0% { opacity:1; transform:scale(1.14); } 40.4%, 85.5% { opacity:0; transform:scale(0); } 91.5% { opacity:1; transform:scale(1.1); } 95%, 100% { opacity:1; transform:scale(1); } }
-  @keyframes gulp-4 { 0%, 35.8% { opacity:0; transform:scale(0.35); } 38.0% { opacity:0.95; transform:scale(0.85); } 43.6%, 100% { opacity:0; transform:scale(1.95); } }
-  @keyframes eat-6 { 0%, 42.8% { opacity:1; transform:scale(1); } 45.0% { opacity:1; transform:scale(1.14); } 47.4%, 85.5% { opacity:0; transform:scale(0); } 91.5% { opacity:1; transform:scale(1.1); } 95%, 100% { opacity:1; transform:scale(1); } }
-  @keyframes gulp-6 { 0%, 42.8% { opacity:0; transform:scale(0.35); } 45.0% { opacity:0.95; transform:scale(0.85); } 50.6%, 100% { opacity:0; transform:scale(1.95); } }
-  @keyframes eat-5 { 0%, 47.8% { opacity:1; transform:scale(1); } 50.0% { opacity:1; transform:scale(1.14); } 52.4%, 85.5% { opacity:0; transform:scale(0); } 91.5% { opacity:1; transform:scale(1.1); } 95%, 100% { opacity:1; transform:scale(1); } }
-  @keyframes gulp-5 { 0%, 47.8% { opacity:0; transform:scale(0.35); } 50.0% { opacity:0.95; transform:scale(0.85); } 55.6%, 100% { opacity:0; transform:scale(1.95); } }
-  @keyframes eat-7 { 0%, 17.8% { opacity:1; transform:scale(1); } 20.0% { opacity:1; transform:scale(1.14); } 22.4%, 85.5% { opacity:0; transform:scale(0); } 91.5% { opacity:1; transform:scale(1.1); } 95%, 100% { opacity:1; transform:scale(1); } }
-  @keyframes gulp-7 { 0%, 17.8% { opacity:0; transform:scale(0.35); } 20.0% { opacity:0.95; transform:scale(0.85); } 25.6%, 100% { opacity:0; transform:scale(1.95); } }
-  @keyframes eat-8 { 0%, 23.8% { opacity:1; transform:scale(1); } 26.0% { opacity:1; transform:scale(1.14); } 28.4%, 85.5% { opacity:0; transform:scale(0); } 91.5% { opacity:1; transform:scale(1.1); } 95%, 100% { opacity:1; transform:scale(1); } }
-  @keyframes gulp-8 { 0%, 23.8% { opacity:0; transform:scale(0.35); } 26.0% { opacity:0.95; transform:scale(0.85); } 31.6%, 100% { opacity:0; transform:scale(1.95); } }
-  @keyframes eat-9 { 0%, 29.8% { opacity:1; transform:scale(1); } 32.0% { opacity:1; transform:scale(1.14); } 34.4%, 85.5% { opacity:0; transform:scale(0); } 91.5% { opacity:1; transform:scale(1.1); } 95%, 100% { opacity:1; transform:scale(1); } }
-  @keyframes gulp-9 { 0%, 29.8% { opacity:0; transform:scale(0.35); } 32.0% { opacity:0.95; transform:scale(0.85); } 37.6%, 100% { opacity:0; transform:scale(1.95); } }
-  @keyframes eat-12 { 0%, 36.8% { opacity:1; transform:scale(1); } 39.0% { opacity:1; transform:scale(1.14); } 41.4%, 85.5% { opacity:0; transform:scale(0); } 91.5% { opacity:1; transform:scale(1.1); } 95%, 100% { opacity:1; transform:scale(1); } }
-  @keyframes gulp-12 { 0%, 36.8% { opacity:0; transform:scale(0.35); } 39.0% { opacity:0.95; transform:scale(0.85); } 44.6%, 100% { opacity:0; transform:scale(1.95); } }
-  @keyframes eat-11 { 0%, 42.8% { opacity:1; transform:scale(1); } 45.0% { opacity:1; transform:scale(1.14); } 47.4%, 85.5% { opacity:0; transform:scale(0); } 91.5% { opacity:1; transform:scale(1.1); } 95%, 100% { opacity:1; transform:scale(1); } }
-  @keyframes gulp-11 { 0%, 42.8% { opacity:0; transform:scale(0.35); } 45.0% { opacity:0.95; transform:scale(0.85); } 50.6%, 100% { opacity:0; transform:scale(1.95); } }
-  @keyframes eat-10 { 0%, 48.8% { opacity:1; transform:scale(1); } 51.0% { opacity:1; transform:scale(1.14); } 53.4%, 85.5% { opacity:0; transform:scale(0); } 91.5% { opacity:1; transform:scale(1.1); } 95%, 100% { opacity:1; transform:scale(1); } }
-  @keyframes gulp-10 { 0%, 48.8% { opacity:0; transform:scale(0.35); } 51.0% { opacity:0.95; transform:scale(0.85); } 56.6%, 100% { opacity:0; transform:scale(1.95); } }
-  @keyframes eat-19 { 0%, 15.8% { opacity:1; transform:scale(1); } 18.0% { opacity:1; transform:scale(1.14); } 20.4%, 85.5% { opacity:0; transform:scale(0); } 91.5% { opacity:1; transform:scale(1.1); } 95%, 100% { opacity:1; transform:scale(1); } }
-  @keyframes gulp-19 { 0%, 15.8% { opacity:0; transform:scale(0.35); } 18.0% { opacity:0.95; transform:scale(0.85); } 23.6%, 100% { opacity:0; transform:scale(1.95); } }
-  @keyframes eat-18 { 0%, 20.8% { opacity:1; transform:scale(1); } 23.0% { opacity:1; transform:scale(1.14); } 25.4%, 85.5% { opacity:0; transform:scale(0); } 91.5% { opacity:1; transform:scale(1.1); } 95%, 100% { opacity:1; transform:scale(1); } }
-  @keyframes gulp-18 { 0%, 20.8% { opacity:0; transform:scale(0.35); } 23.0% { opacity:0.95; transform:scale(0.85); } 28.6%, 100% { opacity:0; transform:scale(1.95); } }
-  @keyframes eat-17 { 0%, 25.8% { opacity:1; transform:scale(1); } 28.0% { opacity:1; transform:scale(1.14); } 30.4%, 85.5% { opacity:0; transform:scale(0); } 91.5% { opacity:1; transform:scale(1.1); } 95%, 100% { opacity:1; transform:scale(1); } }
-  @keyframes gulp-17 { 0%, 25.8% { opacity:0; transform:scale(0.35); } 28.0% { opacity:0.95; transform:scale(0.85); } 33.6%, 100% { opacity:0; transform:scale(1.95); } }
-  @keyframes eat-16 { 0%, 30.8% { opacity:1; transform:scale(1); } 33.0% { opacity:1; transform:scale(1.14); } 35.4%, 85.5% { opacity:0; transform:scale(0); } 91.5% { opacity:1; transform:scale(1.1); } 95%, 100% { opacity:1; transform:scale(1); } }
-  @keyframes gulp-16 { 0%, 30.8% { opacity:0; transform:scale(0.35); } 33.0% { opacity:0.95; transform:scale(0.85); } 38.6%, 100% { opacity:0; transform:scale(1.95); } }
-  @keyframes eat-15 { 0%, 35.8% { opacity:1; transform:scale(1); } 38.0% { opacity:1; transform:scale(1.14); } 40.4%, 85.5% { opacity:0; transform:scale(0); } 91.5% { opacity:1; transform:scale(1.1); } 95%, 100% { opacity:1; transform:scale(1); } }
-  @keyframes gulp-15 { 0%, 35.8% { opacity:0; transform:scale(0.35); } 38.0% { opacity:0.95; transform:scale(0.85); } 43.6%, 100% { opacity:0; transform:scale(1.95); } }
-  @keyframes eat-13 { 0%, 42.8% { opacity:1; transform:scale(1); } 45.0% { opacity:1; transform:scale(1.14); } 47.4%, 85.5% { opacity:0; transform:scale(0); } 91.5% { opacity:1; transform:scale(1.1); } 95%, 100% { opacity:1; transform:scale(1); } }
-  @keyframes gulp-13 { 0%, 42.8% { opacity:0; transform:scale(0.35); } 45.0% { opacity:0.95; transform:scale(0.85); } 50.6%, 100% { opacity:0; transform:scale(1.95); } }
-  @keyframes eat-14 { 0%, 47.8% { opacity:1; transform:scale(1); } 50.0% { opacity:1; transform:scale(1.14); } 52.4%, 85.5% { opacity:0; transform:scale(0); } 91.5% { opacity:1; transform:scale(1.1); } 95%, 100% { opacity:1; transform:scale(1); } }
-  @keyframes gulp-14 { 0%, 47.8% { opacity:0; transform:scale(0.35); } 50.0% { opacity:0.95; transform:scale(0.85); } 55.6%, 100% { opacity:0; transform:scale(1.95); } }
+  @keyframes eat-0 { 0%, 13.0% { opacity:1; transform:scale(1); } 15.0% { opacity:1; transform:scale(1.14); } 17.2%, 81.5% { opacity:0; transform:scale(0); } 89.0% { opacity:1; transform:scale(1.12); } 93.0%, 100% { opacity:1; transform:scale(1); } }
+  @keyframes gulp-0 { 0%, 13.0% { opacity:0; transform:scale(0.35); } 15.0% { opacity:0.95; transform:scale(0.85); } 20.2%, 100% { opacity:0; transform:scale(1.95); } }
+  @keyframes eat-1 { 0%, 17.5% { opacity:1; transform:scale(1); } 19.5% { opacity:1; transform:scale(1.14); } 21.7%, 81.5% { opacity:0; transform:scale(0); } 89.0% { opacity:1; transform:scale(1.12); } 93.0%, 100% { opacity:1; transform:scale(1); } }
+  @keyframes gulp-1 { 0%, 17.5% { opacity:0; transform:scale(0.35); } 19.5% { opacity:0.95; transform:scale(0.85); } 24.7%, 100% { opacity:0; transform:scale(1.95); } }
+  @keyframes eat-2 { 0%, 22.0% { opacity:1; transform:scale(1); } 24.0% { opacity:1; transform:scale(1.14); } 26.2%, 81.5% { opacity:0; transform:scale(0); } 89.0% { opacity:1; transform:scale(1.12); } 93.0%, 100% { opacity:1; transform:scale(1); } }
+  @keyframes gulp-2 { 0%, 22.0% { opacity:0; transform:scale(0.35); } 24.0% { opacity:0.95; transform:scale(0.85); } 29.2%, 100% { opacity:0; transform:scale(1.95); } }
+  @keyframes eat-3 { 0%, 26.5% { opacity:1; transform:scale(1); } 28.5% { opacity:1; transform:scale(1.14); } 30.7%, 81.5% { opacity:0; transform:scale(0); } 89.0% { opacity:1; transform:scale(1.12); } 93.0%, 100% { opacity:1; transform:scale(1); } }
+  @keyframes gulp-3 { 0%, 26.5% { opacity:0; transform:scale(0.35); } 28.5% { opacity:0.95; transform:scale(0.85); } 33.7%, 100% { opacity:0; transform:scale(1.95); } }
+  @keyframes eat-4 { 0%, 31.0% { opacity:1; transform:scale(1); } 33.0% { opacity:1; transform:scale(1.14); } 35.2%, 81.5% { opacity:0; transform:scale(0); } 89.0% { opacity:1; transform:scale(1.12); } 93.0%, 100% { opacity:1; transform:scale(1); } }
+  @keyframes gulp-4 { 0%, 31.0% { opacity:0; transform:scale(0.35); } 33.0% { opacity:0.95; transform:scale(0.85); } 38.2%, 100% { opacity:0; transform:scale(1.95); } }
+  @keyframes eat-6 { 0%, 38.0% { opacity:1; transform:scale(1); } 40.0% { opacity:1; transform:scale(1.14); } 42.2%, 81.5% { opacity:0; transform:scale(0); } 89.0% { opacity:1; transform:scale(1.12); } 93.0%, 100% { opacity:1; transform:scale(1); } }
+  @keyframes gulp-6 { 0%, 38.0% { opacity:0; transform:scale(0.35); } 40.0% { opacity:0.95; transform:scale(0.85); } 45.2%, 100% { opacity:0; transform:scale(1.95); } }
+  @keyframes eat-5 { 0%, 43.0% { opacity:1; transform:scale(1); } 45.0% { opacity:1; transform:scale(1.14); } 47.2%, 81.5% { opacity:0; transform:scale(0); } 89.0% { opacity:1; transform:scale(1.12); } 93.0%, 100% { opacity:1; transform:scale(1); } }
+  @keyframes gulp-5 { 0%, 43.0% { opacity:0; transform:scale(0.35); } 45.0% { opacity:0.95; transform:scale(0.85); } 50.2%, 100% { opacity:0; transform:scale(1.95); } }
+  @keyframes eat-7 { 0%, 15.0% { opacity:1; transform:scale(1); } 17.0% { opacity:1; transform:scale(1.14); } 19.2%, 81.5% { opacity:0; transform:scale(0); } 89.0% { opacity:1; transform:scale(1.12); } 93.0%, 100% { opacity:1; transform:scale(1); } }
+  @keyframes gulp-7 { 0%, 15.0% { opacity:0; transform:scale(0.35); } 17.0% { opacity:0.95; transform:scale(0.85); } 22.2%, 100% { opacity:0; transform:scale(1.95); } }
+  @keyframes eat-8 { 0%, 20.5% { opacity:1; transform:scale(1); } 22.5% { opacity:1; transform:scale(1.14); } 24.7%, 81.5% { opacity:0; transform:scale(0); } 89.0% { opacity:1; transform:scale(1.12); } 93.0%, 100% { opacity:1; transform:scale(1); } }
+  @keyframes gulp-8 { 0%, 20.5% { opacity:0; transform:scale(0.35); } 22.5% { opacity:0.95; transform:scale(0.85); } 27.7%, 100% { opacity:0; transform:scale(1.95); } }
+  @keyframes eat-9 { 0%, 26.0% { opacity:1; transform:scale(1); } 28.0% { opacity:1; transform:scale(1.14); } 30.2%, 81.5% { opacity:0; transform:scale(0); } 89.0% { opacity:1; transform:scale(1.12); } 93.0%, 100% { opacity:1; transform:scale(1); } }
+  @keyframes gulp-9 { 0%, 26.0% { opacity:0; transform:scale(0.35); } 28.0% { opacity:0.95; transform:scale(0.85); } 33.2%, 100% { opacity:0; transform:scale(1.95); } }
+  @keyframes eat-12 { 0%, 33.0% { opacity:1; transform:scale(1); } 35.0% { opacity:1; transform:scale(1.14); } 37.2%, 81.5% { opacity:0; transform:scale(0); } 89.0% { opacity:1; transform:scale(1.12); } 93.0%, 100% { opacity:1; transform:scale(1); } }
+  @keyframes gulp-12 { 0%, 33.0% { opacity:0; transform:scale(0.35); } 35.0% { opacity:0.95; transform:scale(0.85); } 40.2%, 100% { opacity:0; transform:scale(1.95); } }
+  @keyframes eat-11 { 0%, 38.5% { opacity:1; transform:scale(1); } 40.5% { opacity:1; transform:scale(1.14); } 42.7%, 81.5% { opacity:0; transform:scale(0); } 89.0% { opacity:1; transform:scale(1.12); } 93.0%, 100% { opacity:1; transform:scale(1); } }
+  @keyframes gulp-11 { 0%, 38.5% { opacity:0; transform:scale(0.35); } 40.5% { opacity:0.95; transform:scale(0.85); } 45.7%, 100% { opacity:0; transform:scale(1.95); } }
+  @keyframes eat-10 { 0%, 44.0% { opacity:1; transform:scale(1); } 46.0% { opacity:1; transform:scale(1.14); } 48.2%, 81.5% { opacity:0; transform:scale(0); } 89.0% { opacity:1; transform:scale(1.12); } 93.0%, 100% { opacity:1; transform:scale(1); } }
+  @keyframes gulp-10 { 0%, 44.0% { opacity:0; transform:scale(0.35); } 46.0% { opacity:0.95; transform:scale(0.85); } 51.2%, 100% { opacity:0; transform:scale(1.95); } }
+  @keyframes eat-19 { 0%, 13.0% { opacity:1; transform:scale(1); } 15.0% { opacity:1; transform:scale(1.14); } 17.2%, 81.5% { opacity:0; transform:scale(0); } 89.0% { opacity:1; transform:scale(1.12); } 93.0%, 100% { opacity:1; transform:scale(1); } }
+  @keyframes gulp-19 { 0%, 13.0% { opacity:0; transform:scale(0.35); } 15.0% { opacity:0.95; transform:scale(0.85); } 20.2%, 100% { opacity:0; transform:scale(1.95); } }
+  @keyframes eat-18 { 0%, 17.5% { opacity:1; transform:scale(1); } 19.5% { opacity:1; transform:scale(1.14); } 21.7%, 81.5% { opacity:0; transform:scale(0); } 89.0% { opacity:1; transform:scale(1.12); } 93.0%, 100% { opacity:1; transform:scale(1); } }
+  @keyframes gulp-18 { 0%, 17.5% { opacity:0; transform:scale(0.35); } 19.5% { opacity:0.95; transform:scale(0.85); } 24.7%, 100% { opacity:0; transform:scale(1.95); } }
+  @keyframes eat-17 { 0%, 22.0% { opacity:1; transform:scale(1); } 24.0% { opacity:1; transform:scale(1.14); } 26.2%, 81.5% { opacity:0; transform:scale(0); } 89.0% { opacity:1; transform:scale(1.12); } 93.0%, 100% { opacity:1; transform:scale(1); } }
+  @keyframes gulp-17 { 0%, 22.0% { opacity:0; transform:scale(0.35); } 24.0% { opacity:0.95; transform:scale(0.85); } 29.2%, 100% { opacity:0; transform:scale(1.95); } }
+  @keyframes eat-16 { 0%, 26.5% { opacity:1; transform:scale(1); } 28.5% { opacity:1; transform:scale(1.14); } 30.7%, 81.5% { opacity:0; transform:scale(0); } 89.0% { opacity:1; transform:scale(1.12); } 93.0%, 100% { opacity:1; transform:scale(1); } }
+  @keyframes gulp-16 { 0%, 26.5% { opacity:0; transform:scale(0.35); } 28.5% { opacity:0.95; transform:scale(0.85); } 33.7%, 100% { opacity:0; transform:scale(1.95); } }
+  @keyframes eat-15 { 0%, 31.0% { opacity:1; transform:scale(1); } 33.0% { opacity:1; transform:scale(1.14); } 35.2%, 81.5% { opacity:0; transform:scale(0); } 89.0% { opacity:1; transform:scale(1.12); } 93.0%, 100% { opacity:1; transform:scale(1); } }
+  @keyframes gulp-15 { 0%, 31.0% { opacity:0; transform:scale(0.35); } 33.0% { opacity:0.95; transform:scale(0.85); } 38.2%, 100% { opacity:0; transform:scale(1.95); } }
+  @keyframes eat-13 { 0%, 38.0% { opacity:1; transform:scale(1); } 40.0% { opacity:1; transform:scale(1.14); } 42.2%, 81.5% { opacity:0; transform:scale(0); } 89.0% { opacity:1; transform:scale(1.12); } 93.0%, 100% { opacity:1; transform:scale(1); } }
+  @keyframes gulp-13 { 0%, 38.0% { opacity:0; transform:scale(0.35); } 40.0% { opacity:0.95; transform:scale(0.85); } 45.2%, 100% { opacity:0; transform:scale(1.95); } }
+  @keyframes eat-14 { 0%, 43.0% { opacity:1; transform:scale(1); } 45.0% { opacity:1; transform:scale(1.14); } 47.2%, 81.5% { opacity:0; transform:scale(0); } 89.0% { opacity:1; transform:scale(1.12); } 93.0%, 100% { opacity:1; transform:scale(1); } }
+  @keyframes gulp-14 { 0%, 43.0% { opacity:0; transform:scale(0.35); } 45.0% { opacity:0.95; transform:scale(0.85); } 50.2%, 100% { opacity:0; transform:scale(1.95); } }
 </style>
 
 <g clip-path="url(#panel-clip)">
-  <rect width="510" height="514" fill="url(#bg-space)"/>
-  <rect width="510" height="514" fill="url(#glow-tl)"/>
-  <rect width="510" height="514" fill="url(#glow-br)"/>
-  <rect width="510" height="514" fill="url(#agar-grid)"/>
-  <circle class="pellet" style="--pd:0.0s" cx="52" cy="24" r="2.6" fill="#22d3ee" opacity="0.45"/>
-  <circle class="pellet" style="--pd:0.4s" cx="195" cy="134" r="2.6" fill="#fb923c" opacity="0.45"/>
-  <circle class="pellet" style="--pd:0.8s" cx="312" cy="22" r="2.6" fill="#34d399" opacity="0.45"/>
-  <circle class="pellet" style="--pd:1.2s" cx="486" cy="46" r="2.6" fill="#a78bfa" opacity="0.45"/>
-  <circle class="pellet" style="--pd:1.2s" cx="124" cy="252" r="2.6" fill="#60a5fa" opacity="0.45"/>
-  <circle class="pellet" style="--pd:1.6s" cx="398" cy="252" r="2.6" fill="#34d399" opacity="0.45"/>
+  <g class="stage">
+    <rect width="510" height="514" fill="url(#bg-space)"/>
+    <rect width="510" height="514" fill="url(#glow-tl)"/>
+    <rect width="510" height="514" fill="url(#glow-br)"/>
+    <rect width="510" height="514" fill="url(#agar-grid)"/>
+  <circle class="pellet" style="--pd:0.0s" cx="52" cy="24" r="2.5" fill="#22d3ee" opacity="0.45"/>
+  <circle class="pellet" style="--pd:0.4s" cx="195" cy="134" r="2.5" fill="#fb923c" opacity="0.45"/>
+  <circle class="pellet" style="--pd:0.8s" cx="312" cy="22" r="2.5" fill="#34d399" opacity="0.45"/>
+  <circle class="pellet" style="--pd:1.2s" cx="486" cy="46" r="2.5" fill="#a78bfa" opacity="0.45"/>
+  <circle class="pellet" style="--pd:1.2s" cx="124" cy="252" r="2.5" fill="#60a5fa" opacity="0.45"/>
+  <circle class="pellet" style="--pd:1.6s" cx="398" cy="252" r="2.5" fill="#34d399" opacity="0.45"/>
 
 <g transform="translate(15 16)">
   <g class="card-shell">
@@ -497,42 +524,66 @@
   </g>
 </g>
 
+    <g transform="translate(255 257)"><circle class="ring-c1" r="42" fill="none" stroke="#fde047" stroke-width="3.2" opacity="0"/></g>
+    <g transform="translate(255 257)"><circle class="ring-ko1" r="46" fill="none" stroke="#22d3ee" stroke-width="4" opacity="0"/></g>
+  <g transform="translate(255 257)"><polygon class="spark-c1" style="--sx:69px;--sy:14px;--sr:11deg" points="0,-5 3.25,0 0,5 -3.25,0" fill="#fb923c" opacity="0"/></g>
+  <g transform="translate(255 257)"><polygon class="spark-c1" style="--sx:56px;--sy:84px;--sr:56deg" points="0,-7 4.55,0 0,7 -4.55,0" fill="#34d399" opacity="0"/></g>
+  <g transform="translate(255 257)"><polygon class="spark-c1" style="--sx:-26px;--sy:129px;--sr:101deg" points="0,-9 5.8500000000000005,0 0,9 -5.8500000000000005,0" fill="#818cf8" opacity="0"/></g>
+  <g transform="translate(255 257)"><polygon class="spark-c1" style="--sx:-136px;--sy:90px;--sr:146deg" points="0,-5 3.25,0 0,5 -3.25,0" fill="#fde047" opacity="0"/></g>
+  <g transform="translate(255 257)"><polygon class="spark-c1" style="--sx:-97px;--sy:-20px;--sr:191deg" points="0,-7 4.55,0 0,7 -4.55,0" fill="#38bdf8" opacity="0"/></g>
+  <g transform="translate(255 257)"><polygon class="spark-c1" style="--sx:-72px;--sy:-108px;--sr:236deg" points="0,-9 5.8500000000000005,0 0,9 -5.8500000000000005,0" fill="#fb923c" opacity="0"/></g>
+  <g transform="translate(255 257)"><polygon class="spark-c1" style="--sx:32px;--sy:-158px;--sr:281deg" points="0,-5 3.25,0 0,5 -3.25,0" fill="#34d399" opacity="0"/></g>
+  <g transform="translate(255 257)"><polygon class="spark-c1" style="--sx:81px;--sy:-54px;--sr:326deg" points="0,-7 4.55,0 0,7 -4.55,0" fill="#818cf8" opacity="0"/></g>
+  <g transform="translate(255 257)"><polygon class="spark-ko" style="--sx:69px;--sy:14px;--sr:11deg" points="0,-5 3.25,0 0,5 -3.25,0" fill="#fb923c" opacity="0"/></g>
+  <g transform="translate(255 257)"><polygon class="spark-ko" style="--sx:80px;--sy:61px;--sr:37deg" points="0,-7 4.55,0 0,7 -4.55,0" fill="#34d399" opacity="0"/></g>
+  <g transform="translate(255 257)"><polygon class="spark-ko" style="--sx:60px;--sy:117px;--sr:63deg" points="0,-9 5.8500000000000005,0 0,9 -5.8500000000000005,0" fill="#818cf8" opacity="0"/></g>
+  <g transform="translate(255 257)"><polygon class="spark-ko" style="--sx:4px;--sy:163px;--sr:89deg" points="0,-5 3.25,0 0,5 -3.25,0" fill="#fde047" opacity="0"/></g>
+  <g transform="translate(255 257)"><polygon class="spark-ko" style="--sx:-41px;--sy:90px;--sr:114deg" points="0,-7 4.55,0 0,7 -4.55,0" fill="#38bdf8" opacity="0"/></g>
+  <g transform="translate(255 257)"><polygon class="spark-ko" style="--sx:-100px;--sy:84px;--sr:140deg" points="0,-9 5.8500000000000005,0 0,9 -5.8500000000000005,0" fill="#fb923c" opacity="0"/></g>
+  <g transform="translate(255 257)"><polygon class="spark-ko" style="--sx:-156px;--sy:40px;--sr:166deg" points="0,-5 3.25,0 0,5 -3.25,0" fill="#34d399" opacity="0"/></g>
+  <g transform="translate(255 257)"><polygon class="spark-ko" style="--sx:-95px;--sy:-19px;--sr:191deg" points="0,-7 4.55,0 0,7 -4.55,0" fill="#818cf8" opacity="0"/></g>
+  <g transform="translate(255 257)"><polygon class="spark-ko" style="--sx:-102px;--sy:-77px;--sr:217deg" points="0,-9 5.8500000000000005,0 0,9 -5.8500000000000005,0" fill="#fde047" opacity="0"/></g>
+  <g transform="translate(255 257)"><polygon class="spark-ko" style="--sx:-72px;--sy:-142px;--sr:243deg" points="0,-5 3.25,0 0,5 -3.25,0" fill="#38bdf8" opacity="0"/></g>
+  <g transform="translate(255 257)"><polygon class="spark-ko" style="--sx:-2px;--sy:-95px;--sr:269deg" points="0,-7 4.55,0 0,7 -4.55,0" fill="#fb923c" opacity="0"/></g>
+  <g transform="translate(255 257)"><polygon class="spark-ko" style="--sx:52px;--sy:-115px;--sr:294deg" points="0,-9 5.8500000000000005,0 0,9 -5.8500000000000005,0" fill="#34d399" opacity="0"/></g>
+  <g transform="translate(255 257)"><polygon class="spark-ko" style="--sx:120px;--sy:-101px;--sr:320deg" points="0,-5 3.25,0 0,5 -3.25,0" fill="#818cf8" opacity="0"/></g>
+  <g transform="translate(255 257)"><polygon class="spark-ko" style="--sx:90px;--sy:-23px;--sr:346deg" points="0,-7 4.55,0 0,7 -4.55,0" fill="#fde047" opacity="0"/></g>
+
 
     <g class="cell-claude">
       <g class="jelly">
-        <circle r="46" fill="none" stroke="#fdba74" stroke-width="1.3" stroke-dasharray="9 6" opacity="0.7" class="spin-cw"/>
+        <circle r="46" fill="none" stroke="#fdba74" stroke-width="1.3" stroke-dasharray="9 6" opacity="0.72" class="spin-cw"/>
         <circle r="40" fill="url(#boss-claude-bg)" stroke="#d97757" stroke-width="3"/>
-        <ellipse cx="-11" cy="-16" rx="14" ry="8" transform="rotate(-24 -11 -16)" fill="#ffffff" opacity="0.14"/>
+        <ellipse cx="-11" cy="-16" rx="14" ry="8" transform="rotate(-24 -11 -16)" fill="#ffffff" opacity="0.15"/>
         <g transform="translate(-24 -24) scale(2)"><path d="M4.709 15.955l4.72-2.647.08-.23-.08-.128H9.2l-.79-.048-2.698-.073-2.339-.097-2.266-.122-.571-.121L0 11.784l.055-.352.48-.321.686.06 1.52.103 2.278.158 1.652.097 2.449.255h.389l.055-.157-.134-.098-.103-.097-2.358-1.596-2.552-1.688-1.336-.972-.724-.491-.364-.462-.158-1.008.656-.722.881.06.225.061.893.686 1.908 1.476 2.491 1.833.365.304.145-.103.019-.073-.164-.274-1.355-2.446-1.446-2.49-.644-1.032-.17-.619a2.97 2.97 0 01-.104-.729L6.283.134 6.696 0l.996.134.42.364.62 1.414 1.002 2.229 1.555 3.03.456.898.243.832.091.255h.158V9.01l.128-1.706.237-2.095.23-2.695.08-.76.376-.91.747-.492.584.28.48.685-.067.444-.286 1.851-.559 2.903-.364 1.942h.212l.243-.242.985-1.306 1.652-2.064.73-.82.85-.904.547-.431h1.033l.76 1.129-.34 1.166-1.064 1.347-.881 1.142-1.264 1.7-.79 1.36.073.11.188-.02 2.856-.606 1.543-.28 1.841-.315.833.388.091.395-.328.807-1.969.486-2.309.462-3.439.813-.042.03.049.061 1.549.146.662.036h1.622l3.02.225.79.522.474.638-.079.485-1.215.62-1.64-.389-3.829-.91-1.312-.329h-.182v.11l1.093 1.068 2.006 1.81 2.509 2.33.127.578-.322.455-.34-.049-2.205-1.657-.851-.747-1.926-1.62h-.128v.17l.444.649 2.345 3.521.122 1.08-.17.353-.608.213-.668-.122-1.374-1.925-1.415-2.167-1.143-1.943-.14.08-.674 7.254-.316.37-.729.28-.607-.461-.322-.747.322-1.476.389-1.924.315-1.53.286-1.9.17-.632-.012-.042-.14.018-1.434 1.967-2.18 2.945-1.726 1.845-.414.164-.717-.37.067-.662.401-.589 2.388-3.036 1.44-1.882.93-1.086-.006-.158h-.055L4.132 18.56l-1.13.146-.487-.456.061-.746.231-.243 1.908-1.312-.006.006z" fill="#D97757" fill-rule="nonzero"/></g>
       </g>
-      <text class="cell-label" y="60" text-anchor="middle" font-family="Consolas,Segoe UI,sans-serif" font-size="11.5" font-weight="800" letter-spacing="2" fill="#fed7aa">CLAUDE</text>
+      <text class="cell-label" y="58" text-anchor="middle" font-family="Consolas,Segoe UI,sans-serif" font-size="11" font-weight="800" letter-spacing="2" fill="#fed7aa">CLAUDE</text>
     </g>
 
     <g class="cell-gpt">
       <g class="jelly">
-        <circle r="46" fill="none" stroke="#6ee7b7" stroke-width="1.3" stroke-dasharray="9 6" opacity="0.7" class="spin-cw"/>
+        <circle r="46" fill="none" stroke="#6ee7b7" stroke-width="1.3" stroke-dasharray="9 6" opacity="0.72" class="spin-cw"/>
         <circle r="40" fill="url(#boss-gpt-bg)" stroke="#10a37f" stroke-width="3"/>
-        <ellipse cx="-11" cy="-16" rx="14" ry="8" transform="rotate(-24 -11 -16)" fill="#ffffff" opacity="0.14"/>
+        <ellipse cx="-11" cy="-16" rx="14" ry="8" transform="rotate(-24 -11 -16)" fill="#ffffff" opacity="0.15"/>
         <g transform="translate(-23 -23) scale(1.92)"><path d="M9.205 8.658v-2.26c0-.19.072-.333.238-.428l4.543-2.616c.619-.357 1.356-.523 2.117-.523 2.854 0 4.662 2.212 4.662 4.566 0 .167 0 .357-.024.547l-4.71-2.759a.797.797 0 00-.856 0l-5.97 3.473zm10.609 8.8V12.06c0-.333-.143-.57-.429-.737l-5.97-3.473 1.95-1.118a.433.433 0 01.476 0l4.543 2.617c1.309.76 2.189 2.378 2.189 3.948 0 1.808-1.07 3.473-2.76 4.163zM7.802 12.703l-1.95-1.142c-.167-.095-.239-.238-.239-.428V5.899c0-2.545 1.95-4.472 4.591-4.472 1 0 1.927.333 2.712.928L8.23 5.067c-.285.166-.428.404-.428.737v6.898zM12 15.128l-2.795-1.57v-3.33L12 8.658l2.795 1.57v3.33L12 15.128zm1.796 7.23c-1 0-1.927-.332-2.712-.927l4.686-2.712c.285-.166.428-.404.428-.737v-6.898l1.974 1.142c.167.095.238.238.238.428v5.233c0 2.545-1.974 4.472-4.614 4.472zm-5.637-5.303l-4.544-2.617c-1.308-.761-2.188-2.378-2.188-3.948A4.482 4.482 0 014.21 6.327v5.423c0 .333.143.571.428.738l5.947 3.449-1.95 1.118a.432.432 0 01-.476 0zm-.262 3.9c-2.688 0-4.662-2.021-4.662-4.519 0-.19.024-.38.047-.57l4.686 2.71c.286.167.571.167.856 0l5.97-3.448v2.26c0 .19-.07.333-.237.428l-4.543 2.616c-.619.357-1.356.523-2.117.523zm5.899 2.83a5.947 5.947 0 005.827-4.756C22.287 18.339 24 15.84 24 13.296c0-1.665-.713-3.282-1.998-4.448.119-.5.19-.999.19-1.498 0-3.401-2.759-5.947-5.946-5.947-.642 0-1.26.095-1.88.31A5.962 5.962 0 0010.205 0a5.947 5.947 0 00-5.827 4.757C1.713 5.447 0 7.945 0 10.49c0 1.666.713 3.283 1.998 4.448-.119.5-.19 1-.19 1.499 0 3.401 2.759 5.946 5.946 5.946.642 0 1.26-.095 1.88-.309a5.96 5.96 0 004.162 1.713z" fill="#ffffff" fill-rule="evenodd"/></g>
       </g>
-      <text class="cell-label" y="60" text-anchor="middle" font-family="Consolas,Segoe UI,sans-serif" font-size="11.5" font-weight="800" letter-spacing="2" fill="#a7f3d0">GPT</text>
+      <text class="cell-label" y="58" text-anchor="middle" font-family="Consolas,Segoe UI,sans-serif" font-size="11" font-weight="800" letter-spacing="2" fill="#a7f3d0">GPT</text>
     </g>
 
     <g class="cell-gemini">
       <g class="jelly">
-        <circle r="46" fill="none" stroke="#c4b5fd" stroke-width="1.3" stroke-dasharray="9 6" opacity="0.7" class="spin-cw"/>
+        <circle r="46" fill="none" stroke="#c4b5fd" stroke-width="1.3" stroke-dasharray="9 6" opacity="0.72" class="spin-cw"/>
         <circle r="40" fill="url(#boss-gemini-bg)" stroke="#60a5fa" stroke-width="3"/>
-        <ellipse cx="-11" cy="-16" rx="14" ry="8" transform="rotate(-24 -11 -16)" fill="#ffffff" opacity="0.14"/>
+        <ellipse cx="-11" cy="-16" rx="14" ry="8" transform="rotate(-24 -11 -16)" fill="#ffffff" opacity="0.15"/>
         <g transform="translate(-25 -25) scale(2.08)"><path d="M20.616 10.835a14.147 14.147 0 01-4.45-3.001 14.111 14.111 0 01-3.678-6.452.503.503 0 00-.975 0 14.134 14.134 0 01-3.679 6.452 14.155 14.155 0 01-4.45 3.001c-.65.28-1.318.505-2.002.678a.502.502 0 000 .975c.684.172 1.35.397 2.002.677a14.147 14.147 0 014.45 3.001 14.112 14.112 0 013.679 6.453.502.502 0 00.975 0c.172-.685.397-1.351.677-2.003a14.145 14.145 0 013.001-4.45 14.113 14.113 0 016.453-3.678.503.503 0 000-.975 13.245 13.245 0 01-2.003-.678z" fill="#3186FF"/><path d="M20.616 10.835a14.147 14.147 0 01-4.45-3.001 14.111 14.111 0 01-3.678-6.452.503.503 0 00-.975 0 14.134 14.134 0 01-3.679 6.452 14.155 14.155 0 01-4.45 3.001c-.65.28-1.318.505-2.002.678a.502.502 0 000 .975c.684.172 1.35.397 2.002.677a14.147 14.147 0 014.45 3.001 14.112 14.112 0 013.679 6.453.502.502 0 00.975 0c.172-.685.397-1.351.677-2.003a14.145 14.145 0 013.001-4.45 14.113 14.113 0 016.453-3.678.503.503 0 000-.975 13.245 13.245 0 01-2.003-.678z" fill="url(#gem-g0)"/><path d="M20.616 10.835a14.147 14.147 0 01-4.45-3.001 14.111 14.111 0 01-3.678-6.452.503.503 0 00-.975 0 14.134 14.134 0 01-3.679 6.452 14.155 14.155 0 01-4.45 3.001c-.65.28-1.318.505-2.002.678a.502.502 0 000 .975c.684.172 1.35.397 2.002.677a14.147 14.147 0 014.45 3.001 14.112 14.112 0 013.679 6.453.502.502 0 00.975 0c.172-.685.397-1.351.677-2.003a14.145 14.145 0 013.001-4.45 14.113 14.113 0 016.453-3.678.503.503 0 000-.975 13.245 13.245 0 01-2.003-.678z" fill="url(#gem-g1)"/><path d="M20.616 10.835a14.147 14.147 0 01-4.45-3.001 14.111 14.111 0 01-3.678-6.452.503.503 0 00-.975 0 14.134 14.134 0 01-3.679 6.452 14.155 14.155 0 01-4.45 3.001c-.65.28-1.318.505-2.002.678a.502.502 0 000 .975c.684.172 1.35.397 2.002.677a14.147 14.147 0 014.45 3.001 14.112 14.112 0 013.679 6.453.502.502 0 00.975 0c.172-.685.397-1.351.677-2.003a14.145 14.145 0 013.001-4.45 14.113 14.113 0 016.453-3.678.503.503 0 000-.975 13.245 13.245 0 01-2.003-.678z" fill="url(#gem-g2)"/></g>
       </g>
-      <text class="cell-label" y="60" text-anchor="middle" font-family="Consolas,Segoe UI,sans-serif" font-size="11.5" font-weight="800" letter-spacing="2" fill="#ddd6fe">GEMINI</text>
+      <text class="cell-label" y="58" text-anchor="middle" font-family="Consolas,Segoe UI,sans-serif" font-size="11" font-weight="800" letter-spacing="2" fill="#ddd6fe">GEMINI</text>
     </g>
 
-  <g class="mass-badge" opacity="0">
-    <rect x="150" y="466" width="210" height="24" rx="12" fill="#071326" fill-opacity="0.9" stroke="#22d3ee" stroke-width="1.1" stroke-opacity="0.7"/>
-    <text x="255" y="482" text-anchor="middle" font-family="Consolas,Menlo,monospace" font-size="10.5" font-weight="800" letter-spacing="1.6" fill="#22d3ee">MASS +20 · STACK ABSORBED</text>
+    <g transform="translate(255 235)"><text class="pop-c1" text-anchor="middle" font-family="Consolas,Impact,sans-serif" font-size="26" font-weight="900" fill="#fde047" opacity="0">CLASH!</text></g>
+    <g transform="translate(255 255)"><text class="pop-ko" text-anchor="middle" font-family="Consolas,Impact,sans-serif" font-size="28" font-weight="900" letter-spacing="2" fill="#e0f2fe" opacity="0">TRIPLE K.O.!</text></g>
+    <rect class="ko-flash" width="510" height="514" fill="#e0f2fe" opacity="0" pointer-events="none"/>
   </g>
-
   <rect x="0.75" y="0.75" width="508.5" height="512.5" rx="15.5" fill="none" stroke="url(#outer-stroke)" stroke-width="1.5"/>
   <g fill="none" stroke="#22d3ee" stroke-width="1.4" stroke-linecap="square" opacity="0.65"><path d="M7 18V7H18"/><path d="M492 7H503V18"/><path d="M7 496V507H18"/><path d="M492 507H503V496"/></g>
 </g>
