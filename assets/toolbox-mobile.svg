@@ -20,31 +20,21 @@
     <stop offset="100%" stop-color="#818cf8" stop-opacity="0.65"/>
   </linearGradient>
   <linearGradient id="card-glass" x1="0" y1="0" x2="0" y2="1">
-    <stop offset="0%" stop-color="#0d1b30" stop-opacity="0.82"/>
-    <stop offset="100%" stop-color="#070f1e" stop-opacity="0.88"/>
+    <stop offset="0%" stop-color="#0d1b30" stop-opacity="0.78"/>
+    <stop offset="100%" stop-color="#070f1e" stop-opacity="0.86"/>
   </linearGradient>
   <linearGradient id="card-stroke" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.34"/>
-    <stop offset="50%" stop-color="#1e3a5f" stop-opacity="0.45"/>
-    <stop offset="100%" stop-color="#6366f1" stop-opacity="0.28"/>
+    <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.32"/>
+    <stop offset="50%" stop-color="#1e3a5f" stop-opacity="0.42"/>
+    <stop offset="100%" stop-color="#6366f1" stop-opacity="0.26"/>
   </linearGradient>
   <linearGradient id="socket-bg" x1="0" y1="0" x2="0" y2="1">
     <stop offset="0%" stop-color="#0e1c33"/>
     <stop offset="100%" stop-color="#060d19"/>
   </linearGradient>
-  <linearGradient id="scan-x" x1="0" y1="0" x2="1" y2="0">
-    <stop offset="0%" stop-color="#22d3ee" stop-opacity="0"/>
-    <stop offset="75%" stop-color="#22d3ee" stop-opacity="0.08"/>
-    <stop offset="100%" stop-color="#67e8f9" stop-opacity="0.28"/>
-  </linearGradient>
-  <linearGradient id="reboot-y" x1="0" y1="0" x2="0" y2="1">
-    <stop offset="0%" stop-color="#22d3ee" stop-opacity="0"/>
-    <stop offset="80%" stop-color="#22d3ee" stop-opacity="0.16"/>
-    <stop offset="100%" stop-color="#67e8f9" stop-opacity="0.65"/>
-  </linearGradient>
   <radialGradient id="boss-claude-bg" cx="35%" cy="30%" r="70%">
-    <stop offset="0%" stop-color="#2a160e"/>
-    <stop offset="100%" stop-color="#0d0807"/>
+    <stop offset="0%" stop-color="#2e180f"/>
+    <stop offset="100%" stop-color="#110907"/>
   </radialGradient>
   <radialGradient id="boss-gpt-bg" cx="35%" cy="30%" r="70%">
     <stop offset="0%" stop-color="#10a37f"/>
@@ -63,260 +53,145 @@
   <linearGradient gradientUnits="userSpaceOnUse" id="gem-g2" x1="3.5" x2="17.5" y1="13.5" y2="12">
     <stop stop-color="#FABC12"/><stop offset=".46" stop-color="#FABC12" stop-opacity="0"/>
   </linearGradient>
-  <linearGradient id="trail-claude" x1="0" y1="1" x2="0" y2="0">
-    <stop offset="0%" stop-color="#fb923c" stop-opacity="0.95"/>
-    <stop offset="55%" stop-color="#f97316" stop-opacity="0.35"/>
-    <stop offset="100%" stop-color="#f97316" stop-opacity="0"/>
-  </linearGradient>
-  <linearGradient id="trail-gpt" x1="0" y1="1" x2="0" y2="0">
-    <stop offset="0%" stop-color="#34d399" stop-opacity="0.95"/>
-    <stop offset="55%" stop-color="#10b981" stop-opacity="0.35"/>
-    <stop offset="100%" stop-color="#10b981" stop-opacity="0"/>
-  </linearGradient>
-  <linearGradient id="trail-gemini" x1="0" y1="1" x2="0" y2="0">
-    <stop offset="0%" stop-color="#60a5fa" stop-opacity="0.95"/>
-    <stop offset="55%" stop-color="#818cf8" stop-opacity="0.35"/>
-    <stop offset="100%" stop-color="#818cf8" stop-opacity="0"/>
-  </linearGradient>
-  <linearGradient id="laser-claude" x1="0" y1="0" x2="0" y2="1">
-    <stop offset="0%" stop-color="#fb923c" stop-opacity="0"/>
-    <stop offset="65%" stop-color="#fb923c" stop-opacity="0.5"/>
-    <stop offset="100%" stop-color="#fed7aa" stop-opacity="0.95"/>
-  </linearGradient>
-  <linearGradient id="laser-gpt" x1="0" y1="0" x2="0" y2="1">
-    <stop offset="0%" stop-color="#34d399" stop-opacity="0"/>
-    <stop offset="65%" stop-color="#34d399" stop-opacity="0.5"/>
-    <stop offset="100%" stop-color="#a7f3d0" stop-opacity="0.95"/>
-  </linearGradient>
-  <linearGradient id="laser-gemini" x1="0" y1="0" x2="0" y2="1">
-    <stop offset="0%" stop-color="#60a5fa" stop-opacity="0"/>
-    <stop offset="65%" stop-color="#818cf8" stop-opacity="0.5"/>
-    <stop offset="100%" stop-color="#e0e7ff" stop-opacity="0.95"/>
-  </linearGradient>
-  <radialGradient id="crater-glow" cx="50%" cy="50%" r="50%">
-    <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.28"/>
-    <stop offset="60%" stop-color="#6366f1" stop-opacity="0.1"/>
-    <stop offset="100%" stop-color="#040914" stop-opacity="0"/>
-  </radialGradient>
-  <pattern id="tech-grid" width="24" height="24" patternUnits="userSpaceOnUse">
-    <path d="M24 0H0V24" fill="none" stroke="#1e3a5f" stroke-width="0.6" stroke-opacity="0.28"/>
-    <circle cx="0" cy="0" r="0.9" fill="#38bdf8" fill-opacity="0.25"/>
+  <pattern id="agar-grid" width="26" height="26" patternUnits="userSpaceOnUse">
+    <path d="M26 0H0V26" fill="none" stroke="#1e3a5f" stroke-width="0.7" stroke-opacity="0.34"/>
+    <circle cx="0" cy="0" r="0.9" fill="#38bdf8" fill-opacity="0.24"/>
   </pattern>
   <clipPath id="panel-clip"><rect width="510" height="514" rx="16"/></clipPath>
 </defs>
 <style>
   @media (prefers-reduced-motion: no-preference) {
-    .stage { animation: shake 9.0s linear infinite; }
-    .bus-flow { animation: flow 2.2s linear infinite; }
-    .bus-flow-rev { animation: flow-rev 2.6s linear infinite; }
-    .led { animation: led-blink 1.8s ease-in-out infinite; }
-    .intro-scan { animation: intro-sweep 9.0s ease-in-out infinite; }
-    .orbital-laser { animation: laser-lock 9.0s ease-out var(--md, 0s) infinite; }
-    .target-reticle { animation: lockon 9.0s ease-out var(--md, 0s) infinite; }
-    .card-shell { animation: shell-hit 9.0s ease-out infinite; }
-    .crack { animation: crack-flash 9.0s linear infinite; }
-    .chip-piece { transform-origin: 33px 33px; animation: chip-shatter 9.0s cubic-bezier(.16,.84,.3,1) var(--zd, 0s) infinite; }
-    .boss-orb { animation: orb-slam 9.0s linear var(--md, 0s) infinite; }
-    .orb-tail { animation: tail-burn 9.0s linear var(--md, 0s) infinite; }
-    .orb-halo { animation: halo-show 9.0s ease-out var(--md, 0s) infinite; }
-    .orb-label { animation: label-show 9.0s ease-out var(--md, 0s) infinite; }
-    .spin-cw { animation: spin-cw 6s linear infinite; }
-    .spin-ccw { animation: spin-ccw 9s linear infinite; }
-    .shock-a { animation: shock-a 9.0s ease-out var(--md, 0s) infinite; }
-    .shock-b { animation: shock-b 9.0s ease-out var(--md, 0s) infinite; }
-    .impact-flash { animation: flash 9.0s linear infinite; }
-    .shard { animation: shard-burst 9.0s cubic-bezier(.1,.8,.25,1) var(--md, 0s) infinite; }
-    .dmg-pop { animation: dmg 9.0s ease-out var(--md, 0s) infinite; }
-    .energy-link { animation: link-show 9.0s ease-in-out infinite, flow 1.1s linear infinite; }
-    .combo-badge { animation: combo-pop 9.0s cubic-bezier(.18,.89,.32,1.28) infinite; }
-    .ember { animation: ember-rise 9.0s ease-out var(--ed, 0s) infinite; }
-    .crater-bg { animation: crater 9.0s ease-in-out infinite; }
-    .reboot-scan { animation: reboot-sweep 9.0s ease-in-out infinite; }
+    .card-shell { animation: shell-dim 10.5s ease-in-out infinite; }
+    .chip-food { transform-origin: 33px 33px; animation: 10.5s ease-in-out infinite; }
+    .gulp { animation: 10.5s ease-out infinite; }
+    .cell-claude { animation: path-claude 10.5s linear infinite; }
+    .cell-gpt { animation: path-gpt 10.5s linear infinite; }
+    .cell-gemini { animation: path-gemini 10.5s linear infinite; }
+    .jelly { animation: wobble 1.6s ease-in-out infinite; }
+    .spin-cw { animation: spin-cw 8s linear infinite; }
+    .cell-label { animation: label-vis 10.5s ease-in-out infinite; }
+    .pellet { animation: pellet-bob 2.8s ease-in-out var(--pd, 0s) infinite; }
+    .mass-badge { animation: badge-vis 10.5s ease-in-out infinite; }
   }
-
-  @keyframes flow { from { stroke-dashoffset: 64; } to { stroke-dashoffset: 0; } }
-  @keyframes flow-rev { from { stroke-dashoffset: 0; } to { stroke-dashoffset: 64; } }
-  @keyframes led-blink { 0%, 100% { opacity: 0.95; } 50% { opacity: 0.3; } }
   @keyframes spin-cw { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
-  @keyframes spin-ccw { from { transform: rotate(360deg); } to { transform: rotate(0deg); } }
+  @keyframes wobble { 0%, 100% { transform: scale(1.03, 0.97); } 50% { transform: scale(0.97, 1.03); } }
+  @keyframes pellet-bob { 0%, 100% { opacity: 0.25; transform: scale(0.85); } 50% { opacity: 0.7; transform: scale(1.2); } }
+  @keyframes shell-dim { 0%, 48%, 92%, 100% { opacity: 1; } 58%, 82% { opacity: 0.2; } }
+  @keyframes label-vis { 0%, 54%, 84%, 100% { opacity: 0; } 60%, 80% { opacity: 1; } }
+  @keyframes badge-vis { 0%, 56%, 84%, 100% { opacity: 0; transform: translateY(10px) scale(0.85); } 61%, 80% { opacity: 1; transform: translateY(0px) scale(1); } }
 
-  /* Beat 1 (0%..20%): fast cyan radar sweep across intact panel */
-  @keyframes intro-sweep {
-    0% { opacity: 0; transform: translateX(-140px); }
-    3% { opacity: 1; }
-    18% { opacity: 1; transform: translateX(550px); }
-    21%, 100% { opacity: 0; transform: translateX(550px); }
+  @keyframes path-claude {
+    0%, 12% { opacity:0; transform: translate(-40px, 80px) scale(0.32); }
+    14% { opacity:1; transform: translate(0px, 80px) scale(0.35); }
+    18% { opacity:1; transform: translate(71px, 80px) scale(0.46); }
+    23% { opacity:1; transform: translate(163px, 80px) scale(0.58); }
+    28% { opacity:1; transform: translate(255px, 80px) scale(0.70); }
+    33% { opacity:1; transform: translate(347px, 80px) scale(0.82); }
+    38% { opacity:1; transform: translate(439px, 80px) scale(0.94); }
+    45% { opacity:1; transform: translate(163px, 204px) scale(1.05); }
+    50% { opacity:1; transform: translate(71px, 204px) scale(1.15); }
+    59% { opacity:1; transform: translate(255px, 118px) scale(1.22); }
+    80% { opacity:1; transform: translate(255px, 118px) scale(1.26); }
+    84% { opacity:1; transform: translate(255px, 118px) scale(1.36); }
+    89% { opacity:0; transform: translate(255px, 40px) scale(0.15); }
+    100% { opacity:0; transform: translate(-40px, 80px) scale(0.32); }
   }
-
-  /* Escalating 3-beat camera shake */
-  @keyframes shake {
-    0%, 29.5%, 41%, 100% { transform: translate(0, 0); }
-    30.2% { transform: translate(-5px, 4px); }
-    31.0% { transform: translate(4px, -3px); }
-    32.0% { transform: translate(-7px, 5px); }
-    32.8% { transform: translate(6px, -5px); }
-    33.8% { transform: translate(-10px, 7px); }
-    34.8% { transform: translate(11px, -7px); }
-    35.8% { transform: translate(-8px, -6px); }
-    36.8% { transform: translate(7px, 6px); }
-    38.0% { transform: translate(-4px, 3px); }
-    39.5% { transform: translate(3px, -2px); }
+  @keyframes path-gpt {
+    0%, 12% { opacity:0; transform: translate(550px, 204px) scale(0.32); }
+    14% { opacity:1; transform: translate(510px, 204px) scale(0.35); }
+    20% { opacity:1; transform: translate(255px, 204px) scale(0.50); }
+    26% { opacity:1; transform: translate(347px, 204px) scale(0.65); }
+    32% { opacity:1; transform: translate(439px, 204px) scale(0.80); }
+    39% { opacity:1; transform: translate(255px, 328px) scale(0.95); }
+    45% { opacity:1; transform: translate(163px, 328px) scale(1.08); }
+    51% { opacity:1; transform: translate(71px, 328px) scale(1.18); }
+    60% { opacity:1; transform: translate(255px, 248px) scale(1.28); }
+    80% { opacity:1; transform: translate(255px, 248px) scale(1.32); }
+    84% { opacity:1; transform: translate(255px, 248px) scale(1.42); }
+    89% { opacity:0; transform: translate(255px, 248px) scale(0.15); }
+    100% { opacity:0; transform: translate(550px, 204px) scale(0.32); }
   }
-
-  /* Beat 2 (20%..29%): orbital laser beams + spinning lock-on crosshairs */
-  @keyframes laser-lock {
-    0%, 19.5%, 30.5%, 100% { opacity: 0; transform: scaleX(0.2); }
-    22% { opacity: 0.95; transform: scaleX(1.3); }
-    27% { opacity: 0.85; transform: scaleX(0.8); }
-    29.5% { opacity: 1; transform: scaleX(1.8); }
-  }
-  @keyframes lockon {
-    0%, 19.5%, 30.5%, 100% { opacity: 0; transform: scale(1.75) rotate(0deg); }
-    22.5% { opacity: 0.95; transform: scale(1.0) rotate(50deg); }
-    28.5% { opacity: 1; transform: scale(0.82) rotate(110deg); }
-  }
-
-  /* Glass cards dim and crack on impact */
-  @keyframes shell-hit {
-    0%, 29.5%, 94%, 100% { opacity: 1; }
-    33%, 84% { opacity: 0.14; }
-  }
-  @keyframes crack-flash {
-    0%, 29.5%, 42%, 100% { opacity: 0; }
-    31%, 37% { opacity: 0.95; }
-  }
-
-  /* Zone-synced 1-2-3 chip shatter + magnetic snap-back reassembly */
-  @keyframes chip-shatter {
-    0%, 29.5% { opacity: 1; transform: translate(0px, 0px) rotate(0deg) scale(1); }
-    36% { opacity: 0.9; transform: translate(var(--tx), var(--ty)) rotate(var(--rot)) scale(0.6); }
-    42%, 84% { opacity: 0; transform: translate(var(--tx), var(--ty)) rotate(var(--rot)) scale(0.12); }
-    87% { opacity: 0; transform: translate(0px, -18px) rotate(0deg) scale(0.82); }
-    92% { opacity: 1; transform: translate(0px, 2px) rotate(0deg) scale(1.06); }
-    95%, 100% { opacity: 1; transform: translate(0px, 0px) rotate(0deg) scale(1); }
+  @keyframes path-gemini {
+    0%, 12% { opacity:0; transform: translate(550px, 452px) scale(0.32); }
+    14% { opacity:1; transform: translate(510px, 452px) scale(0.35); }
+    18% { opacity:1; transform: translate(439px, 452px) scale(0.46); }
+    23% { opacity:1; transform: translate(347px, 452px) scale(0.58); }
+    28% { opacity:1; transform: translate(255px, 452px) scale(0.70); }
+    33% { opacity:1; transform: translate(163px, 452px) scale(0.82); }
+    38% { opacity:1; transform: translate(71px, 452px) scale(0.94); }
+    45% { opacity:1; transform: translate(347px, 328px) scale(1.05); }
+    50% { opacity:1; transform: translate(439px, 328px) scale(1.15); }
+    59% { opacity:1; transform: translate(255px, 378px) scale(1.22); }
+    80% { opacity:1; transform: translate(255px, 378px) scale(1.26); }
+    84% { opacity:1; transform: translate(255px, 378px) scale(1.36); }
+    89% { opacity:0; transform: translate(255px, 460px) scale(0.15); }
+    100% { opacity:0; transform: translate(550px, 452px) scale(0.32); }
   }
 
-  /* Continuous Boss Orb slam, bounce, hover, warp */
-  @keyframes orb-slam {
-    0%, 25.5% { opacity: 0; transform: translate(0px, -250px) scale(0.75, 1.25); }
-    26.5% { opacity: 1; transform: translate(0px, -210px) scale(0.82, 1.2); }
-    29.8% { opacity: 1; transform: translate(0px, 4px) scale(1.28, 0.74); }
-    32.0% { opacity: 1; transform: translate(0px, -14px) scale(0.92, 1.09); }
-    34.5% { opacity: 1; transform: translate(0px, 0px) scale(1.02, 0.98); }
-    46% { opacity: 1; transform: translate(0px, -7px) scale(1, 1); }
-    58% { opacity: 1; transform: translate(0px, 2px) scale(1, 1); }
-    70% { opacity: 1; transform: translate(0px, -6px) scale(1, 1); }
-    78% { opacity: 1; transform: translate(0px, 5px) scale(1.08, 0.9); }
-    83.5% { opacity: 0.9; transform: translate(0px, -260px) scale(0.42, 2.2); }
-    85%, 100% { opacity: 0; transform: translate(0px, -300px) scale(0.3, 2.4); }
-  }
-  @keyframes tail-burn {
-    0%, 25.5%, 31.2%, 100% { opacity: 0; }
-    26.5%, 29.8% { opacity: 1; }
-  }
-  @keyframes halo-show {
-    0%, 31%, 79%, 100% { opacity: 0; transform: scale(0.5); }
-    34.5%, 76% { opacity: 1; transform: scale(1); }
-  }
-  @keyframes label-show {
-    0%, 32%, 78.5%, 100% { opacity: 0; transform: translateY(8px); }
-    36%, 75% { opacity: 1; transform: translateY(0px); }
-  }
-
-  /* Double concentric impact shockwaves */
-  @keyframes shock-a {
-    0%, 29.5% { opacity: 0; transform: scale(0.15); }
-    30.5% { opacity: 1; transform: scale(0.55); }
-    39%, 100% { opacity: 0; transform: scale(3.0); }
-  }
-  @keyframes shock-b {
-    0%, 30.8% { opacity: 0; transform: scale(0.15); }
-    31.8% { opacity: 0.75; transform: scale(0.5); }
-    42%, 100% { opacity: 0; transform: scale(3.5); }
-  }
-
-  /* Triple-beat screen flash (peaks on 3rd finisher hit) */
-  @keyframes flash {
-    0%, 29.5%, 38%, 100% { opacity: 0; }
-    30.2% { opacity: 0.28; }
-    31.2% { opacity: 0.08; }
-    32.0% { opacity: 0.35; }
-    33.0% { opacity: 0.1; }
-    34.0% { opacity: 0.62; }
-    36.0% { opacity: 0.18; }
-  }
-
-  /* Glass/energy shards explosion */
-  @keyframes shard-burst {
-    0%, 29.5% { opacity: 0; transform: translate(0px, 0px) rotate(0deg) scale(0.4); }
-    31.5% { opacity: 1; transform: translate(calc(var(--sx) * 0.45), calc(var(--sy) * 0.45)) rotate(calc(var(--sr) * 0.5)) scale(1.2); }
-    44%, 100% { opacity: 0; transform: translate(var(--sx), var(--sy)) rotate(var(--sr)) scale(0.15); }
-  }
-
-  /* 1-2-3 Arcade Hit Numbers */
-  @keyframes dmg {
-    0%, 29.5% { opacity: 0; transform: translateY(8px) scale(0.45); }
-    32% { opacity: 1; transform: translateY(-28px) scale(1.25); }
-    39% { opacity: 1; transform: translateY(-48px) scale(1.0); }
-    46%, 100% { opacity: 0; transform: translateY(-68px) scale(0.88); }
-  }
-
-  /* Tri-core plasma links + COMBO x3 pill */
-  @keyframes link-show {
-    0%, 35%, 79%, 100% { opacity: 0; }
-    39%, 75% { opacity: 0.85; }
-  }
-  @keyframes combo-pop {
-    0%, 36%, 79%, 100% { opacity: 0; transform: translateY(14px) scale(0.7); }
-    40%, 75% { opacity: 1; transform: translateY(0px) scale(1); }
-  }
-
-  /* Rising embers in blasted crater */
-  @keyframes ember-rise {
-    0%, 34%, 80%, 100% { opacity: 0; transform: translateY(0px); }
-    42% { opacity: 0.85; }
-    74% { opacity: 0; transform: translateY(-130px); }
-  }
-
-  @keyframes crater {
-    0%, 30%, 82%, 100% { opacity: 0; }
-    36%, 76% { opacity: 1; }
-  }
-
-  /* Reboot scanline sweeping top-to-bottom as chips snap back (84%..94%) */
-  @keyframes reboot-sweep {
-    0%, 83.5% { opacity: 0; transform: translateY(-40px); }
-    85% { opacity: 1; }
-    93.5% { opacity: 1; transform: translateY(534px); }
-    95%, 100% { opacity: 0; transform: translateY(534px); }
-  }
+  @keyframes eat-0 { 0%, 15.8% { opacity:1; transform:scale(1); } 18.0% { opacity:1; transform:scale(1.14); } 20.4%, 85.5% { opacity:0; transform:scale(0); } 91.5% { opacity:1; transform:scale(1.1); } 95%, 100% { opacity:1; transform:scale(1); } }
+  @keyframes gulp-0 { 0%, 15.8% { opacity:0; transform:scale(0.35); } 18.0% { opacity:0.95; transform:scale(0.85); } 23.6%, 100% { opacity:0; transform:scale(1.95); } }
+  @keyframes eat-1 { 0%, 20.8% { opacity:1; transform:scale(1); } 23.0% { opacity:1; transform:scale(1.14); } 25.4%, 85.5% { opacity:0; transform:scale(0); } 91.5% { opacity:1; transform:scale(1.1); } 95%, 100% { opacity:1; transform:scale(1); } }
+  @keyframes gulp-1 { 0%, 20.8% { opacity:0; transform:scale(0.35); } 23.0% { opacity:0.95; transform:scale(0.85); } 28.6%, 100% { opacity:0; transform:scale(1.95); } }
+  @keyframes eat-2 { 0%, 25.8% { opacity:1; transform:scale(1); } 28.0% { opacity:1; transform:scale(1.14); } 30.4%, 85.5% { opacity:0; transform:scale(0); } 91.5% { opacity:1; transform:scale(1.1); } 95%, 100% { opacity:1; transform:scale(1); } }
+  @keyframes gulp-2 { 0%, 25.8% { opacity:0; transform:scale(0.35); } 28.0% { opacity:0.95; transform:scale(0.85); } 33.6%, 100% { opacity:0; transform:scale(1.95); } }
+  @keyframes eat-3 { 0%, 30.8% { opacity:1; transform:scale(1); } 33.0% { opacity:1; transform:scale(1.14); } 35.4%, 85.5% { opacity:0; transform:scale(0); } 91.5% { opacity:1; transform:scale(1.1); } 95%, 100% { opacity:1; transform:scale(1); } }
+  @keyframes gulp-3 { 0%, 30.8% { opacity:0; transform:scale(0.35); } 33.0% { opacity:0.95; transform:scale(0.85); } 38.6%, 100% { opacity:0; transform:scale(1.95); } }
+  @keyframes eat-4 { 0%, 35.8% { opacity:1; transform:scale(1); } 38.0% { opacity:1; transform:scale(1.14); } 40.4%, 85.5% { opacity:0; transform:scale(0); } 91.5% { opacity:1; transform:scale(1.1); } 95%, 100% { opacity:1; transform:scale(1); } }
+  @keyframes gulp-4 { 0%, 35.8% { opacity:0; transform:scale(0.35); } 38.0% { opacity:0.95; transform:scale(0.85); } 43.6%, 100% { opacity:0; transform:scale(1.95); } }
+  @keyframes eat-6 { 0%, 42.8% { opacity:1; transform:scale(1); } 45.0% { opacity:1; transform:scale(1.14); } 47.4%, 85.5% { opacity:0; transform:scale(0); } 91.5% { opacity:1; transform:scale(1.1); } 95%, 100% { opacity:1; transform:scale(1); } }
+  @keyframes gulp-6 { 0%, 42.8% { opacity:0; transform:scale(0.35); } 45.0% { opacity:0.95; transform:scale(0.85); } 50.6%, 100% { opacity:0; transform:scale(1.95); } }
+  @keyframes eat-5 { 0%, 47.8% { opacity:1; transform:scale(1); } 50.0% { opacity:1; transform:scale(1.14); } 52.4%, 85.5% { opacity:0; transform:scale(0); } 91.5% { opacity:1; transform:scale(1.1); } 95%, 100% { opacity:1; transform:scale(1); } }
+  @keyframes gulp-5 { 0%, 47.8% { opacity:0; transform:scale(0.35); } 50.0% { opacity:0.95; transform:scale(0.85); } 55.6%, 100% { opacity:0; transform:scale(1.95); } }
+  @keyframes eat-7 { 0%, 17.8% { opacity:1; transform:scale(1); } 20.0% { opacity:1; transform:scale(1.14); } 22.4%, 85.5% { opacity:0; transform:scale(0); } 91.5% { opacity:1; transform:scale(1.1); } 95%, 100% { opacity:1; transform:scale(1); } }
+  @keyframes gulp-7 { 0%, 17.8% { opacity:0; transform:scale(0.35); } 20.0% { opacity:0.95; transform:scale(0.85); } 25.6%, 100% { opacity:0; transform:scale(1.95); } }
+  @keyframes eat-8 { 0%, 23.8% { opacity:1; transform:scale(1); } 26.0% { opacity:1; transform:scale(1.14); } 28.4%, 85.5% { opacity:0; transform:scale(0); } 91.5% { opacity:1; transform:scale(1.1); } 95%, 100% { opacity:1; transform:scale(1); } }
+  @keyframes gulp-8 { 0%, 23.8% { opacity:0; transform:scale(0.35); } 26.0% { opacity:0.95; transform:scale(0.85); } 31.6%, 100% { opacity:0; transform:scale(1.95); } }
+  @keyframes eat-9 { 0%, 29.8% { opacity:1; transform:scale(1); } 32.0% { opacity:1; transform:scale(1.14); } 34.4%, 85.5% { opacity:0; transform:scale(0); } 91.5% { opacity:1; transform:scale(1.1); } 95%, 100% { opacity:1; transform:scale(1); } }
+  @keyframes gulp-9 { 0%, 29.8% { opacity:0; transform:scale(0.35); } 32.0% { opacity:0.95; transform:scale(0.85); } 37.6%, 100% { opacity:0; transform:scale(1.95); } }
+  @keyframes eat-12 { 0%, 36.8% { opacity:1; transform:scale(1); } 39.0% { opacity:1; transform:scale(1.14); } 41.4%, 85.5% { opacity:0; transform:scale(0); } 91.5% { opacity:1; transform:scale(1.1); } 95%, 100% { opacity:1; transform:scale(1); } }
+  @keyframes gulp-12 { 0%, 36.8% { opacity:0; transform:scale(0.35); } 39.0% { opacity:0.95; transform:scale(0.85); } 44.6%, 100% { opacity:0; transform:scale(1.95); } }
+  @keyframes eat-11 { 0%, 42.8% { opacity:1; transform:scale(1); } 45.0% { opacity:1; transform:scale(1.14); } 47.4%, 85.5% { opacity:0; transform:scale(0); } 91.5% { opacity:1; transform:scale(1.1); } 95%, 100% { opacity:1; transform:scale(1); } }
+  @keyframes gulp-11 { 0%, 42.8% { opacity:0; transform:scale(0.35); } 45.0% { opacity:0.95; transform:scale(0.85); } 50.6%, 100% { opacity:0; transform:scale(1.95); } }
+  @keyframes eat-10 { 0%, 48.8% { opacity:1; transform:scale(1); } 51.0% { opacity:1; transform:scale(1.14); } 53.4%, 85.5% { opacity:0; transform:scale(0); } 91.5% { opacity:1; transform:scale(1.1); } 95%, 100% { opacity:1; transform:scale(1); } }
+  @keyframes gulp-10 { 0%, 48.8% { opacity:0; transform:scale(0.35); } 51.0% { opacity:0.95; transform:scale(0.85); } 56.6%, 100% { opacity:0; transform:scale(1.95); } }
+  @keyframes eat-19 { 0%, 15.8% { opacity:1; transform:scale(1); } 18.0% { opacity:1; transform:scale(1.14); } 20.4%, 85.5% { opacity:0; transform:scale(0); } 91.5% { opacity:1; transform:scale(1.1); } 95%, 100% { opacity:1; transform:scale(1); } }
+  @keyframes gulp-19 { 0%, 15.8% { opacity:0; transform:scale(0.35); } 18.0% { opacity:0.95; transform:scale(0.85); } 23.6%, 100% { opacity:0; transform:scale(1.95); } }
+  @keyframes eat-18 { 0%, 20.8% { opacity:1; transform:scale(1); } 23.0% { opacity:1; transform:scale(1.14); } 25.4%, 85.5% { opacity:0; transform:scale(0); } 91.5% { opacity:1; transform:scale(1.1); } 95%, 100% { opacity:1; transform:scale(1); } }
+  @keyframes gulp-18 { 0%, 20.8% { opacity:0; transform:scale(0.35); } 23.0% { opacity:0.95; transform:scale(0.85); } 28.6%, 100% { opacity:0; transform:scale(1.95); } }
+  @keyframes eat-17 { 0%, 25.8% { opacity:1; transform:scale(1); } 28.0% { opacity:1; transform:scale(1.14); } 30.4%, 85.5% { opacity:0; transform:scale(0); } 91.5% { opacity:1; transform:scale(1.1); } 95%, 100% { opacity:1; transform:scale(1); } }
+  @keyframes gulp-17 { 0%, 25.8% { opacity:0; transform:scale(0.35); } 28.0% { opacity:0.95; transform:scale(0.85); } 33.6%, 100% { opacity:0; transform:scale(1.95); } }
+  @keyframes eat-16 { 0%, 30.8% { opacity:1; transform:scale(1); } 33.0% { opacity:1; transform:scale(1.14); } 35.4%, 85.5% { opacity:0; transform:scale(0); } 91.5% { opacity:1; transform:scale(1.1); } 95%, 100% { opacity:1; transform:scale(1); } }
+  @keyframes gulp-16 { 0%, 30.8% { opacity:0; transform:scale(0.35); } 33.0% { opacity:0.95; transform:scale(0.85); } 38.6%, 100% { opacity:0; transform:scale(1.95); } }
+  @keyframes eat-15 { 0%, 35.8% { opacity:1; transform:scale(1); } 38.0% { opacity:1; transform:scale(1.14); } 40.4%, 85.5% { opacity:0; transform:scale(0); } 91.5% { opacity:1; transform:scale(1.1); } 95%, 100% { opacity:1; transform:scale(1); } }
+  @keyframes gulp-15 { 0%, 35.8% { opacity:0; transform:scale(0.35); } 38.0% { opacity:0.95; transform:scale(0.85); } 43.6%, 100% { opacity:0; transform:scale(1.95); } }
+  @keyframes eat-13 { 0%, 42.8% { opacity:1; transform:scale(1); } 45.0% { opacity:1; transform:scale(1.14); } 47.4%, 85.5% { opacity:0; transform:scale(0); } 91.5% { opacity:1; transform:scale(1.1); } 95%, 100% { opacity:1; transform:scale(1); } }
+  @keyframes gulp-13 { 0%, 42.8% { opacity:0; transform:scale(0.35); } 45.0% { opacity:0.95; transform:scale(0.85); } 50.6%, 100% { opacity:0; transform:scale(1.95); } }
+  @keyframes eat-14 { 0%, 47.8% { opacity:1; transform:scale(1); } 50.0% { opacity:1; transform:scale(1.14); } 52.4%, 85.5% { opacity:0; transform:scale(0); } 91.5% { opacity:1; transform:scale(1.1); } 95%, 100% { opacity:1; transform:scale(1); } }
+  @keyframes gulp-14 { 0%, 47.8% { opacity:0; transform:scale(0.35); } 50.0% { opacity:0.95; transform:scale(0.85); } 55.6%, 100% { opacity:0; transform:scale(1.95); } }
 </style>
-<g clip-path="url(#panel-clip)">
-  <g class="stage">
-    <rect width="510" height="514" fill="url(#bg-space)"/>
-    <rect width="510" height="514" fill="url(#glow-tl)"/>
-    <rect width="510" height="514" fill="url(#glow-br)"/>
-    <rect width="510" height="514" fill="url(#tech-grid)"/>
-    <ellipse class="crater-bg" cx="255" cy="257" rx="220" ry="200" fill="url(#crater-glow)" opacity="0"/>
 
-    <g class="card-shell">
-      <path d="M255 126 V388" fill="none" stroke="#1b3a5c" stroke-width="1.5" stroke-opacity="0.85"/>
-      <path d="M255 126 V388" fill="none" stroke="#22d3ee" stroke-width="1.8" stroke-dasharray="14 42" stroke-linecap="round" opacity="0.85" class="bus-flow"/>
-      <circle cx="255" cy="133" r="5.5" fill="#061224" stroke="#22d3ee" stroke-width="1.1"/><polygon points="255,130.2 257.8,133 255,135.8 252.2,133" fill="#22d3ee"/>
-      <circle cx="255" cy="257" r="5.5" fill="#061224" stroke="#22d3ee" stroke-width="1.1"/><polygon points="255,254.2 257.8,257 255,259.8 252.2,257" fill="#22d3ee"/>
-      <circle cx="255" cy="381" r="5.5" fill="#061224" stroke="#22d3ee" stroke-width="1.1"/><polygon points="255,378.2 257.8,381 255,383.8 252.2,381" fill="#22d3ee"/>
-    </g>
+<g clip-path="url(#panel-clip)">
+  <rect width="510" height="514" fill="url(#bg-space)"/>
+  <rect width="510" height="514" fill="url(#glow-tl)"/>
+  <rect width="510" height="514" fill="url(#glow-br)"/>
+  <rect width="510" height="514" fill="url(#agar-grid)"/>
+  <circle class="pellet" style="--pd:0.0s" cx="52" cy="24" r="2.6" fill="#22d3ee" opacity="0.45"/>
+  <circle class="pellet" style="--pd:0.4s" cx="195" cy="134" r="2.6" fill="#fb923c" opacity="0.45"/>
+  <circle class="pellet" style="--pd:0.8s" cx="312" cy="22" r="2.6" fill="#34d399" opacity="0.45"/>
+  <circle class="pellet" style="--pd:1.2s" cx="486" cy="46" r="2.6" fill="#a78bfa" opacity="0.45"/>
+  <circle class="pellet" style="--pd:1.2s" cx="124" cy="252" r="2.6" fill="#60a5fa" opacity="0.45"/>
+  <circle class="pellet" style="--pd:1.6s" cx="398" cy="252" r="2.6" fill="#34d399" opacity="0.45"/>
 
 <g transform="translate(15 16)">
   <g class="card-shell">
     <rect width="480" height="110" rx="12" fill="url(#card-glass)" stroke="url(#card-stroke)" stroke-width="1"/>
     <line x1="18" y1="0.7" x2="128" y2="0.7" stroke="#22d3ee" stroke-width="1.5" stroke-opacity="0.8" stroke-linecap="round"/>
-    <circle cx="17" cy="17" r="2.8" fill="#22d3ee" class="led"/>
+    <circle cx="17" cy="17" r="2.8" fill="#22d3ee"/>
     <text x="27" y="20.5" font-family="Consolas,Menlo,monospace" font-size="10.5" font-weight="700" letter-spacing="1.4" fill="#cbd5e1"><tspan fill="#22d3ee">01</tspan> · BACKEND</text>
-    <path class="crack" d="M240 55 l-46 -22 l-32 10 M240 55 l58 -16 l30 -12 M240 55 l-24 32 M240 55 l46 26 l24 -8" fill="none" stroke="#67e8f9" stroke-width="1.4" opacity="0"/>
   </g>
   <g transform="translate(23 31)">
-    <g class="chip-piece" style="--tx:-137px;--ty:10px;--rot:-70deg;--zd:0.000s">
+    <circle class="gulp" style="animation-name:gulp-0;transform-origin:33px 33px" cx="33" cy="33" r="32" fill="none" stroke="#fb923c" stroke-width="2.6" opacity="0"/>
+    <g class="chip-food" style="animation-name:eat-0">
       <rect width="66" height="66" rx="15" fill="url(#socket-bg)" stroke="#1d3554" stroke-width="1"/>
       <path d="M13 1.2h40" stroke="#ffffff" stroke-opacity="0.18" stroke-width="1" stroke-linecap="round"/>
       <g transform="translate(9.0 9.0) scale(0.1875000)">
@@ -326,7 +201,8 @@
     </g>
   </g>
   <g transform="translate(115 31)">
-    <g class="chip-piece" style="--tx:-158px;--ty:-27px;--rot:99deg;--zd:0.015s">
+    <circle class="gulp" style="animation-name:gulp-1;transform-origin:33px 33px" cx="33" cy="33" r="32" fill="none" stroke="#fb923c" stroke-width="2.6" opacity="0"/>
+    <g class="chip-food" style="animation-name:eat-1">
       <rect width="66" height="66" rx="15" fill="url(#socket-bg)" stroke="#1d3554" stroke-width="1"/>
       <path d="M13 1.2h40" stroke="#ffffff" stroke-opacity="0.18" stroke-width="1" stroke-linecap="round"/>
       <g transform="translate(9.0 9.0) scale(0.1875000)">
@@ -336,7 +212,8 @@
     </g>
   </g>
   <g transform="translate(207 31)">
-    <g class="chip-piece" style="--tx:0px;--ty:-164px;--rot:-128deg;--zd:0.030s">
+    <circle class="gulp" style="animation-name:gulp-2;transform-origin:33px 33px" cx="33" cy="33" r="32" fill="none" stroke="#fb923c" stroke-width="2.6" opacity="0"/>
+    <g class="chip-food" style="animation-name:eat-2">
       <rect width="66" height="66" rx="15" fill="url(#socket-bg)" stroke="#1d3554" stroke-width="1"/>
       <path d="M13 1.2h40" stroke="#ffffff" stroke-opacity="0.18" stroke-width="1" stroke-linecap="round"/>
       <g transform="translate(9.0 9.0) scale(0.1875000)">
@@ -346,7 +223,8 @@
     </g>
   </g>
   <g transform="translate(299 31)">
-    <g class="chip-piece" style="--tx:215px;--ty:-51px;--rot:157deg;--zd:0.000s">
+    <circle class="gulp" style="animation-name:gulp-3;transform-origin:33px 33px" cx="33" cy="33" r="32" fill="none" stroke="#fb923c" stroke-width="2.6" opacity="0"/>
+    <g class="chip-food" style="animation-name:eat-3">
       <rect width="66" height="66" rx="15" fill="url(#socket-bg)" stroke="#1d3554" stroke-width="1"/>
       <path d="M13 1.2h40" stroke="#ffffff" stroke-opacity="0.18" stroke-width="1" stroke-linecap="round"/>
       <g transform="translate(9.0 9.0) scale(0.1875000)">
@@ -356,7 +234,8 @@
     </g>
   </g>
   <g transform="translate(391 31)">
-    <g class="chip-piece" style="--tx:141px;--ty:9px;--rot:-71deg;--zd:0.015s">
+    <circle class="gulp" style="animation-name:gulp-4;transform-origin:33px 33px" cx="33" cy="33" r="32" fill="none" stroke="#fb923c" stroke-width="2.6" opacity="0"/>
+    <g class="chip-food" style="animation-name:eat-4">
       <rect width="66" height="66" rx="15" fill="url(#socket-bg)" stroke="#1d3554" stroke-width="1"/>
       <path d="M13 1.2h40" stroke="#ffffff" stroke-opacity="0.18" stroke-width="1" stroke-linecap="round"/>
       <g transform="translate(9.0 9.0) scale(0.1875000)">
@@ -370,12 +249,12 @@
   <g class="card-shell">
     <rect width="480" height="110" rx="12" fill="url(#card-glass)" stroke="url(#card-stroke)" stroke-width="1"/>
     <line x1="18" y1="0.7" x2="128" y2="0.7" stroke="#fb923c" stroke-width="1.5" stroke-opacity="0.8" stroke-linecap="round"/>
-    <circle cx="17" cy="17" r="2.8" fill="#fb923c" class="led"/>
+    <circle cx="17" cy="17" r="2.8" fill="#fb923c"/>
     <text x="27" y="20.5" font-family="Consolas,Menlo,monospace" font-size="10.5" font-weight="700" letter-spacing="1.4" fill="#cbd5e1"><tspan fill="#fb923c">02</tspan> · CLOUD</text>
-    <path class="crack" d="M240 55 l-46 -22 l-32 10 M240 55 l58 -16 l30 -12 M240 55 l-24 32 M240 55 l46 26 l24 -8" fill="none" stroke="#67e8f9" stroke-width="1.4" opacity="0"/>
   </g>
   <g transform="translate(23 31)">
-    <g class="chip-piece" style="--tx:-170px;--ty:-3px;--rot:100deg;--zd:0.190s">
+    <circle class="gulp" style="animation-name:gulp-5;transform-origin:33px 33px" cx="33" cy="33" r="32" fill="none" stroke="#fb923c" stroke-width="2.6" opacity="0"/>
+    <g class="chip-food" style="animation-name:eat-5">
       <rect width="66" height="66" rx="15" fill="url(#socket-bg)" stroke="#1d3554" stroke-width="1"/>
       <path d="M13 1.2h40" stroke="#ffffff" stroke-opacity="0.18" stroke-width="1" stroke-linecap="round"/>
       <g transform="translate(9.0 9.0) scale(0.1875000)">
@@ -385,7 +264,8 @@
     </g>
   </g>
   <g transform="translate(115 31)">
-    <g class="chip-piece" style="--tx:-186px;--ty:-51px;--rot:-129deg;--zd:0.160s">
+    <circle class="gulp" style="animation-name:gulp-6;transform-origin:33px 33px" cx="33" cy="33" r="32" fill="none" stroke="#fb923c" stroke-width="2.6" opacity="0"/>
+    <g class="chip-food" style="animation-name:eat-6">
       <rect width="66" height="66" rx="15" fill="url(#socket-bg)" stroke="#1d3554" stroke-width="1"/>
       <path d="M13 1.2h40" stroke="#ffffff" stroke-opacity="0.18" stroke-width="1" stroke-linecap="round"/>
       <g transform="translate(9.0 9.0) scale(0.1875000)">
@@ -395,7 +275,8 @@
     </g>
   </g>
   <g transform="translate(207 31)">
-    <g class="chip-piece" style="--tx:0px;--ty:-199px;--rot:158deg;--zd:0.175s">
+    <circle class="gulp" style="animation-name:gulp-7;transform-origin:33px 33px" cx="33" cy="33" r="32" fill="none" stroke="#34d399" stroke-width="2.6" opacity="0"/>
+    <g class="chip-food" style="animation-name:eat-7">
       <rect width="66" height="66" rx="15" fill="url(#socket-bg)" stroke="#1d3554" stroke-width="1"/>
       <path d="M13 1.2h40" stroke="#ffffff" stroke-opacity="0.18" stroke-width="1" stroke-linecap="round"/>
       <g transform="translate(9.0 9.0) scale(0.1875000)">
@@ -405,7 +286,8 @@
     </g>
   </g>
   <g transform="translate(299 31)">
-    <g class="chip-piece" style="--tx:134px;--ty:-26px;--rot:-72deg;--zd:0.190s">
+    <circle class="gulp" style="animation-name:gulp-8;transform-origin:33px 33px" cx="33" cy="33" r="32" fill="none" stroke="#34d399" stroke-width="2.6" opacity="0"/>
+    <g class="chip-food" style="animation-name:eat-8">
       <rect width="66" height="66" rx="15" fill="url(#socket-bg)" stroke="#1d3554" stroke-width="1"/>
       <path d="M13 1.2h40" stroke="#ffffff" stroke-opacity="0.18" stroke-width="1" stroke-linecap="round"/>
       <g transform="translate(9.0 9.0) scale(0.1875000)">
@@ -415,7 +297,8 @@
     </g>
   </g>
   <g transform="translate(391 31)">
-    <g class="chip-piece" style="--tx:174px;--ty:-4px;--rot:101deg;--zd:0.160s">
+    <circle class="gulp" style="animation-name:gulp-9;transform-origin:33px 33px" cx="33" cy="33" r="32" fill="none" stroke="#34d399" stroke-width="2.6" opacity="0"/>
+    <g class="chip-food" style="animation-name:eat-9">
       <rect width="66" height="66" rx="15" fill="url(#socket-bg)" stroke="#1d3554" stroke-width="1"/>
       <path d="M13 1.2h40" stroke="#ffffff" stroke-opacity="0.18" stroke-width="1" stroke-linecap="round"/>
       <g transform="translate(9.0 9.0) scale(0.1875000)">
@@ -434,12 +317,12 @@
   <g class="card-shell">
     <rect width="480" height="110" rx="12" fill="url(#card-glass)" stroke="url(#card-stroke)" stroke-width="1"/>
     <line x1="18" y1="0.7" x2="128" y2="0.7" stroke="#60a5fa" stroke-width="1.5" stroke-opacity="0.8" stroke-linecap="round"/>
-    <circle cx="17" cy="17" r="2.8" fill="#60a5fa" class="led"/>
+    <circle cx="17" cy="17" r="2.8" fill="#60a5fa"/>
     <text x="27" y="20.5" font-family="Consolas,Menlo,monospace" font-size="10.5" font-weight="700" letter-spacing="1.4" fill="#cbd5e1"><tspan fill="#60a5fa">03</tspan> · WEB</text>
-    <path class="crack" d="M240 55 l-46 -22 l-32 10 M240 55 l58 -16 l30 -12 M240 55 l-24 32 M240 55 l46 26 l24 -8" fill="none" stroke="#67e8f9" stroke-width="1.4" opacity="0"/>
   </g>
   <g transform="translate(23 31)">
-    <g class="chip-piece" style="--tx:-203px;--ty:-17px;--rot:-130deg;--zd:0.335s">
+    <circle class="gulp" style="animation-name:gulp-10;transform-origin:33px 33px" cx="33" cy="33" r="32" fill="none" stroke="#34d399" stroke-width="2.6" opacity="0"/>
+    <g class="chip-food" style="animation-name:eat-10">
       <rect width="66" height="66" rx="15" fill="url(#socket-bg)" stroke="#1d3554" stroke-width="1"/>
       <path d="M13 1.2h40" stroke="#ffffff" stroke-opacity="0.18" stroke-width="1" stroke-linecap="round"/>
       <g transform="translate(9.0 9.0) scale(0.1875000)">
@@ -449,7 +332,8 @@
     </g>
   </g>
   <g transform="translate(115 31)">
-    <g class="chip-piece" style="--tx:-212px;--ty:-77px;--rot:159deg;--zd:0.350s">
+    <circle class="gulp" style="animation-name:gulp-11;transform-origin:33px 33px" cx="33" cy="33" r="32" fill="none" stroke="#34d399" stroke-width="2.6" opacity="0"/>
+    <g class="chip-food" style="animation-name:eat-11">
       <rect width="66" height="66" rx="15" fill="url(#socket-bg)" stroke="#1d3554" stroke-width="1"/>
       <path d="M13 1.2h40" stroke="#ffffff" stroke-opacity="0.18" stroke-width="1" stroke-linecap="round"/>
       <g transform="translate(9.0 9.0) scale(0.1875000)">
@@ -459,7 +343,8 @@
     </g>
   </g>
   <g transform="translate(207 31)">
-    <g class="chip-piece" style="--tx:0px;--ty:-114px;--rot:-73deg;--zd:0.320s">
+    <circle class="gulp" style="animation-name:gulp-12;transform-origin:33px 33px" cx="33" cy="33" r="32" fill="none" stroke="#34d399" stroke-width="2.6" opacity="0"/>
+    <g class="chip-food" style="animation-name:eat-12">
       <rect width="66" height="66" rx="15" fill="url(#socket-bg)" stroke="#1d3554" stroke-width="1"/>
       <path d="M13 1.2h40" stroke="#ffffff" stroke-opacity="0.18" stroke-width="1" stroke-linecap="round"/>
       <g transform="translate(9.0 9.0) scale(0.1875000)">
@@ -469,7 +354,8 @@
     </g>
   </g>
   <g transform="translate(299 31)">
-    <g class="chip-piece" style="--tx:161px;--ty:-49px;--rot:102deg;--zd:0.335s">
+    <circle class="gulp" style="animation-name:gulp-13;transform-origin:33px 33px" cx="33" cy="33" r="32" fill="none" stroke="#818cf8" stroke-width="2.6" opacity="0"/>
+    <g class="chip-food" style="animation-name:eat-13">
       <rect width="66" height="66" rx="15" fill="url(#socket-bg)" stroke="#1d3554" stroke-width="1"/>
       <path d="M13 1.2h40" stroke="#ffffff" stroke-opacity="0.18" stroke-width="1" stroke-linecap="round"/>
       <g transform="translate(9.0 9.0) scale(0.1875000)">
@@ -494,7 +380,8 @@
     </g>
   </g>
   <g transform="translate(391 31)">
-    <g class="chip-piece" style="--tx:207px;--ty:-18px;--rot:-131deg;--zd:0.350s">
+    <circle class="gulp" style="animation-name:gulp-14;transform-origin:33px 33px" cx="33" cy="33" r="32" fill="none" stroke="#818cf8" stroke-width="2.6" opacity="0"/>
+    <g class="chip-food" style="animation-name:eat-14">
       <rect width="66" height="66" rx="15" fill="url(#socket-bg)" stroke="#1d3554" stroke-width="1"/>
       <path d="M13 1.2h40" stroke="#ffffff" stroke-opacity="0.18" stroke-width="1" stroke-linecap="round"/>
       <g transform="translate(9.0 9.0) scale(0.1875000)">
@@ -508,12 +395,12 @@
   <g class="card-shell">
     <rect width="480" height="110" rx="12" fill="url(#card-glass)" stroke="url(#card-stroke)" stroke-width="1"/>
     <line x1="18" y1="0.7" x2="128" y2="0.7" stroke="#34d399" stroke-width="1.5" stroke-opacity="0.8" stroke-linecap="round"/>
-    <circle cx="17" cy="17" r="2.8" fill="#34d399" class="led"/>
+    <circle cx="17" cy="17" r="2.8" fill="#34d399"/>
     <text x="27" y="20.5" font-family="Consolas,Menlo,monospace" font-size="10.5" font-weight="700" letter-spacing="1.4" fill="#cbd5e1"><tspan fill="#34d399">04</tspan> · OPS</text>
-    <path class="crack" d="M240 55 l-46 -22 l-32 10 M240 55 l58 -16 l30 -12 M240 55 l-24 32 M240 55 l46 26 l24 -8" fill="none" stroke="#67e8f9" stroke-width="1.4" opacity="0"/>
   </g>
   <g transform="translate(23 31)">
-    <g class="chip-piece" style="--tx:-227px;--ty:129px;--rot:160deg;--zd:0.320s">
+    <circle class="gulp" style="animation-name:gulp-15;transform-origin:33px 33px" cx="33" cy="33" r="32" fill="none" stroke="#818cf8" stroke-width="2.6" opacity="0"/>
+    <g class="chip-food" style="animation-name:eat-15">
       <rect width="66" height="66" rx="15" fill="url(#socket-bg)" stroke="#1d3554" stroke-width="1"/>
       <path d="M13 1.2h40" stroke="#ffffff" stroke-opacity="0.18" stroke-width="1" stroke-linecap="round"/>
       <g transform="translate(9.0 9.0) scale(0.1875000)">
@@ -523,7 +410,8 @@
     </g>
   </g>
   <g transform="translate(115 31)">
-    <g class="chip-piece" style="--tx:-122px;--ty:136px;--rot:-74deg;--zd:0.335s">
+    <circle class="gulp" style="animation-name:gulp-16;transform-origin:33px 33px" cx="33" cy="33" r="32" fill="none" stroke="#818cf8" stroke-width="2.6" opacity="0"/>
+    <g class="chip-food" style="animation-name:eat-16">
       <rect width="66" height="66" rx="15" fill="url(#socket-bg)" stroke="#1d3554" stroke-width="1"/>
       <path d="M13 1.2h40" stroke="#ffffff" stroke-opacity="0.18" stroke-width="1" stroke-linecap="round"/>
       <g transform="translate(9.0 9.0) scale(0.1875000)">
@@ -533,7 +421,8 @@
     </g>
   </g>
   <g transform="translate(207 31)">
-    <g class="chip-piece" style="--tx:0px;--ty:225px;--rot:103deg;--zd:0.350s">
+    <circle class="gulp" style="animation-name:gulp-17;transform-origin:33px 33px" cx="33" cy="33" r="32" fill="none" stroke="#818cf8" stroke-width="2.6" opacity="0"/>
+    <g class="chip-food" style="animation-name:eat-17">
       <rect width="66" height="66" rx="15" fill="url(#socket-bg)" stroke="#1d3554" stroke-width="1"/>
       <path d="M13 1.2h40" stroke="#ffffff" stroke-opacity="0.18" stroke-width="1" stroke-linecap="round"/>
       <g transform="translate(9.0 9.0) scale(0.1875000)">
@@ -559,7 +448,8 @@
     </g>
   </g>
   <g transform="translate(299 31)">
-    <g class="chip-piece" style="--tx:170px;--ty:175px;--rot:-132deg;--zd:0.320s">
+    <circle class="gulp" style="animation-name:gulp-18;transform-origin:33px 33px" cx="33" cy="33" r="32" fill="none" stroke="#818cf8" stroke-width="2.6" opacity="0"/>
+    <g class="chip-food" style="animation-name:eat-18">
       <rect width="66" height="66" rx="15" fill="url(#socket-bg)" stroke="#1d3554" stroke-width="1"/>
       <path d="M13 1.2h40" stroke="#ffffff" stroke-opacity="0.18" stroke-width="1" stroke-linecap="round"/>
       <g transform="translate(9.0 9.0) scale(0.1875000)">
@@ -587,7 +477,8 @@
     </g>
   </g>
   <g transform="translate(391 31)">
-    <g class="chip-piece" style="--tx:231px;--ty:131px;--rot:161deg;--zd:0.335s">
+    <circle class="gulp" style="animation-name:gulp-19;transform-origin:33px 33px" cx="33" cy="33" r="32" fill="none" stroke="#818cf8" stroke-width="2.6" opacity="0"/>
+    <g class="chip-food" style="animation-name:eat-19">
       <rect width="66" height="66" rx="15" fill="url(#socket-bg)" stroke="#1d3554" stroke-width="1"/>
       <path d="M13 1.2h40" stroke="#ffffff" stroke-opacity="0.18" stroke-width="1" stroke-linecap="round"/>
       <g transform="translate(9.0 9.0) scale(0.1875000)">
@@ -606,133 +497,42 @@
   </g>
 </g>
 
-    <g class="intro-scan" opacity="0" pointer-events="none">
-      <rect x="0" y="0" width="100" height="514" fill="url(#scan-x)"/>
-      <line x1="99" y1="0" x2="99" y2="514" stroke="#67e8f9" stroke-width="1.4" stroke-opacity="0.65"/>
-    </g>
 
-    <g transform="translate(255 0)"><rect class="orbital-laser" style="--md:0.00s;transform-origin:0 0" x="-10" y="0" width="20" height="378" fill="url(#laser-gpt)" opacity="0"/></g>
-
-  <circle class="ember" style="--ed:0.00s" cx="90" cy="494" r="1.4" fill="#fb923c" opacity="0"/>
-  <circle class="ember" style="--ed:0.18s" cx="120" cy="457" r="2.1" fill="#34d399" opacity="0"/>
-  <circle class="ember" style="--ed:0.36s" cx="150" cy="480" r="2.8" fill="#a78bfa" opacity="0"/>
-  <circle class="ember" style="--ed:0.54s" cx="180" cy="443" r="1.4" fill="#38bdf8" opacity="0"/>
-  <circle class="ember" style="--ed:0.72s" cx="210" cy="466" r="2.1" fill="#fb923c" opacity="0"/>
-  <circle class="ember" style="--ed:0.90s" cx="240" cy="489" r="2.8" fill="#34d399" opacity="0"/>
-  <circle class="ember" style="--ed:0.00s" cx="270" cy="452" r="1.4" fill="#a78bfa" opacity="0"/>
-  <circle class="ember" style="--ed:0.18s" cx="300" cy="475" r="2.1" fill="#38bdf8" opacity="0"/>
-  <circle class="ember" style="--ed:0.36s" cx="330" cy="438" r="2.8" fill="#fb923c" opacity="0"/>
-  <circle class="ember" style="--ed:0.54s" cx="360" cy="461" r="1.4" fill="#34d399" opacity="0"/>
-  <circle class="ember" style="--ed:0.72s" cx="390" cy="484" r="2.1" fill="#a78bfa" opacity="0"/>
-  <circle class="ember" style="--ed:0.90s" cx="420" cy="447" r="2.8" fill="#38bdf8" opacity="0"/>
-
-    <g fill="none" stroke-linecap="round">
-      <line class="energy-link" x1="255" y1="168" x2="255" y2="200" stroke="#fb923c" stroke-width="2.2" stroke-dasharray="10 12" opacity="0"/>
-      <line class="energy-link" x1="255" y1="298" x2="255" y2="330" stroke="#34d399" stroke-width="2.2" stroke-dasharray="10 12" opacity="0"/>
-    </g>
-
-    <g transform="translate(255 118)"><circle class="shock-a" style="--md:0.00s" r="40" fill="none" stroke="#fb923c" stroke-width="3.2" opacity="0"/></g>
-    <g transform="translate(255 248)"><circle class="shock-a" style="--md:0.16s" r="40" fill="none" stroke="#34d399" stroke-width="3.2" opacity="0"/></g>
-    <g transform="translate(255 378)"><circle class="shock-a" style="--md:0.32s" r="40" fill="none" stroke="#818cf8" stroke-width="3.2" opacity="0"/></g>
-
-  <g transform="translate(255 118)"><polygon class="shard" style="--sx:80px;--sy:16px;--sr:-140deg;--md:0.00s" points="0,-4 4,2.4 -2.8,4" fill="#fb923c" opacity="0"/></g>
-  <g transform="translate(255 118)"><polygon class="shard" style="--sx:90px;--sy:91px;--sr:183deg;--md:0.00s" points="0,-6 4.800000000000001,0 0,6 -4.800000000000001,0" fill="#fb923c" opacity="0"/></g>
-  <g transform="translate(255 118)"><polygon class="shard" style="--sx:27px;--sy:168px;--sr:-226deg;--md:0.00s" points="0,-8 8,4.8 -5.6,8" fill="#fb923c" opacity="0"/></g>
-  <g transform="translate(255 118)"><polygon class="shard" style="--sx:-95px;--sy:181px;--sr:269deg;--md:0.00s" points="0,-10 8.0,0 0,10 -8.0,0" fill="#fb923c" opacity="0"/></g>
-  <g transform="translate(255 118)"><polygon class="shard" style="--sx:-92px;--sy:50px;--sr:-312deg;--md:0.00s" points="0,-4 4,2.4 -2.8,4" fill="#fb923c" opacity="0"/></g>
-  <g transform="translate(255 118)"><polygon class="shard" style="--sx:-127px;--sy:-30px;--sr:145deg;--md:0.00s" points="0,-6 4.800000000000001,0 0,6 -4.800000000000001,0" fill="#fb923c" opacity="0"/></g>
-  <g transform="translate(255 118)"><polygon class="shard" style="--sx:-86px;--sy:-133px;--sr:-188deg;--md:0.00s" points="0,-8 8,4.8 -5.6,8" fill="#fb923c" opacity="0"/></g>
-  <g transform="translate(255 118)"><polygon class="shard" style="--sx:36px;--sy:-190px;--sr:231deg;--md:0.00s" points="0,-10 8.0,0 0,10 -8.0,0" fill="#fb923c" opacity="0"/></g>
-  <g transform="translate(255 118)"><polygon class="shard" style="--sx:89px;--sy:-59px;--sr:-274deg;--md:0.00s" points="0,-4 4,2.4 -2.8,4" fill="#fb923c" opacity="0"/></g>
-  <g transform="translate(255 248)"><polygon class="shard" style="--sx:87px;--sy:63px;--sr:-140deg;--md:0.16s" points="0,-4 4,2.4 -2.8,4" fill="#34d399" opacity="0"/></g>
-  <g transform="translate(255 248)"><polygon class="shard" style="--sx:50px;--sy:143px;--sr:183deg;--md:0.16s" points="0,-6 4.800000000000001,0 0,6 -4.800000000000001,0" fill="#34d399" opacity="0"/></g>
-  <g transform="translate(255 248)"><polygon class="shard" style="--sx:-55px;--sy:180px;--sr:-226deg;--md:0.16s" points="0,-8 8,4.8 -5.6,8" fill="#34d399" opacity="0"/></g>
-  <g transform="translate(255 248)"><polygon class="shard" style="--sx:-68px;--sy:58px;--sr:269deg;--md:0.16s" points="0,-10 8.0,0 0,10 -8.0,0" fill="#34d399" opacity="0"/></g>
-  <g transform="translate(255 248)"><polygon class="shard" style="--sx:-116px;--sy:-2px;--sr:-312deg;--md:0.16s" points="0,-4 4,2.4 -2.8,4" fill="#34d399" opacity="0"/></g>
-  <g transform="translate(255 248)"><polygon class="shard" style="--sx:-102px;--sy:-100px;--sr:145deg;--md:0.16s" points="0,-6 4.800000000000001,0 0,6 -4.800000000000001,0" fill="#34d399" opacity="0"/></g>
-  <g transform="translate(255 248)"><polygon class="shard" style="--sx:-5px;--sy:-175px;--sr:-188deg;--md:0.16s" points="0,-8 8,4.8 -5.6,8" fill="#34d399" opacity="0"/></g>
-  <g transform="translate(255 248)"><polygon class="shard" style="--sx:61px;--sy:-61px;--sr:231deg;--md:0.16s" points="0,-10 8.0,0 0,10 -8.0,0" fill="#34d399" opacity="0"/></g>
-  <g transform="translate(255 248)"><polygon class="shard" style="--sx:132px;--sy:-11px;--sr:-274deg;--md:0.16s" points="0,-4 4,2.4 -2.8,4" fill="#34d399" opacity="0"/></g>
-  <g transform="translate(255 378)"><polygon class="shard" style="--sx:64px;--sy:115px;--sr:-140deg;--md:0.32s" points="0,-4 4,2.4 -2.8,4" fill="#818cf8" opacity="0"/></g>
-  <g transform="translate(255 378)"><polygon class="shard" style="--sx:-20px;--sy:170px;--sr:183deg;--md:0.32s" points="0,-6 4.800000000000001,0 0,6 -4.800000000000001,0" fill="#818cf8" opacity="0"/></g>
-  <g transform="translate(255 378)"><polygon class="shard" style="--sx:-141px;--sy:146px;--sr:-226deg;--md:0.32s" points="0,-8 8,4.8 -5.6,8" fill="#818cf8" opacity="0"/></g>
-  <g transform="translate(255 378)"><polygon class="shard" style="--sx:-99px;--sy:21px;--sr:269deg;--md:0.32s" points="0,-10 8.0,0 0,10 -8.0,0" fill="#818cf8" opacity="0"/></g>
-  <g transform="translate(255 378)"><polygon class="shard" style="--sx:-108px;--sy:-66px;--sr:-312deg;--md:0.32s" points="0,-4 4,2.4 -2.8,4" fill="#818cf8" opacity="0"/></g>
-  <g transform="translate(255 378)"><polygon class="shard" style="--sx:-38px;--sy:-153px;--sr:145deg;--md:0.32s" points="0,-6 4.800000000000001,0 0,6 -4.800000000000001,0" fill="#818cf8" opacity="0"/></g>
-  <g transform="translate(255 378)"><polygon class="shard" style="--sx:37px;--sy:-55px;--sr:-188deg;--md:0.32s" points="0,-8 8,4.8 -5.6,8" fill="#818cf8" opacity="0"/></g>
-  <g transform="translate(255 378)"><polygon class="shard" style="--sx:108px;--sy:-29px;--sr:231deg;--md:0.32s" points="0,-10 8.0,0 0,10 -8.0,0" fill="#818cf8" opacity="0"/></g>
-  <g transform="translate(255 378)"><polygon class="shard" style="--sx:147px;--sy:62px;--sr:-274deg;--md:0.32s" points="0,-4 4,2.4 -2.8,4" fill="#818cf8" opacity="0"/></g>
-
-    <g transform="translate(255 118)">
-      <g class="boss-orb" style="--md:0.00s" opacity="0">
-        <!-- Falling plasma comet tail (only visible during drop) -->
-        <g class="orb-tail" style="--md:0.00s">
-          <polygon points="-24,0 24,0 0,-220" fill="url(#trail-claude)"/>
-          <polygon points="-10,0 10,0 0,-135" fill="#ffffff" opacity="0.6"/>
-        </g>
-        <!-- Dual counter-rotating holographic halos (appear on landing) -->
-        <g class="orb-halo" style="--md:0.00s">
-          <circle r="48" fill="none" stroke="#fdba74" stroke-width="1.2" stroke-dasharray="10 6" class="spin-cw"/>
-          <circle r="54" fill="none" stroke="#d97757" stroke-width="0.9" stroke-dasharray="3 9" opacity="0.7" class="spin-ccw"/>
-        </g>
-        <!-- Core medallion + official brand logo -->
-        <circle r="40" fill="url(#boss-claude-bg)" stroke="#d97757" stroke-width="2.2"/>
+    <g class="cell-claude">
+      <g class="jelly">
+        <circle r="46" fill="none" stroke="#fdba74" stroke-width="1.3" stroke-dasharray="9 6" opacity="0.7" class="spin-cw"/>
+        <circle r="40" fill="url(#boss-claude-bg)" stroke="#d97757" stroke-width="3"/>
+        <ellipse cx="-11" cy="-16" rx="14" ry="8" transform="rotate(-24 -11 -16)" fill="#ffffff" opacity="0.14"/>
         <g transform="translate(-24 -24) scale(2)"><path d="M4.709 15.955l4.72-2.647.08-.23-.08-.128H9.2l-.79-.048-2.698-.073-2.339-.097-2.266-.122-.571-.121L0 11.784l.055-.352.48-.321.686.06 1.52.103 2.278.158 1.652.097 2.449.255h.389l.055-.157-.134-.098-.103-.097-2.358-1.596-2.552-1.688-1.336-.972-.724-.491-.364-.462-.158-1.008.656-.722.881.06.225.061.893.686 1.908 1.476 2.491 1.833.365.304.145-.103.019-.073-.164-.274-1.355-2.446-1.446-2.49-.644-1.032-.17-.619a2.97 2.97 0 01-.104-.729L6.283.134 6.696 0l.996.134.42.364.62 1.414 1.002 2.229 1.555 3.03.456.898.243.832.091.255h.158V9.01l.128-1.706.237-2.095.23-2.695.08-.76.376-.91.747-.492.584.28.48.685-.067.444-.286 1.851-.559 2.903-.364 1.942h.212l.243-.242.985-1.306 1.652-2.064.73-.82.85-.904.547-.431h1.033l.76 1.129-.34 1.166-1.064 1.347-.881 1.142-1.264 1.7-.79 1.36.073.11.188-.02 2.856-.606 1.543-.28 1.841-.315.833.388.091.395-.328.807-1.969.486-2.309.462-3.439.813-.042.03.049.061 1.549.146.662.036h1.622l3.02.225.79.522.474.638-.079.485-1.215.62-1.64-.389-3.829-.91-1.312-.329h-.182v.11l1.093 1.068 2.006 1.81 2.509 2.33.127.578-.322.455-.34-.049-2.205-1.657-.851-.747-1.926-1.62h-.128v.17l.444.649 2.345 3.521.122 1.08-.17.353-.608.213-.668-.122-1.374-1.925-1.415-2.167-1.143-1.943-.14.08-.674 7.254-.316.37-.729.28-.607-.461-.322-.747.322-1.476.389-1.924.315-1.53.286-1.9.17-.632-.012-.042-.14.018-1.434 1.967-2.18 2.945-1.726 1.845-.414.164-.717-.37.067-.662.401-.589 2.388-3.036 1.44-1.882.93-1.086-.006-.158h-.055L4.132 18.56l-1.13.146-.487-.456.061-.746.231-.243 1.908-1.312-.006.006z" fill="#D97757" fill-rule="nonzero"/></g>
-        <!-- Label appears right after impact bounce -->
-        <text class="orb-label" style="--md:0.00s" y="66" text-anchor="middle" font-family="Consolas,Segoe UI,sans-serif" font-size="13.5" font-weight="800" letter-spacing="2.4" fill="#fed7aa">CLAUDE</text>
-      </g></g>
-    <g transform="translate(255 248)">
-      <g class="boss-orb" style="--md:0.16s" opacity="0">
-        <!-- Falling plasma comet tail (only visible during drop) -->
-        <g class="orb-tail" style="--md:0.16s">
-          <polygon points="-24,0 24,0 0,-220" fill="url(#trail-gpt)"/>
-          <polygon points="-10,0 10,0 0,-135" fill="#ffffff" opacity="0.6"/>
-        </g>
-        <!-- Dual counter-rotating holographic halos (appear on landing) -->
-        <g class="orb-halo" style="--md:0.16s">
-          <circle r="48" fill="none" stroke="#6ee7b7" stroke-width="1.2" stroke-dasharray="10 6" class="spin-cw"/>
-          <circle r="54" fill="none" stroke="#10a37f" stroke-width="0.9" stroke-dasharray="3 9" opacity="0.7" class="spin-ccw"/>
-        </g>
-        <!-- Core medallion + official brand logo -->
-        <circle r="40" fill="url(#boss-gpt-bg)" stroke="#10a37f" stroke-width="2.2"/>
+      </g>
+      <text class="cell-label" y="60" text-anchor="middle" font-family="Consolas,Segoe UI,sans-serif" font-size="11.5" font-weight="800" letter-spacing="2" fill="#fed7aa">CLAUDE</text>
+    </g>
+
+    <g class="cell-gpt">
+      <g class="jelly">
+        <circle r="46" fill="none" stroke="#6ee7b7" stroke-width="1.3" stroke-dasharray="9 6" opacity="0.7" class="spin-cw"/>
+        <circle r="40" fill="url(#boss-gpt-bg)" stroke="#10a37f" stroke-width="3"/>
+        <ellipse cx="-11" cy="-16" rx="14" ry="8" transform="rotate(-24 -11 -16)" fill="#ffffff" opacity="0.14"/>
         <g transform="translate(-23 -23) scale(1.92)"><path d="M9.205 8.658v-2.26c0-.19.072-.333.238-.428l4.543-2.616c.619-.357 1.356-.523 2.117-.523 2.854 0 4.662 2.212 4.662 4.566 0 .167 0 .357-.024.547l-4.71-2.759a.797.797 0 00-.856 0l-5.97 3.473zm10.609 8.8V12.06c0-.333-.143-.57-.429-.737l-5.97-3.473 1.95-1.118a.433.433 0 01.476 0l4.543 2.617c1.309.76 2.189 2.378 2.189 3.948 0 1.808-1.07 3.473-2.76 4.163zM7.802 12.703l-1.95-1.142c-.167-.095-.239-.238-.239-.428V5.899c0-2.545 1.95-4.472 4.591-4.472 1 0 1.927.333 2.712.928L8.23 5.067c-.285.166-.428.404-.428.737v6.898zM12 15.128l-2.795-1.57v-3.33L12 8.658l2.795 1.57v3.33L12 15.128zm1.796 7.23c-1 0-1.927-.332-2.712-.927l4.686-2.712c.285-.166.428-.404.428-.737v-6.898l1.974 1.142c.167.095.238.238.238.428v5.233c0 2.545-1.974 4.472-4.614 4.472zm-5.637-5.303l-4.544-2.617c-1.308-.761-2.188-2.378-2.188-3.948A4.482 4.482 0 014.21 6.327v5.423c0 .333.143.571.428.738l5.947 3.449-1.95 1.118a.432.432 0 01-.476 0zm-.262 3.9c-2.688 0-4.662-2.021-4.662-4.519 0-.19.024-.38.047-.57l4.686 2.71c.286.167.571.167.856 0l5.97-3.448v2.26c0 .19-.07.333-.237.428l-4.543 2.616c-.619.357-1.356.523-2.117.523zm5.899 2.83a5.947 5.947 0 005.827-4.756C22.287 18.339 24 15.84 24 13.296c0-1.665-.713-3.282-1.998-4.448.119-.5.19-.999.19-1.498 0-3.401-2.759-5.947-5.946-5.947-.642 0-1.26.095-1.88.31A5.962 5.962 0 0010.205 0a5.947 5.947 0 00-5.827 4.757C1.713 5.447 0 7.945 0 10.49c0 1.666.713 3.283 1.998 4.448-.119.5-.19 1-.19 1.499 0 3.401 2.759 5.946 5.946 5.946.642 0 1.26-.095 1.88-.309a5.96 5.96 0 004.162 1.713z" fill="#ffffff" fill-rule="evenodd"/></g>
-        <!-- Label appears right after impact bounce -->
-        <text class="orb-label" style="--md:0.16s" y="66" text-anchor="middle" font-family="Consolas,Segoe UI,sans-serif" font-size="13.5" font-weight="800" letter-spacing="2.4" fill="#a7f3d0">GPT</text>
-      </g></g>
-    <g transform="translate(255 378)">
-      <g class="boss-orb" style="--md:0.32s" opacity="0">
-        <!-- Falling plasma comet tail (only visible during drop) -->
-        <g class="orb-tail" style="--md:0.32s">
-          <polygon points="-24,0 24,0 0,-220" fill="url(#trail-gemini)"/>
-          <polygon points="-10,0 10,0 0,-135" fill="#ffffff" opacity="0.6"/>
-        </g>
-        <!-- Dual counter-rotating holographic halos (appear on landing) -->
-        <g class="orb-halo" style="--md:0.32s">
-          <circle r="48" fill="none" stroke="#c4b5fd" stroke-width="1.2" stroke-dasharray="10 6" class="spin-cw"/>
-          <circle r="54" fill="none" stroke="#60a5fa" stroke-width="0.9" stroke-dasharray="3 9" opacity="0.7" class="spin-ccw"/>
-        </g>
-        <!-- Core medallion + official brand logo -->
-        <circle r="40" fill="url(#boss-gemini-bg)" stroke="#60a5fa" stroke-width="2.2"/>
+      </g>
+      <text class="cell-label" y="60" text-anchor="middle" font-family="Consolas,Segoe UI,sans-serif" font-size="11.5" font-weight="800" letter-spacing="2" fill="#a7f3d0">GPT</text>
+    </g>
+
+    <g class="cell-gemini">
+      <g class="jelly">
+        <circle r="46" fill="none" stroke="#c4b5fd" stroke-width="1.3" stroke-dasharray="9 6" opacity="0.7" class="spin-cw"/>
+        <circle r="40" fill="url(#boss-gemini-bg)" stroke="#60a5fa" stroke-width="3"/>
+        <ellipse cx="-11" cy="-16" rx="14" ry="8" transform="rotate(-24 -11 -16)" fill="#ffffff" opacity="0.14"/>
         <g transform="translate(-25 -25) scale(2.08)"><path d="M20.616 10.835a14.147 14.147 0 01-4.45-3.001 14.111 14.111 0 01-3.678-6.452.503.503 0 00-.975 0 14.134 14.134 0 01-3.679 6.452 14.155 14.155 0 01-4.45 3.001c-.65.28-1.318.505-2.002.678a.502.502 0 000 .975c.684.172 1.35.397 2.002.677a14.147 14.147 0 014.45 3.001 14.112 14.112 0 013.679 6.453.502.502 0 00.975 0c.172-.685.397-1.351.677-2.003a14.145 14.145 0 013.001-4.45 14.113 14.113 0 016.453-3.678.503.503 0 000-.975 13.245 13.245 0 01-2.003-.678z" fill="#3186FF"/><path d="M20.616 10.835a14.147 14.147 0 01-4.45-3.001 14.111 14.111 0 01-3.678-6.452.503.503 0 00-.975 0 14.134 14.134 0 01-3.679 6.452 14.155 14.155 0 01-4.45 3.001c-.65.28-1.318.505-2.002.678a.502.502 0 000 .975c.684.172 1.35.397 2.002.677a14.147 14.147 0 014.45 3.001 14.112 14.112 0 013.679 6.453.502.502 0 00.975 0c.172-.685.397-1.351.677-2.003a14.145 14.145 0 013.001-4.45 14.113 14.113 0 016.453-3.678.503.503 0 000-.975 13.245 13.245 0 01-2.003-.678z" fill="url(#gem-g0)"/><path d="M20.616 10.835a14.147 14.147 0 01-4.45-3.001 14.111 14.111 0 01-3.678-6.452.503.503 0 00-.975 0 14.134 14.134 0 01-3.679 6.452 14.155 14.155 0 01-4.45 3.001c-.65.28-1.318.505-2.002.678a.502.502 0 000 .975c.684.172 1.35.397 2.002.677a14.147 14.147 0 014.45 3.001 14.112 14.112 0 013.679 6.453.502.502 0 00.975 0c.172-.685.397-1.351.677-2.003a14.145 14.145 0 013.001-4.45 14.113 14.113 0 016.453-3.678.503.503 0 000-.975 13.245 13.245 0 01-2.003-.678z" fill="url(#gem-g1)"/><path d="M20.616 10.835a14.147 14.147 0 01-4.45-3.001 14.111 14.111 0 01-3.678-6.452.503.503 0 00-.975 0 14.134 14.134 0 01-3.679 6.452 14.155 14.155 0 01-4.45 3.001c-.65.28-1.318.505-2.002.678a.502.502 0 000 .975c.684.172 1.35.397 2.002.677a14.147 14.147 0 014.45 3.001 14.112 14.112 0 013.679 6.453.502.502 0 00.975 0c.172-.685.397-1.351.677-2.003a14.145 14.145 0 013.001-4.45 14.113 14.113 0 016.453-3.678.503.503 0 000-.975 13.245 13.245 0 01-2.003-.678z" fill="url(#gem-g2)"/></g>
-        <!-- Label appears right after impact bounce -->
-        <text class="orb-label" style="--md:0.32s" y="66" text-anchor="middle" font-family="Consolas,Segoe UI,sans-serif" font-size="13.5" font-weight="800" letter-spacing="2.4" fill="#ddd6fe">GEMINI</text>
-      </g></g>
-
-    <g transform="translate(255 104)"><text class="dmg-pop" style="--md:0.00s" text-anchor="middle" font-family="Consolas,Impact,sans-serif" font-size="22" font-weight="900" fill="#fdba74" opacity="0">1 HIT!</text></g>
-    <g transform="translate(255 234)"><text class="dmg-pop" style="--md:0.16s" text-anchor="middle" font-family="Consolas,Impact,sans-serif" font-size="24" font-weight="900" fill="#6ee7b7" opacity="0">2 HIT!</text></g>
-    <g transform="translate(255 364)"><text class="dmg-pop" style="--md:0.32s" text-anchor="middle" font-family="Consolas,Impact,sans-serif" font-size="26" font-weight="900" fill="#e0e7ff" opacity="0">K.O.!</text></g>
-
-    <g class="combo-badge" style="transform-origin:255px 476px" opacity="0">
-      <rect x="177" y="463" width="156" height="26" rx="13" fill="#071326" fill-opacity="0.92" stroke="#22d3ee" stroke-width="1.2" stroke-opacity="0.75"/>
-      <text x="255" y="480" text-anchor="middle" font-family="Consolas,Menlo,monospace" font-size="11.5" font-weight="800" letter-spacing="2" fill="#22d3ee">COMBO ×3</text>
+      </g>
+      <text class="cell-label" y="60" text-anchor="middle" font-family="Consolas,Segoe UI,sans-serif" font-size="11.5" font-weight="800" letter-spacing="2" fill="#ddd6fe">GEMINI</text>
     </g>
 
-    <g class="reboot-scan" opacity="0" pointer-events="none">
-      <rect x="0" y="0" width="510" height="32" fill="url(#reboot-y)"/>
-      <line x1="0" y1="31" x2="510" y2="31" stroke="#67e8f9" stroke-width="1.8"/>
-    </g>
-    <rect class="impact-flash" width="510" height="514" fill="#e0f2fe" opacity="0" pointer-events="none"/>
+  <g class="mass-badge" opacity="0">
+    <rect x="150" y="466" width="210" height="24" rx="12" fill="#071326" fill-opacity="0.9" stroke="#22d3ee" stroke-width="1.1" stroke-opacity="0.7"/>
+    <text x="255" y="482" text-anchor="middle" font-family="Consolas,Menlo,monospace" font-size="10.5" font-weight="800" letter-spacing="1.6" fill="#22d3ee">MASS +20 · STACK ABSORBED</text>
   </g>
+
   <rect x="0.75" y="0.75" width="508.5" height="512.5" rx="15.5" fill="none" stroke="url(#outer-stroke)" stroke-width="1.5"/>
   <g fill="none" stroke="#22d3ee" stroke-width="1.4" stroke-linecap="square" opacity="0.65"><path d="M7 18V7H18"/><path d="M492 7H503V18"/><path d="M7 496V507H18"/><path d="M492 507H503V496"/></g>
 </g>
