@@ -1,0 +1,226 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" width="1200" height="380">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#171b22"/>
+      <stop offset="55%" stop-color="#1e232c"/>
+      <stop offset="100%" stop-color="#121721"/>
+    </linearGradient>
+    <radialGradient id="glowCyan" cx="54%" cy="50%" r="36%">
+      <stop offset="0%" stop-color="#43f7fa" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#43f7fa" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowViolet" cx="20%" cy="22%" r="34%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#bbd5e2" stroke-opacity="0.08" stroke-width="1"/>
+      <circle cx="0" cy="0" r="1.1" fill="#c8e5f3" fill-opacity="0.22"/>
+    </pattern>
+    <radialGradient id="gptShell" cx="38%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="60%" stop-color="#f0fdf9"/>
+      <stop offset="86%" stop-color="#b7f0e1"/>
+      <stop offset="96%" stop-color="#18a889"/>
+      <stop offset="100%" stop-color="#5eead4"/>
+    </radialGradient>
+    <radialGradient id="claudeShell" cx="38%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#fffdfb"/>
+      <stop offset="62%" stop-color="#fff3ea"/>
+      <stop offset="87%" stop-color="#f5cbb7"/>
+      <stop offset="96%" stop-color="#d97757"/>
+      <stop offset="100%" stop-color="#f3a688"/>
+    </radialGradient>
+    <radialGradient id="geminiShell" cx="38%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="58%" stop-color="#f4f8ff"/>
+      <stop offset="86%" stop-color="#c8dcff"/>
+      <stop offset="96%" stop-color="#4285f4"/>
+      <stop offset="100%" stop-color="#93c5fd"/>
+    </radialGradient>
+    <linearGradient id="claudeMark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e58665"/>
+      <stop offset="100%" stop-color="#c96342"/>
+    </linearGradient>
+    <linearGradient id="geminiMark" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0%" stop-color="#fbbc05"/>
+      <stop offset="30%" stop-color="#34a853"/>
+      <stop offset="64%" stop-color="#4285f4"/>
+      <stop offset="100%" stop-color="#ea4335"/>
+    </linearGradient>
+    <linearGradient id="spikeGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#a3ff4e"/>
+      <stop offset="55%" stop-color="#4ade80"/>
+      <stop offset="100%" stop-color="#15803d"/>
+    </linearGradient>
+    <linearGradient id="crownGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fff08a"/>
+      <stop offset="60%" stop-color="#facc15"/>
+      <stop offset="100%" stop-color="#d97706"/>
+    </linearGradient>
+    <linearGradient id="ctaGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#7ffef3"/>
+      <stop offset="100%" stop-color="#1dcde7"/>
+    </linearGradient>
+    <clipPath id="frameClip">
+      <rect width="1200" height="380" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#frameClip)">
+    <!-- Arena matte grid background -->
+    <rect width="1200" height="380" fill="url(#bg)"/>
+    <rect width="1200" height="380" fill="url(#grid)"/>
+    <rect width="1200" height="380" fill="url(#glowCyan)"/>
+    <rect width="1200" height="380" fill="url(#glowViolet)"/>
+
+    <!-- Geometric food gems scattered across arena -->
+    <g opacity="0.92">
+      <polygon points="412,56 420,64 412,72 404,64" fill="#38bdf8"/>
+      <polygon points="468,318 476,331 460,331" fill="#facc15"/>
+      <polygon points="540,44 547,49 545,58 535,58 533,49" fill="#f43f8e"/>
+      <polygon points="755,58 763,63 763,72 755,77 747,72 747,63" fill="#34d399"/>
+      <polygon points="712,326 720,334 712,342 704,334" fill="#a855f7"/>
+      <polygon points="878,308 886,321 870,321" fill="#fb7145"/>
+      <polygon points="942,272 950,277 950,286 942,291 934,286 934,277" fill="#38bdf8"/>
+      <polygon points="500,122 507,129 500,136 493,129" fill="#34d399"/>
+      <polygon points="846,164 854,171 846,178 838,171" fill="#facc15"/>
+      <polygon points="614,344 622,349 620,358 610,358 608,349" fill="#f43f8e"/>
+      <polygon points="1032,334 1040,341 1032,348 1024,341" fill="#a855f7"/>
+    </g>
+
+    <!-- Gold +20 hexagon token -->
+    <g transform="translate(524,264)">
+      <circle r="24" fill="#ffcf53" fill-opacity="0.12"/>
+      <polygon points="0,-16 14,-8 14,8 0,16 -14,8 -14,-8" fill="#ffcf53" stroke="#ffffff" stroke-opacity="0.7" stroke-width="1.2"/>
+      <text y="4" text-anchor="middle" fill="#070e24" font-family="'Segoe UI',Arial,sans-serif" font-size="11" font-weight="800">20</text>
+    </g>
+
+    <!-- Faceted crystal green spike (bottom-right mid arena) -->
+    <g transform="translate(888,262)">
+      <polygon points="
+        50,0 38,8 46,19 32,22 36,36 22,32 19,46 8,38 0,50 -8,38 -19,46 -22,32 -36,36 -32,22 -46,19 -38,8
+        -50,0 -38,-8 -46,-19 -32,-22 -36,-36 -22,-32 -19,-46 -8,-38 0,-50 8,-38 19,-46 22,-32 36,-36 32,-22 46,-19 38,-8"
+        fill="url(#spikeGrad)" stroke="#b8ff4d" stroke-width="2" stroke-linejoin="round"/>
+      <polygon points="24,0 12,21 -12,21 -24,0 -12,-21 12,-21" fill="#ffffff" fill-opacity="0.18" stroke="#ffffff" stroke-opacity="0.4" stroke-width="1.2"/>
+      <circle cx="-8" cy="-8" r="10" fill="#ffffff" fill-opacity="0.22"/>
+    </g>
+
+    <!-- Gemini sphere (upper right-center) -->
+    <g transform="translate(812,118)">
+      <circle cy="8" r="48" fill="#03081e" fill-opacity="0.45"/>
+      <circle r="46" fill="url(#geminiShell)" stroke="#ffffff" stroke-opacity="0.9" stroke-width="1.5"/>
+      <path d="M -29 -24 A 40 40 0 0 1 12 -38" fill="none" stroke="#ffffff" stroke-opacity="0.85" stroke-width="2.2" stroke-linecap="round"/>
+      <!-- Gemini 4-point star -->
+      <path d="M 0,-30 Q 2.5,-2.5 30,0 Q 2.5,2.5 0,30 Q -2.5,2.5 -30,0 Q -2.5,-2.5 0,-30 Z" fill="url(#geminiMark)"/>
+      <path d="M 20,-26 Q 21,-20 27,-19 Q 21,-18 20,-12 Q 19,-18 13,-19 Q 19,-20 20,-26 Z" fill="#93c5fd" fill-opacity="0.85"/>
+      <text y="64" text-anchor="middle" fill="#f7faff" font-family="'Segoe UI',Arial,sans-serif" font-size="13" font-weight="700">Gemini</text>
+    </g>
+
+    <!-- Claude sphere (lower center-right) -->
+    <g transform="translate(768,284)">
+      <circle cy="8" r="52" fill="#03081e" fill-opacity="0.45"/>
+      <circle r="50" fill="url(#claudeShell)" stroke="#ffffff" stroke-opacity="0.9" stroke-width="1.6"/>
+      <path d="M -32 -26 A 44 44 0 0 1 14 -42" fill="none" stroke="#ffffff" stroke-opacity="0.85" stroke-width="2.4" stroke-linecap="round"/>
+      <!-- Claude starburst -->
+      <g fill="url(#claudeMark)">
+        <circle r="9.5"/>
+        <rect x="-2.4" y="-30" width="4.8" height="30" rx="2.4" transform="rotate(-110)"/>
+        <rect x="-2.2" y="-28" width="4.4" height="28" rx="2.2" transform="rotate(-84)"/>
+        <rect x="-2.4" y="-31" width="4.8" height="31" rx="2.4" transform="rotate(-48)"/>
+        <rect x="-2.3" y="-29" width="4.6" height="29" rx="2.3" transform="rotate(-10)"/>
+        <rect x="-2.1" y="-28" width="4.2" height="28" rx="2.1" transform="rotate(14)"/>
+        <rect x="-2.1" y="-27" width="4.2" height="27" rx="2.1" transform="rotate(47)"/>
+        <rect x="-2.0" y="-26" width="4.0" height="26" rx="2.0" transform="rotate(71)"/>
+        <rect x="-2.3" y="-29" width="4.6" height="29" rx="2.3" transform="rotate(99)"/>
+        <rect x="-2.1" y="-28" width="4.2" height="28" rx="2.1" transform="rotate(124)"/>
+        <rect x="-2.3" y="-29" width="4.6" height="29" rx="2.3" transform="rotate(150)"/>
+        <rect x="-2.4" y="-30" width="4.8" height="30" rx="2.4" transform="rotate(191)"/>
+        <rect x="-2.3" y="-29" width="4.6" height="29" rx="2.3" transform="rotate(219)"/>
+      </g>
+      <text y="68" text-anchor="middle" fill="#f7faff" font-family="'Segoe UI',Arial,sans-serif" font-size="13" font-weight="700">Claude</text>
+    </g>
+
+    <!-- Hero ChatGPT sphere (center focus, #1 with crown & aim arrow) -->
+    <g transform="translate(612,188)">
+      <!-- Cyan outer focus ring + directional aim pointer -->
+      <circle r="86" fill="none" stroke="#43f7fa" stroke-width="2" stroke-opacity="0.85"/>
+      <g transform="rotate(-18)">
+        <path d="M 85,-32 A 91,91 0 0 1 85,32" fill="none" stroke="#43f7fa" stroke-width="2.6" stroke-linecap="round"/>
+        <path d="M 96,-7 Q 100,-4 106,0 Q 100,4 96,7 Q 98,0 96,-7 Z" fill="#e2fffc"/>
+      </g>
+      <!-- Sphere body -->
+      <circle cy="12" r="81" fill="#03081e" fill-opacity="0.5"/>
+      <circle r="79" fill="url(#gptShell)" stroke="#ffffff" stroke-opacity="0.94" stroke-width="2"/>
+      <path d="M -52 -42 A 69 69 0 0 1 24 -64" fill="none" stroke="#ffffff" stroke-opacity="0.88" stroke-width="3.4" stroke-linecap="round"/>
+      <!-- OpenAI 6-petal vector blossom -->
+      <g fill="none" stroke="#0d1720" stroke-width="9.5" stroke-linecap="round" stroke-linejoin="round">
+        <g transform="rotate(0)"><path d="M 0,-21 L 18,-31 A 21,21 0 0 1 36,0 L 0,21"/></g>
+        <g transform="rotate(60)"><path d="M 0,-21 L 18,-31 A 21,21 0 0 1 36,0 L 0,21"/></g>
+        <g transform="rotate(120)"><path d="M 0,-21 L 18,-31 A 21,21 0 0 1 36,0 L 0,21"/></g>
+        <g transform="rotate(180)"><path d="M 0,-21 L 18,-31 A 21,21 0 0 1 36,0 L 0,21"/></g>
+        <g transform="rotate(240)"><path d="M 0,-21 L 18,-31 A 21,21 0 0 1 36,0 L 0,21"/></g>
+        <g transform="rotate(300)"><path d="M 0,-21 L 18,-31 A 21,21 0 0 1 36,0 L 0,21"/></g>
+      </g>
+      <!-- #1 Golden Crown -->
+      <g transform="translate(0,-100)">
+        <polygon points="-13,10 -16,-5 -6,2 0,-11 6,2 16,-5 13,10" fill="url(#crownGrad)" stroke="#78350f" stroke-width="1.5" stroke-linejoin="round"/>
+        <circle cx="-16" cy="-6" r="2.6" fill="#fef08a" stroke="#78350f" stroke-width="1"/>
+        <circle cx="0" cy="-12" r="3" fill="#fef08a" stroke="#78350f" stroke-width="1"/>
+        <circle cx="16" cy="-6" r="2.6" fill="#fef08a" stroke="#78350f" stroke-width="1"/>
+      </g>
+      <!-- Nameplate & Token pill -->
+      <text y="106" text-anchor="middle" fill="#43f7fa" font-family="'Segoe UI',Arial,sans-serif" font-size="16" font-weight="700">ChatGPT</text>
+      <rect x="-42" y="114" width="84" height="20" rx="10" fill="#0a111e" fill-opacity="0.88" stroke="#ffffff" stroke-opacity="0.2"/>
+      <text y="128" text-anchor="middle" fill="#f7faff" font-family="'Segoe UI',Arial,sans-serif" font-size="11" font-weight="700">1420 Token</text>
+    </g>
+
+    <!-- Left editorial title lockup -->
+    <g transform="translate(52,86)">
+      <!-- Orbit ring icon -->
+      <g transform="translate(22,18) rotate(-32) scale(1,0.54)">
+        <circle r="18" fill="none" stroke="#43f7fa" stroke-width="4.2"/>
+        <circle cx="-12" cy="-13" r="4" fill="#43f7fa"/>
+        <circle cx="12" cy="13" r="4" fill="#b8ffff"/>
+      </g>
+      <text x="52" y="25" fill="#f7faff" font-family="'Segoe UI',Arial,sans-serif" font-size="22" font-weight="800" letter-spacing="2.2">ORBIT AI</text>
+      <text x="2" y="80" fill="#ffffff" font-family="'Segoe UI','Microsoft YaHei',sans-serif" font-size="40" font-weight="800">Token Arena</text>
+      <text x="2" y="114" fill="#aec1df" font-family="'Segoe UI',Arial,sans-serif" font-size="15.5" font-weight="500">67 AI model skins · 60 Hz split &amp; feed physics</text>
+      <text x="2" y="138" fill="#8ea4c6" font-family="'Segoe UI',Arial,sans-serif" font-size="14" font-weight="500">Zero dependencies · Browser &amp; WeChat Mini Game</text>
+
+      <!-- Play CTA pill -->
+      <g transform="translate(0,168)">
+        <rect width="176" height="44" rx="22" fill="url(#ctaGrad)"/>
+        <polygon points="28,15 41,22 28,29" fill="#070e24"/>
+        <text x="54" y="27" fill="#070e24" font-family="'Segoe UI',Arial,sans-serif" font-size="15" font-weight="800">PLAY NOW</text>
+      </g>
+    </g>
+
+    <!-- Top-right compact leaderboard HUD -->
+    <g transform="translate(972,36)">
+      <rect width="194" height="148" rx="14" fill="#0c121d" fill-opacity="0.86" stroke="#ffffff" stroke-opacity="0.16"/>
+      <text x="16" y="26" fill="#f7faff" font-family="'Segoe UI',Arial,sans-serif" font-size="12" font-weight="700">LEADERBOARD</text>
+      <text x="178" y="26" text-anchor="end" fill="#8ea4c6" font-family="'Segoe UI',Arial,sans-serif" font-size="10" font-weight="600">TOKEN</text>
+      <line x1="14" y1="36" x2="180" y2="36" stroke="#ffffff" stroke-opacity="0.12"/>
+
+      <rect x="8" y="44" width="178" height="28" rx="8" fill="#43f7fa" fill-opacity="0.14"/>
+      <circle cx="24" cy="58" r="9" fill="#facc15" fill-opacity="0.18" stroke="#facc15" stroke-width="1.2"/>
+      <text x="24" y="62" text-anchor="middle" fill="#fde047" font-family="'Segoe UI',Arial,sans-serif" font-size="10.5" font-weight="800">1</text>
+      <text x="42" y="62" fill="#43f7fa" font-family="'Segoe UI',Arial,sans-serif" font-size="12.5" font-weight="700">ChatGPT</text>
+      <text x="178" y="62" text-anchor="end" fill="#43f7fa" font-family="'Segoe UI',Arial,sans-serif" font-size="12.5" font-weight="700">1420</text>
+
+      <circle cx="24" cy="92" r="9" fill="#cbd5e1" fill-opacity="0.18" stroke="#cbd5e1" stroke-width="1.2"/>
+      <text x="24" y="96" text-anchor="middle" fill="#e2e8f0" font-family="'Segoe UI',Arial,sans-serif" font-size="10.5" font-weight="800">2</text>
+      <text x="42" y="96" fill="#f7faff" font-family="'Segoe UI',Arial,sans-serif" font-size="12.5" font-weight="600">Claude</text>
+      <text x="178" y="96" text-anchor="end" fill="#f7faff" font-family="'Segoe UI',Arial,sans-serif" font-size="12.5" font-weight="700">980</text>
+
+      <circle cx="24" cy="124" r="9" fill="#d97706" fill-opacity="0.18" stroke="#f59e0b" stroke-width="1.2"/>
+      <text x="24" y="128" text-anchor="middle" fill="#fbbf24" font-family="'Segoe UI',Arial,sans-serif" font-size="10.5" font-weight="800">3</text>
+      <text x="42" y="128" fill="#f7faff" font-family="'Segoe UI',Arial,sans-serif" font-size="12.5" font-weight="600">Gemini</text>
+      <text x="178" y="128" text-anchor="end" fill="#f7faff" font-family="'Segoe UI',Arial,sans-serif" font-size="12.5" font-weight="700">860</text>
+    </g>
+
+    <!-- Subtle outer border -->
+    <rect x="0.5" y="0.5" width="1199" height="379" rx="16" fill="none" stroke="#ffffff" stroke-opacity="0.12"/>
+  </g>
+</svg>

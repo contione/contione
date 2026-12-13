@@ -39,10 +39,10 @@ Start a timer, log time against an issue and check your monthly hours from the t
 
 ## Creative Coding
 
-**[NOVA AIGC Studio](https://github.com/contione/nova-aigc-studio)** · [Explore the canvas](https://contione.github.io/nova-aigc-studio/)<br>
-Connect prompts, reference images and generated artwork on an infinite canvas.
+**[Orbit AI](https://github.com/contione/orbit-ai)** · [Play in browser](https://contione.github.io/orbit-ai/)<br>
+A 60 Hz token arena with 67 AI model skins, split-and-feed tactics, movable spikes and shared browser / WeChat Mini Game logic.
 
-<a href="https://contione.github.io/nova-aigc-studio/"><img src="./assets/nova.webp" width="100%" alt="NOVA artwork featuring a neon street, a city in the clouds and a whale"></a>
+<a href="https://contione.github.io/orbit-ai/"><img src="./assets/orbit-ai.svg" width="100%" alt="Orbit AI arena featuring ChatGPT, Claude and Gemini spheres, faceted spikes and live leaderboard"></a>
 
 **[Moyu Club](https://github.com/contione/moyu-gif)** · [Browse the GIF library](https://contione.github.io/moyu-gif/)<br>
 Four Naiwa loops for the group chat. Pick a favorite to open the original GIF.
